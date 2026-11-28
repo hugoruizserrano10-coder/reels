@@ -613,6 +613,42 @@
     "14_bucle": "aviso: no cierra en bucle (termina en marca); no obligatorio",
     "15_duracion": "ok 55,7 s (<60)"
    }
+  },
+  {
+   "fecha": "2026-11-28",
+   "hora_publicacion": "20:40",
+   "franja": "N",
+   "historia": "historias/2026-11-28-N-absurda-telediario.json",
+   "video": "videos/2026-11-28-N.mp4",
+   "media_id": "17883270576629754",
+   "story_id": "18134980537704887",
+   "duracion_s": 45.8,
+   "formato": "absurda-dibujo (serie Paco ep. 2)",
+   "tipo_negocio": "fontanero",
+   "tipo_gancho": "in medias res + pregunta en pantalla «¿Qué hace un fontanero en lo alto de una antena?»; segundo gancho a los 8 s; regla de tres; giro con golpe y pausa; final en bucle",
+   "clon_de": "https://www.tiktok.com/@duolingo/video/7702180642183859486",
+   "variante": "primera historia hecha con GUIA_REEL.md (estructura por segundos, segundo gancho, regla de tres, bucle)",
+   "musica": "mixkit-623 a 0,12",
+   "cta": "Envíaselo a quien nunca coge el teléfono",
+   "control": {
+    "fecha": "2026-11-28 20:28",
+    "1_investigacion": "ok (Análisis 2026-11-28; viral @duolingo desmontado; aplica personaje+absurdo en dibujo)",
+    "2_gancho": "ok (fotograma 0: Paco en la antena + «¿Qué hace un fontanero en lo alto de una antena?»)",
+    "3_se_entiende": "ok (hoja de 12 fotogramas revisada: subtítulos 1–3 palabras, una idea por escena)",
+    "4_sin_errores": "ok (sin municipios: grep en propios/telediario-antena y fotogramas; promesas reales: llamada atendida, WhatsApp contestado, cita agendada)",
+    "5_audio": "ok (-13,9 LUFS re-medido; voz + música Mixkit 623 + efectos)",
+    "6_derechos": "ok (dibujado, voz Piper, música Mixkit)",
+    "7_variedad": "aviso: fontanero también en 29-M, pero es serie (Paco); M de hoy era climatización",
+    "8_cta": "ok (Envíaselo a…; caption sin lugares, 3 hashtags)",
+    "9_formato": "ok 1080x1920, 45,8 s, cierre en la antena",
+    "10_aprendizaje": "ok (compara retención/envíos con tanque y Paco ep. 1)",
+    "11_fotograma0": "ok",
+    "12_segundo_gancho": "ok («Y lo peor… todavía no había pasado» ~8 s; intentos 1-2-3)",
+    "13_subtitulos": "ok",
+    "14_bucle": "ok («sigue en la antena» enlaza con el inicio)",
+    "15_duracion": "ok 45,8 s"
+   },
+   "tiktok": "Metricool 445753687 programado 20:45 (uuid 6153346184449576939)"
   }
  ],
  "cuenta_tiktok": {
