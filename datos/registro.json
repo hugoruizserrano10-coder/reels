@@ -582,6 +582,18 @@
     "media_shares": 0,
     "medido": "2026-11-29 13:30 (caché Windsor)",
     "pct_visto": 0.272
+   },
+   "metricas_72h": {
+    "media_views": 126,
+    "media_reach": 112,
+    "media_reel_avg_watch_time": 7705,
+    "media_reel_skip_rate": 0.496,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 20:38",
+    "pct_visto": 0.272
    }
   },
   {
@@ -624,6 +636,18 @@
     "media_saved": 1,
     "media_shares": 0,
     "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.402
+   },
+   "metricas_72h": {
+    "media_views": 142,
+    "media_reach": 118,
+    "media_reel_avg_watch_time": 6920,
+    "media_reel_skip_rate": 0.422,
+    "media_like_count": 0,
+    "media_comments_count": 0,
+    "media_saved": 1,
+    "media_shares": 0,
+    "medido": "2026-11-29 20:38",
     "pct_visto": 0.402
    }
   },
@@ -707,7 +731,19 @@
     "14_bucle": "ok («sigue en la antena» enlaza con el inicio)",
     "15_duracion": "ok 45,8 s"
    },
-   "tiktok": "Metricool 445753687 programado 20:45 (uuid 6153346184449576939)"
+   "tiktok": "Metricool 445753687 programado 20:45 (uuid 6153346184449576939)",
+   "metricas_24h": {
+    "media_views": 236,
+    "media_reach": 198,
+    "media_reel_avg_watch_time": 16082,
+    "media_reel_skip_rate": 0.253,
+    "media_like_count": 4,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 20:38",
+    "pct_visto": 0.351
+   }
   },
   {
    "fecha": "2026-11-29",
@@ -746,6 +782,43 @@
    "metricas_24h": null,
    "metricas_72h": null,
    "tiktok": "no (franja M)"
+  },
+  {
+   "fecha": "2026-11-29",
+   "franja": "N",
+   "historia": "historias/2026-11-29-N-absurda-gato-taller.json",
+   "video": "videos/2026-11-29-N.mp4",
+   "media_id": "18136841227600017",
+   "story_id": "18106960796644265",
+   "hora_publicacion": "20:40",
+   "duracion_s": 39.2,
+   "formato": "absurda-dibujo (HyperFrames)",
+   "tipo_negocio": "taller mecánico",
+   "tipo_gancho": "in medias res + pregunta en pantalla",
+   "clon_de": null,
+   "variante": "personaje nuevo (Michi, gato) frente a la serie de Paco",
+   "cta": "Envíaselo a alguien que tenga un taller",
+   "musica": "mixkit-729",
+   "tiktok": "manual (domingo)",
+   "metricas_24h": null,
+   "metricas_72h": null,
+   "control": {
+    "1_investigacion": "ok: Análisis 2026-11-29 (personaje + absurdo en dibujo) e idea del banco absurdas.md",
+    "2_gancho": "ok: gato + móvil sonando en movimiento desde el fotograma 0 y pregunta en pantalla",
+    "3_se_entiende": "corregido: subtítulos subidos al tercio central (tapaban la cara del gato) y bocadillo ¡MIAU! se oculta antes del cartel",
+    "4_sin_errores": "corregido: placa de la mesa cortada → ensanchada; marca movida (tapaba el rótulo); textos revisados en 3 rondas de fotogramas",
+    "5_audio": "ok: voz Piper + música Mixkit 729 a 0,12 + 28 efectos; -14,2 LUFS",
+    "6_derechos": "ok: todo dibujado, voz Piper, música Mixkit, SFX libres",
+    "7_variedad": "ok: taller tras fontanero; mismo formato dibujo (es el que funciona)",
+    "8_cta_descripcion": "ok: Envíaselo…, sin municipios, 6 hashtags",
+    "9_duracion_formato": "ok: 1080x1920, 39,2 s, marca al final",
+    "10_aprendizaje": "ok: personaje nuevo (gato) vs serie Paco",
+    "11_fotograma0": "ok",
+    "12_segundo_gancho_regla_tres": "ok: 6 s «Y lo peor…»; 3 intentos",
+    "13_subtitulos": "ok",
+    "14_bucle": "ok: final = escena inicial",
+    "15_duracion": "aviso: 39 s (objetivo 40–50, mínimo 25)"
+   }
   }
  ],
  "cuenta_tiktok": {
