@@ -708,6 +708,44 @@
     "15_duracion": "ok 45,8 s"
    },
    "tiktok": "Metricool 445753687 programado 20:45 (uuid 6153346184449576939)"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora_publicacion": "13:42",
+   "franja": "M",
+   "historia": "historias/2026-11-29-M-absurda-clon-scrubdaddy.json",
+   "video": "videos/2026-11-29-M.mp4",
+   "media_id": "18121783613096002",
+   "story_id": "17965231629253067",
+   "duracion_s": 39.0,
+   "formato": "absurda-dibujo, clon de lanzamiento de producto (blíster)",
+   "tipo_negocio": "fontanero",
+   "tipo_gancho": "respuesta a comentario + pregunta en pantalla «¿Qué le regalas a un fontanero atrapado en una antena?»; Paco balanceándose desde el fotograma 0; segundo gancho «¡AQUÍ ESTÁ!» a los 6,6 s; regla de tres (fregadero → escalera → bomberos en la antena); final en bucle (vuelve a la antena)",
+   "clon_de": "https://www.tiktok.com/@scrubdaddy/video/7688381219578334494",
+   "variante": "primer clon de 'lanzamiento de producto' (blíster): comparar retención y comentarios con telediario (28-N) y Toni (27-M); continúa la serie de Paco",
+   "musica": "mixkit-738 a 0,12",
+   "cta": "Comenta RECEPCIÓN",
+   "control": {
+    "fecha": "2026-11-29 13:28",
+    "1_investigacion": "ok (Análisis 2026-11-29 y 2026-11-28; viral @scrubdaddy desmontado con ficha; aplica personaje de serie + absurdo en dibujo, lo que mejor retiene: Paco ep. 2 13,9 s)",
+    "2_gancho": "ok (fotograma 0: Paco en la antena + «¿Qué le regalas a un fontanero atrapado en una antena?» + respuesta a comentario)",
+    "3_se_entiende": "ok (hoja de 13 fotogramas revisada: una idea por escena, subtítulos 1–3 palabras)",
+    "4_sin_errores": "ok (sin municipios: grep en clones/scrubdaddy-blister; promesas reales: llamadas, WhatsApp, agenda, aviso, recordatorio, 24 h; blíster aclarado como broma)",
+    "5_audio": "ok (-14,8 LUFS re-medido; voz Piper + Mixkit 738 + efectos)",
+    "6_derechos": "ok (dibujado, voz Piper, música Mixkit; nada del vídeo de Scrub Daddy)",
+    "7_variedad": "aviso: repite fontanero (Paco) del 28-N a propósito, es serie (ep. 3)",
+    "8_cta": "ok (Comenta RECEPCIÓN; caption sin lugares, 4 hashtags)",
+    "9_formato": "ok 1080x1920, 39,0 s, marca al final",
+    "10_aprendizaje": "ok (primer clon 'lanzamiento de producto'; compara con telediario y Toni)",
+    "11_fotograma0": "ok",
+    "12_segundo_gancho": "ok («¡AQUÍ ESTÁ!» a 6,6 s; regla de tres fregadero/escalera/antena)",
+    "13_subtitulos": "ok",
+    "14_bucle": "ok (vuelve a la antena: «¿Y la escalera, para cuándo?»)",
+    "15_duracion": "ok 39 s"
+   },
+   "metricas_24h": null,
+   "metricas_72h": null,
+   "tiktok": "no (franja M)"
   }
  ],
  "cuenta_tiktok": {
