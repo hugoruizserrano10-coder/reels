@@ -474,7 +474,18 @@
     "medido": "2026-11-27 16:27 (Windsor caché, ~27 h)",
     "pct_visto": 0.422
    },
-   "metricas_72h": null
+   "metricas_72h": {
+    "media_views": 152,
+    "media_reach": 125,
+    "media_reel_avg_watch_time": 9962,
+    "media_reel_skip_rate": 0.386,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.419
+   }
   },
   {
    "fecha": "2026-11-26",
@@ -515,6 +526,18 @@
     "media_shares": 0,
     "medido": "2026-11-28 13:30 (caché Windsor)",
     "pct_visto": 0.074
+   },
+   "metricas_72h": {
+    "media_views": 15,
+    "media_reach": 11,
+    "media_reel_avg_watch_time": 3253,
+    "media_reel_skip_rate": 0.833,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.07
    }
   },
   {
@@ -547,7 +570,19 @@
    "control_hora": "16:28",
    "hora_publicacion": "16:42",
    "media_id": "17947618140366827",
-   "story_id": "18081076379729327"
+   "story_id": "18081076379729327",
+   "metricas_24h": {
+    "media_views": 126,
+    "media_reach": 112,
+    "media_reel_avg_watch_time": 7705,
+    "media_reel_skip_rate": 0.496,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.272
+   }
   },
   {
    "fecha": "2026-11-27",
@@ -578,7 +613,19 @@
    "nota": "publicado con 1 h de retraso: la sesión de las 20:25 se quedó sin uso; Hugo pidió subirlo",
    "media_id": "18381816013241074",
    "story_id": "18130013126492714",
-   "tiktok": "Metricool 444751235, publicado 20:45 https://www.tiktok.com/@norte.local_/video/7712939823601929494"
+   "tiktok": "Metricool 444751235, publicado 20:45 https://www.tiktok.com/@norte.local_/video/7712939823601929494",
+   "metricas_24h": {
+    "media_views": 142,
+    "media_reach": 118,
+    "media_reel_avg_watch_time": 6920,
+    "media_reel_skip_rate": 0.422,
+    "media_like_count": 0,
+    "media_comments_count": 0,
+    "media_saved": 1,
+    "media_shares": 0,
+    "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.402
+   }
   },
   {
    "fecha": "2026-11-28",
@@ -612,6 +659,18 @@
     "13_subtitulos": "ok (1 línea en el tercio central-bajo, por encima del 15 % inferior; cambio visual cada 2–4 s)",
     "14_bucle": "aviso: no cierra en bucle (termina en marca); no obligatorio",
     "15_duracion": "ok 55,7 s (<60)"
+   },
+   "metricas_24h": {
+    "media_views": 23,
+    "media_reach": 19,
+    "media_reel_avg_watch_time": 5406,
+    "media_reel_skip_rate": 0.737,
+    "media_like_count": 0,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-29 13:30 (caché Windsor)",
+    "pct_visto": 0.097
    }
   },
   {
