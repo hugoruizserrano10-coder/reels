@@ -44,3 +44,6 @@ fontanero Paco (142 vis.) son los reels que más retienen. Clones "de anuncio" c
 - [x] (28-nov, clon 29-M de @scrubdaddy 91x) Paco pide un invento desde la antena → «¡Aquí está!»: la recepcionista de bolsillo en blíster (fregadero / escalera / bomberos)
 - [ ] Teaser + respuesta en 2 partes: día 1, móvil sonando sin parar sobre una mesa de taller llena de grasa, sin voz, «Ojalá existiera algo para esto 👀»; día 2, el blíster (de @scrubdaddy, 58x)
 - [ ] Coro de cumpleaños de la jefa: Paco, el loro, Toni y el vecino cantan una línea cada uno; la jefa llora de emoción (de @duolingo, 18,8x, 12 s)
+- [x] (29-nov, clon 30-M de @liquiddeath 6,25x) Teletienda «¿Alguna vez has intentado coger TODAS las llamadas tú solo?»: Toni encadena desgracias (cuadro eléctrico → hueco del ascensor → encerrado → 47 WhatsApps → se hace de noche → el cliente llama a otro electricista… su cuñado) → «¡Tiene que haber una forma mejor!» → «La hay.»
+- [ ] «El deporte más extremo del mundo: coger el teléfono con las manos llenas de yeso» (montaje de velada de lucha con rótulos gigantes que cruzan, sin voz; de @liquiddeath 13,6x)
+- [ ] «¿Qué es lo peor de estar debajo de un coche? Que no puedes coger el teléfono» + dato inventado «reduce los clientes enfadados un 47 %» (producto absurdo con tono de anuncio elegante; de @liquiddeath urna, 4,2x)

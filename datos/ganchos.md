@@ -129,3 +129,13 @@ Todo gancho se revisa con 3 preguntas antes de publicar; si falla una, se reescr
 - **Coro de personajes de serie, una línea cada uno** (@duolingo cumpleaños, 16,5 M, 18,8x, 12 s): barridos entre personajes,
   remate tierno; muy corto para que se repita.
 - Frases puente nuevas: «Te dijimos que estábamos trabajando en ello» · «¡Aquí está!» · «Y también…» · «¡Hemos pensado en todo!».
+
+### 29-nov (@liquiddeath, marca de humor absurdo, mediana 784k)
+- **Pregunta de teletienda + escalada de desgracias** (@liquiddeath agua de montaña, 4,9 M, 6,25x): «¿Alguna vez has intentado X tú
+  solo? Pero entonces…» y 8–9 desgracias cada vez más bestias, una cada 2–3 s, cada una con su plano; «Tiene que haber una forma
+  mejor» → «La hay» → eslogan doble. Engancha a los 3,4 s (primera caída). Adaptado en el clon del 30-M (Toni, 6 desgracias numeradas).
+- **Tarea cotidiana contada como deporte extremo** (@liquiddeath «parenting», 10,7 M, 13,6x): rótulo gigante que cruza la pantalla
+  «MOST EXTREME SPORT ON EARTH», montaje de velada de lucha, sin voz, 9 cortes cada 10 s.
+- **Producto imposible con tono elegante + dato inventado con porcentaje** (@liquiddeath urna con altavoz, 3,3 M, 4,2x):
+  «¿Qué es lo peor de estar muerto? Que no puedes escuchar música» · «reduce los fantasmas un 47 %».
+- Frases puente nuevas: «Pero entonces…» · «Y entonces…» · «Así que ahora…» · «Cuando por fin…» · «Tiene que haber una forma mejor» · «La hay».

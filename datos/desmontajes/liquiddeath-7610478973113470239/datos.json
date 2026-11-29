@@ -1,0 +1,77 @@
+{
+ "id": "liquiddeath-7610478973113470239",
+ "duracion_s": 43.7,
+ "cortes_s": [
+  5.53,
+  7.83,
+  12.17,
+  14.47,
+  16.07,
+  16.83,
+  17.6,
+  19.07,
+  20.8,
+  23.67,
+  32.13,
+  32.83,
+  33.63,
+  34.53,
+  35.43,
+  36.27,
+  37.87
+ ],
+ "cortes_por_10s": 3.9,
+ "palabras_por_s": 2.26,
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 4.6,
+   "texto": "Introducing the Eternal Playlist Urn from Liquid Death and Spotify,"
+  },
+  {
+   "ini": 4.6,
+   "fin": 8.0,
+   "texto": "the first ever urn with a built-in wireless speaker."
+  },
+  {
+   "ini": 8.0,
+   "fin": 10.2,
+   "texto": "What's the worst part about being dead?"
+  },
+  {
+   "ini": 10.2,
+   "fin": 12.0,
+   "texto": "You can't listen to music."
+  },
+  {
+   "ini": 12.0,
+   "fin": 16.0,
+   "texto": "Now you can enjoy all your favorite jams for eternity."
+  },
+  {
+   "ini": 16.0,
+   "fin": 23.6,
+   "texto": "Upload remains and you'll upgrade any post-life experience."
+  },
+  {
+   "ini": 23.6,
+   "fin": 28.2,
+   "texto": "Research shows that if you keep the dead happy, they're less likely to haunt you."
+  },
+  {
+   "ini": 28.2,
+   "fin": 32.2,
+   "texto": "Music has been shown to reduce hauntings by up to 47%."
+  },
+  {
+   "ini": 32.2,
+   "fin": 37.2,
+   "texto": "So give them what they're asking for with the latest innovation in being dead."
+  },
+  {
+   "ini": 37.2,
+   "fin": 43.2,
+   "texto": "Get the Eternal Playlist Urn now at liquiddeath.com slash Spotify."
+  }
+ ]
+}

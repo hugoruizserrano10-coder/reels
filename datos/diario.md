@@ -154,3 +154,26 @@
 
 - 2026-11-28 M (13:40 → 13:41): publicado clon absurdo @soyfranciscorivas «mantenimiento preventivo al teléfono» (climatización, video_listo, 55,7 s) como reel 18106649879022364 + historia 17914765479578963. El vídeo tenía 'Alcobendas', 'Tres Cantos' y 'Sanse' en avisos y chats (pendiente del análisis del 26-nov): se cambiaron en index.html/generar.py, se bajaron los 8 clips Mixkit, se re-renderizó solo la imagen con HyperFrames (~7 min con 1 worker) y se le puso la pista de audio del render anterior (mismo timing; así no hace falta Piper ni whisper). Control 15 puntos ok (4 corregido; 14 aviso: no cierra en bucle). Métricas (caché Windsor, sin refresco): 26-N antes/ahora 14 vistas, skip 82 %; 27-M Toni 126 (7,7 s, skip 50 %); 27-N fútsal 142 (7,0 s, skip 42 %). TikTok: soldados 663 vistas (9,7 s), loros 215 (6,4 s), fútsal 219 (4,6 s). 0 comentarios, 0 correos. Próxima vez: la tarea de análisis debe revisar nombres de lugar en pantalla ANTES de dejar un video_listo (grep de municipios en clones/*/index.html).
 - 2026-11-28 N (20:40): publicado Paco ep. 2 «telediario en la antena» (video_listo aprobado por Hugo, 45,8 s) como reel 17883270576629754 + historia 18134980537704887. TikTok programado en Metricool para las 20:45 (445753687; 2 de 20 este mes). Control 15 puntos ok (7 aviso: fontanero repite por ser serie). Métricas IG 7 días: tanque 240 vistas (11,2 s, skip 32 %), loros 152 (10,0 s, skip 39 %), Paco ep.1 142, fútsal 142 (6,9 s, skip 42 %), Toni 126 (7,7 s, skip 50 %), 28-M mini split a 8 h solo 11 vistas (10,8 s, skip 71 %). TikTok: soldados 663 (9,7 s), loros 215 (6,4 s), fútsal 219 (4,6 s), Toni 208 (3,0 s). 0 comentarios en IG, 0 correos de la web. Sin fallos (el clon local estaba en HEAD separado: git checkout main antes de pull).
+
+## Análisis 2026-11-29
+- Revisados 578 vídeos con descubrir.py: 457 de los perfiles habituales (TikTok + listados de YouTube) y 121 de 8 cuentas exploradas
+  (marcas con humor absurdo). **Nueva referente: @liquiddeath** (mediana 784k, 12 virales hasta 13,6x: anuncios absurdos con
+  escalada); @ryanair (78k, hasta 10x, humor de reacción) y @netflixes (89k) dan virales pero son memes de stitch o de series, poco
+  clonables. @nutterbutter sin virales. Fallan @zhcomicart, @lidlespana e @ikeaspain (sin vídeos) y @burgerkinges (1 vídeo).
+  Las habituales siguen sin virales nuevos de TikTok (6.º día). Make sigue sin webhook. 26 virales nuevos.
+- Desmontados 3 de @liquiddeath: agua de montaña (6,25x, 4,9 M, teletienda + escalada de desgracias), «parenting» (13,6x, 10,7 M,
+  deporte extremo sin voz) y la urna con altavoz (4,2x, 3,3 M, producto imposible + dato inventado).
+- **Clon (absurda, paso 2a)**: agua de montaña → `videos/2026-11-30-M.mp4` (41,3 s, electricista) +
+  `historias/2026-11-30-M-absurda-clon-liquiddeath.json`, sale el **lunes 30-nov a las 13:40**. «¿Alguna vez has intentado coger
+  TODAS las llamadas tú solo?» → Toni (vuelve el personaje del 27-M): cuadro eléctrico → hueco del ascensor → encerrado → 47
+  WhatsApps → se hace de noche → el cliente llama a otro electricista… «que encima es tu cuñado» → «¡Tiene que haber una forma
+  mejor!» (b/n) → «La hay.» (la jefa en brillo de teletienda: llamadas, WhatsApp, citas, 24 h) → «Trabajos peligrosos. Clientes
+  atendidos.» → Comenta RECEPCIÓN. Control 10/10, -13,9 LUFS, sin municipios, 3 rondas de fotogramas. Música Mixkit 322 (nueva).
+- Ideas: (1) «el deporte más extremo del mundo: coger el teléfono con las manos llenas de yeso» (velada de lucha, sin voz);
+  (2) «¿Qué es lo peor de estar debajo de un coche? Que no puedes coger el teléfono» + dato inventado; (3) la escalada sirve de
+  plantilla para cualquier oficio («¿Alguna vez has intentado contestar WhatsApps con tinte en las manos?» para peluquería).
+- **Comparación con lo nuestro (Windsor, 7 días)**: **Paco ep. 2 telediario (28-N) es el mejor en retención: 182 vistas, 13,8 s de
+  media, skip 29 %** (supera al tanque: 240, 11,2 s, 32 %). Loros 152 (10,0 s), Paco ep. 1 142, fútsal 142, Toni 126 (7,7 s); el
+  mini split (28-M) se queda en 22 (5,7 s, skip 72 %) y los clones de anuncio/texto en 5–15. Confirmado por 5.º día: personaje de
+  serie + absurdo en dibujo es lo que funciona, y la serie mejora al repetir personaje (Paco ep. 2 > ep. 1). Por eso el clon de
+  hoy recupera a Toni en vez de inventar un personaje nuevo.

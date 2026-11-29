@@ -1,0 +1,31 @@
+{
+ "id": "2026-11-30-M-absurda-clon-liquiddeath",
+ "tipo": "video_listo",
+ "video_listo": "videos/2026-11-30-M.mp4",
+ "formato": "absurda-dibujo, clon de parodia de teletienda con escalada de desgracias",
+ "proyecto": "clones/liquiddeath-teletienda/",
+ "clon_de": "https://www.tiktok.com/@liquiddeath/video/7636807987838913822",
+ "clon_info": "@liquiddeath «Ever tried to source Liquid Death Mountain Water on your own?»: 4,9 M vistas, 6,25x su mediana. Se copia la estructura (pregunta de teletienda → 6 desgracias encadenadas cada 2-3 s → «¡Tiene que haber una forma mejor!» en blanco y negro → «La hay.» con el producto en brillo morado → eslogan doble blanco/dorado en paisaje nocturno), no el metraje, la voz ni la música.",
+ "tipo_negocio": "electricista (Toni, personaje del 27-M)",
+ "tipo_gancho": "pregunta de teletienda en pantalla «¿Alguna vez has intentado coger TODAS las llamadas tú solo?» con Toni y el móvil sonando desde el fotograma 0; escalada absurda numerada (1. el cuadro eléctrico … 6. el cliente); giro «que encima es tu cuñado» a los 21,5 s; segundo gancho «¡Tiene que haber una forma mejor!» a los 23 s",
+ "musica": "mixkit-322 («Life's a Movie», desde el s 8) a 0,2",
+ "duracion_s": 41.3,
+ "cta": "Comenta RECEPCIÓN",
+ "caption": "¿Alguna vez has intentado coger TODAS las llamadas tú solo? ⚡ Toni lo intentó: cuadro eléctrico, ascensor, 47 WhatsApps… y el cliente acabó llamando a su cuñado. Tiene que haber una forma mejor: una recepcionista con IA que coge tus llamadas, contesta los WhatsApps y agenda las citas las 24 horas. (Lo del ascensor es broma; la recepcionista es de verdad.) Comenta RECEPCIÓN y te la montamos 👇 #electricista #autonomos #humor #inteligenciaartificial",
+ "tiktok": "¿Alguna vez has intentado coger TODAS las llamadas tú solo? ⚡ Tiene que haber una forma mejor. Comenta RECEPCIÓN 👇 #electricista #humor #autonomos #inteligenciaartificial",
+ "variante": "primer clon de 'teletienda + escalada de desgracias': comparar retención con Toni (27-M, 126 vistas) y con el blíster de Paco (29-M); vuelve Toni como personaje de serie",
+ "control": {
+  "fecha": "2026-11-29",
+  "1_investigacion": "ok: viral desmontado en datos/desmontajes/liquiddeath-7636807987838913822 con ficha",
+  "2_gancho": "ok: brillo de teletienda + Toni + móvil vibrando desde el fotograma 0; pregunta grande en 0,05 s",
+  "3_se_entiende": "ok: subtítulos 1-3 palabras en el tercio central; frases clave en grande sin subtítulo duplicado; hojas de fotogramas revisadas en 3 rondas (caras tapadas por subtítulos, puertas del ascensor, flash blanco que lavaba la escena 1, cuñado fuera de sitio: corregido)",
+  "4_sin_errores": "ok: lo que hace la recepcionista es real (llamadas, WhatsApp, agenda, 24 h); las desgracias son un chiste evidente y la descripción lo aclara",
+  "5_audio": "ok: voz Piper davefx (locutor serio, 3 palabras/s como el viral) + música Mixkit 322 a 0,2 + 39 efectos; -13,9 LUFS",
+  "6_derechos": "ok: todo dibujado, voz Piper, música Mixkit, SFX libres; nada del vídeo de Liquid Death",
+  "7_variedad": "ok: electricista (el 29-M es fontanero)",
+  "8_cta_descripcion": "ok: sin municipios (grep en index.html: 0)",
+  "9_duracion_formato": "ok: 1080x1920, 41,3 s, última imagen con la marca y el CTA",
+  "10_aprendizaje": "ok: 'variante' indicada",
+  "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 23 s, escalada por pasos numerados, subtítulos en el tercio central, 41 s"
+ }
+}

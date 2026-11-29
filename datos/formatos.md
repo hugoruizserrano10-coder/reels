@@ -102,3 +102,12 @@ situación absurda (regla de tres) → «¡Hemos pensado en todo!» + pegatinas 
 «Comenta RECEPCIÓN» (bucle). Blíster naranja arriba / verde abajo, título Archivo Black amarillo con borde azul, burbuja de
 plástico con la jefa dentro, insignias redondas. Plantilla: `clones/scrubdaddy-blister/` (voz.py + gen.py). ~39 s, render ~5 min.
 Ojo: para escalar un `<g>` de SVG desde un punto usar `svgOrigin: "x y"` (con `transformOrigin` en px se desplaza).
+
+## P. "Teletienda + escalada de desgracias" en dibujo (clon del 29-nov, @liquiddeath 6,25x / 4,9 M)
+Fondo de anuncio (brillo morado con rayos girando y destellos) + personaje con el móvil vibrando y la pregunta «¿Alguna vez has
+intentado…?» en grande → 6 desgracias encadenadas, cada una con su escena y un rótulo amarillo numerado arriba («1. EL CUADRO
+ELÉCTRICO»…), empujón de cámara y su efecto (chispazo, caída, puertas, notificaciones) → remate absurdo con sello rojo («TU
+CUÑADO») → «¡Tiene que haber una forma mejor!» en blanco y negro (CSS grayscale) → «La hay.» con la jefa apareciendo en el brillo y
+pegatinas de lo que hace → eslogan doble blanco/dorado sobre montañas nocturnas + «Comenta RECEPCIÓN». Voz de locutor serio
+(davefx, ~3 palabras/s). Plantilla: `clones/liquiddeath-teletienda/` (voz.py + gen.py). ~41 s, render ~5,5 min.
+Ojo: en SVG no animar x/y de un `<g>` que ya tiene `transform` (envolverlo); no encadenar dos `fromTo` sobre el mismo elemento.
