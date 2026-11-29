@@ -28,7 +28,7 @@ fontanero Paco (142 vis.) son los reels que más retienen. Clones "de anuncio" c
 - [ ] La peluquera que contesta WhatsApps con los pies mientras corta el pelo → el cliente acaba con un corte en zigzag → IA
 - [x] (27-M, clon de @zachking «a message to all AI») El electricista que se clonó para coger el teléfono: «Este es un mensaje para todas las llamadas perdidas» → 5 Tonis se pelean por el móvil → «mi jefa va a acabar con vosotras» → IA
 - [ ] La clínica que pidió a los pacientes que pidieran cita por paloma mensajera → la sala de espera llena de palomas → IA
-- [ ] El taller que puso al gato de recepcionista: el gato tira el móvil de la mesa cada vez que suena → IA
+- [x] (29-N) El taller que puso al gato de recepcionista: el gato tira el móvil de la mesa cada vez que suena → IA
 - [ ] El fisio que contesta llamadas en mitad del masaje: el paciente acaba hecho un nudo → IA
 - [ ] Dato real: en Japón hubo un hotel atendido por robots dinosaurio → "tu negocio no necesita un dinosaurio, solo esto" → IA
 - [ ] Dato real: la primera llamada de teléfono de la historia (Bell, 1876) → 150 años después, tu negocio sigue sin cogerlo → IA
