@@ -208,3 +208,10 @@
   locutor/anuncio (blíster, teletienda): por eso hoy se clona un meme de diálogo con 3 voces. Fuera pasa lo mismo: los virales de
   animación del día son conversaciones cortas con remate.
 - 2026-11-30 M (13:42): publicado el clon Liquid Death (Toni electricista, video_listo) en IG reel + historia; control 15/15 ok; medido 29-M a 24 h (135 vistas, 6,8 s, skip 41 %). Sin incidencias.
+- 2026-11-30 N (20:40): a las 20:25 no había historia N preparada (la tarea de análisis dejó solo el clon del 01-dic M). Sin tiempo para
+  generar una nueva, se adelantó el clon Paco ep. 4 «comercial pesado» (63,6 s, control ok, revisado fotograma 0/final y -13,9 LUFS)
+  → `videos/2026-11-30-N.mp4`. IG reel media 18123752516279223 (sin historia: >60 s). TikTok programado en Metricool 20:45
+  (id 448332387, 3/20 del mes). Medidos 25-M/N y 28-M/N a 72 h, 29-N a 24 h (204 vistas, 12,6 s, skip 31 %). Sin comentarios.
+  **PENDIENTE: el 01-dic M ya no tiene clon** → la tarea de análisis del 01-dic tiene que preparar el clon para ese mismo día
+  (o la de 13:25 crea uno). **Cambio para que no se repita**: la tarea de análisis debe dejar también la historia N del día
+  (o la ejecución de 13:25 prepararla al terminar), para que a las 20:25 solo haya que pasar el control y publicar.
