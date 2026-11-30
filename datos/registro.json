@@ -779,7 +779,18 @@
     "14_bucle": "ok (vuelve a la antena: «¿Y la escalera, para cuándo?»)",
     "15_duracion": "ok 39 s"
    },
-   "metricas_24h": null,
+   "metricas_24h": {
+    "media_views": 135,
+    "media_reach": 124,
+    "media_reel_avg_watch_time": 6829,
+    "media_reel_skip_rate": 0.407,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "medido": "2026-11-30 13:27",
+    "pct_visto": 0.175
+   },
    "metricas_72h": null,
    "tiktok": "no (franja M)"
   },
@@ -819,6 +830,39 @@
     "14_bucle": "ok: final = escena inicial",
     "15_duracion": "aviso: 39 s (objetivo 40–50, mínimo 25)"
    }
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora_publicacion": "13:42",
+   "franja": "M",
+   "historia": "2026-11-30-M-absurda-clon-liquiddeath",
+   "video": "videos/2026-11-30-M.mp4",
+   "media_id": "18099773789652842",
+   "story_id": "18159364180534163",
+   "duracion_s": 41.3,
+   "formato": "absurda-dibujo, clon de parodia de teletienda con escalada de desgracias",
+   "clon_de": "https://www.tiktok.com/@liquiddeath/video/7636807987838913822",
+   "variante": "primer clon de 'teletienda + escalada de desgracias': comparar retención con Toni (27-M, 126 vistas) y con el blíster de Paco (29-M); vuelve Toni como personaje de serie",
+   "tipo_negocio": "electricista (Toni, personaje del 27-M)",
+   "tipo_gancho": "pregunta de teletienda en pantalla «¿Alguna vez has intentado coger TODAS las llamadas tú solo?» con Toni y el móvil sonando desde el fotograma 0; escalada absurda numerada (1. el cuadro eléctrico … 6. el cliente); giro «que encima es tu cuñado» a los 21,5 s; segundo gancho «¡Tiene que haber una forma mejor!» a los 23 s",
+   "musica": "mixkit-322 («Life's a Movie», desde el s 8) a 0,2",
+   "cta": "Comenta RECEPCIÓN",
+   "control": {
+    "fecha": "2026-11-30 13:29 (repaso antes de publicar: 1080x1920, 41,3 s, -13,9 LUFS, URL raw 200, 6 fotogramas revisados, caption sin municipios)",
+    "1_investigacion": "ok: viral desmontado en datos/desmontajes/liquiddeath-7636807987838913822 con ficha",
+    "2_gancho": "ok: brillo de teletienda + Toni + móvil vibrando desde el fotograma 0; pregunta grande en 0,05 s",
+    "3_se_entiende": "ok: subtítulos 1-3 palabras en el tercio central; frases clave en grande sin subtítulo duplicado; hojas de fotogramas revisadas en 3 rondas (caras tapadas por subtítulos, puertas del ascensor, flash blanco que lavaba la escena 1, cuñado fuera de sitio: corregido)",
+    "4_sin_errores": "ok: lo que hace la recepcionista es real (llamadas, WhatsApp, agenda, 24 h); las desgracias son un chiste evidente y la descripción lo aclara",
+    "5_audio": "ok: voz Piper davefx (locutor serio, 3 palabras/s como el viral) + música Mixkit 322 a 0,2 + 39 efectos; -13,9 LUFS",
+    "6_derechos": "ok: todo dibujado, voz Piper, música Mixkit, SFX libres; nada del vídeo de Liquid Death",
+    "7_variedad": "ok: electricista (el 29-M es fontanero)",
+    "8_cta_descripcion": "ok: sin municipios (grep en index.html: 0)",
+    "9_duracion_formato": "ok: 1080x1920, 41,3 s, última imagen con la marca y el CTA",
+    "10_aprendizaje": "ok: 'variante' indicada",
+    "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 23 s, escalada por pasos numerados, subtítulos en el tercio central, 41 s"
+   },
+   "metricas_24h": null,
+   "metricas_72h": null
   }
  ],
  "cuenta_tiktok": {

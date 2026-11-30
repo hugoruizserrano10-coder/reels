@@ -207,3 +207,4 @@
   anuncio/texto 5–15. Lo que mejor retiene son los episodios con **diálogo entre personajes** (telediario, gato) frente a los de
   locutor/anuncio (blíster, teletienda): por eso hoy se clona un meme de diálogo con 3 voces. Fuera pasa lo mismo: los virales de
   animación del día son conversaciones cortas con remate.
+- 2026-11-30 M (13:42): publicado el clon Liquid Death (Toni electricista, video_listo) en IG reel + historia; control 15/15 ok; medido 29-M a 24 h (135 vistas, 6,8 s, skip 41 %). Sin incidencias.
