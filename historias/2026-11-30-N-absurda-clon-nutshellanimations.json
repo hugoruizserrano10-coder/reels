@@ -1,7 +1,7 @@
 {
- "id": "2026-12-01-M-absurda-clon-nutshellanimations",
+ "id": "2026-11-30-N-absurda-clon-nutshellanimations",
  "tipo": "video_listo",
- "video_listo": "videos/2026-12-01-M.mp4",
+ "video_listo": "videos/2026-11-30-N.mp4",
  "formato": "absurda-dibujo a línea negra, clon de meme animado «WAIT FOR IT… 💀» (troleo a una llamada comercial)",
  "proyecto": "clones/nutshell-comercial/",
  "clon_de": "https://www.tiktok.com/@nutshellanimations/video/7508023986710711608",
@@ -27,5 +27,6 @@
   "9_duracion_formato": "ok: 1080x1920, 63,6 s (el original 57,8 s), última imagen con la marca y el CTA",
   "10_aprendizaje": "ok: 'variante' indicada",
   "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 6,5 s y remate a 41 s, un plano cada ~1,9 s; aviso: 63 s es largo, si retiene poco probar a recortar el bloque del comercial"
- }
+ },
+ "nota_franja": "Preparado para 01-dic M; adelantado a 30-nov N porque no había historia N lista a las 20:25 (respaldo previsto en CONTROL/plan 3c)."
 }
