@@ -111,3 +111,11 @@ CUÑADO») → «¡Tiene que haber una forma mejor!» en blanco y negro (CSS gra
 pegatinas de lo que hace → eslogan doble blanco/dorado sobre montañas nocturnas + «Comenta RECEPCIÓN». Voz de locutor serio
 (davefx, ~3 palabras/s). Plantilla: `clones/liquiddeath-teletienda/` (voz.py + gen.py). ~41 s, render ~5,5 min.
 Ojo: en SVG no animar x/y de un `<g>` que ya tiene `transform` (envolverlo); no encadenar dos `fromTo` sobre el mismo elemento.
+
+## Q. "Meme animado a línea negra con diálogo" (clon del 30-nov, @nutshellanimations 6,9x / 2,8 M)
+Fondo blanco, dibujo a línea negra gruesa (solo las gorras naranjas y el mono azul de Paco en color), rótulo rojo fijo «ESPERA AL
+FINAL…» (Bangers) + calavera dibujada y debajo la frase en mayúsculas (Comic Neue 700, 54 px) sobre una banda blanca. Un plano por
+frase (primeros planos alternos de cada personaje, zoom lento y algún golpe), bocas abierta/cerrada siguiendo las palabras de
+whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de teléfono, Paco davefx grave). Remate en un objeto
+(libreta manuscrita Gochi Hand con subrayado rojo). Plantilla: `clones/nutshell-comercial/` (voz.py + gen.py). ~64 s, render ~3 min
+(el más rápido hasta ahora: sin filtros SVG). Revisar con `snapshot --at` antes de renderizar.

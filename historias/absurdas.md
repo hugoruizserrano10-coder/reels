@@ -47,3 +47,5 @@ fontanero Paco (142 vis.) son los reels que más retienen. Clones "de anuncio" c
 - [x] (29-nov, clon 30-M de @liquiddeath 6,25x) Teletienda «¿Alguna vez has intentado coger TODAS las llamadas tú solo?»: Toni encadena desgracias (cuadro eléctrico → hueco del ascensor → encerrado → 47 WhatsApps → se hace de noche → el cliente llama a otro electricista… su cuñado) → «¡Tiene que haber una forma mejor!» → «La hay.»
 - [ ] «El deporte más extremo del mundo: coger el teléfono con las manos llenas de yeso» (montaje de velada de lucha con rótulos gigantes que cruzan, sin voz; de @liquiddeath 13,6x)
 - [ ] «¿Qué es lo peor de estar debajo de un coche? Que no puedes coger el teléfono» + dato inventado «reduce los clientes enfadados un 47 %» (producto absurdo con tono de anuncio elegante; de @liquiddeath urna, 4,2x)
+
+- (30-nov, clon @nutshellanimations) **La jefa y el comercial pesado**: Paco bajo el fregadero, la jefa coge la llamada del comercial de luz y le dicta S-O-Y-T-O-N-T-O; luego da cita a un cliente de verdad. → 01-dic M. Secuelas: encuestador, «¿es usted el titular?», el del seguro del móvil.

@@ -92,6 +92,17 @@
    "usuario": "liquiddeath",
    "motivo": "marca de humor absurdo (anuncios con escalada de desgracias, productos imposibles); mediana 784k, 12 virales hasta 13,6x (29-nov)",
    "tiktok": "https://www.tiktok.com/@liquiddeath"
+  },
+  {
+   "usuario": "nutshellanimations",
+   "tiktok": "https://www.tiktok.com/@nutshellanimations",
+   "motivo": "(30-nov) memes animados de situaciones cotidianas a línea negra (rótulo rojo «WAIT FOR IT… 💀» / «POV:»), mediana 405k, virales hasta 6,9x; el de la llamada de estafa (2,8 M) es nuestro nicho: llamadas. Se descarga bien"
+  },
+  {
+   "usuario": "ricoanimations0",
+   "tiktok": "https://www.tiktok.com/@ricoanimations0",
+   "motivo": "(30-nov) animación muda de gags cortos (8-15 s), mediana 419k, virales hasta 19x. Vigilar 2 semanas",
+   "no_usar": "tiktok @ricoanimations es privada"
   }
  ],
  "umbral_viral": 3.0,
@@ -110,6 +121,7 @@
   "2026-11-27: tiktok @zack.d.films falla («Unable to extract secondary user ID»); youtube.com/@ZackDFilms/shorts lista bien (mediana 4,7 M) pero no descarga. @zackdfilms y @zackdfilms1 en TikTok son copias, no el creador.",
   "2026-11-27: tiktok @historiaparatontos (mediana 128k) es historia/política: no sirve para absurdas. @historiasconcarlos, @datocurioso, @cuentoscortos casi sin vistas; @elmundoalreves privada.",
   "2026-11-28: tiktok @srpelo y @jaidenanimations sin vídeos; @illymation «Unable to extract secondary user ID»; @theodd1sout (5 vídeos) y @domics (1) casi vacías",
-  "2026-11-29: tiktok @zhcomicart, @lidlespana e @ikeaspain sin vídeos; @burgerkinges 1 vídeo; @nutterbutter sin virales (mediana 471k); @ryanair y @netflixes dan virales pero son stitch/memes de series, poco clonables"
+  "2026-11-29: tiktok @zhcomicart, @lidlespana e @ikeaspain sin vídeos; @burgerkinges 1 vídeo; @nutterbutter sin virales (mediana 471k); @ryanair y @netflixes dan virales pero son stitch/memes de series, poco clonables",
+  "(30-nov) TikTok: @blobbyclips y @ricoanimations privadas; @sumahofriends no se lista; @avenuanimations y @lifedoodles casi vacías/otra cuenta. YouTube Shorts de búsqueda: no se descargan sin sesión."
  ]
 }

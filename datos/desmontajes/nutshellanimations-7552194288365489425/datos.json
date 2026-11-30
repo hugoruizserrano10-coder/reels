@@ -1,0 +1,31 @@
+{
+ "id": "nutshellanimations-7552194288365489425",
+ "duracion_s": 15.0,
+ "cortes_s": [
+  7.54
+ ],
+ "cortes_por_10s": 0.7,
+ "palabras_por_s": 2.14,
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 2.8,
+   "texto": "He said that you could let it go"
+  },
+  {
+   "ini": 2.8,
+   "fin": 7.4,
+   "texto": "When I wouldn't catch a hung up on somebody that you used to know"
+  },
+  {
+   "ini": 7.4,
+   "fin": 10.6,
+   "texto": "But you didn't have to cut me off"
+  },
+  {
+   "ini": 10.6,
+   "fin": 11.6,
+   "texto": "Make a..."
+  }
+ ]
+}

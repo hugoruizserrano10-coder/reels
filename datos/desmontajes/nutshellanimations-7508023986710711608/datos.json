@@ -1,0 +1,260 @@
+{
+ "id": "nutshellanimations-7508023986710711608",
+ "duracion_s": 57.8,
+ "cortes_s": [
+  3.38,
+  4.12,
+  5.04,
+  7.0,
+  7.12,
+  7.92,
+  9.12,
+  9.92,
+  10.33,
+  10.46,
+  13.83,
+  14.79,
+  16.12,
+  18.5,
+  21.46,
+  24.04,
+  25.46,
+  26.25,
+  26.33,
+  27.33,
+  27.38,
+  27.67,
+  27.79,
+  29.12,
+  30.38,
+  31.92,
+  32.0,
+  34.33,
+  36.17,
+  37.83,
+  38.17,
+  39.71,
+  40.67,
+  40.79,
+  42.83,
+  44.79,
+  46.0,
+  46.38,
+  47.67,
+  49.12,
+  49.25,
+  49.67,
+  51.71,
+  53.25,
+  53.67,
+  54.17,
+  56.33,
+  56.67,
+  56.71,
+  56.79
+ ],
+ "cortes_por_10s": 8.7,
+ "palabras_por_s": 2.94,
+ "transcripcion": [
+  {
+   "ini": 0.2,
+   "fin": 2.2,
+   "texto": "Mamma, tienes un teléfono."
+  },
+  {
+   "ini": 2.2,
+   "fin": 3.5,
+   "texto": "Es de ScamLightly."
+  },
+  {
+   "ini": 3.5,
+   "fin": 5.2,
+   "texto": "Ignora. Es un teléfono de Scam."
+  },
+  {
+   "ini": 5.2,
+   "fin": 7.2,
+   "texto": "Eh, eh, no hoy, chica."
+  },
+  {
+   "ini": 7.2,
+   "fin": 8.1,
+   "texto": "¡Hola!"
+  },
+  {
+   "ini": 8.1,
+   "fin": 9.2,
+   "texto": "Hola mamma, quiero..."
+  },
+  {
+   "ini": 9.2,
+   "fin": 10.1,
+   "texto": "Soy un señor."
+  },
+  {
+   "ini": 10.1,
+   "fin": 11.7,
+   "texto": "Bien, señor. Hola, señor."
+  },
+  {
+   "ini": 11.7,
+   "fin": 14.0,
+   "texto": "Mi nombre es Samantha, de ABC Bank."
+  },
+  {
+   "ini": 14.0,
+   "fin": 14.9,
+   "texto": "Bro, eso es un chifrón."
+  },
+  {
+   "ini": 14.9,
+   "fin": 18.6,
+   "texto": "Sin embargo, hay una actividad fraudera en tu cuenta de bancada."
+  },
+  {
+   "ini": 18.6,
+   "fin": 19.5,
+   "texto": "¡Oh, no!"
+  },
+  {
+   "ini": 19.5,
+   "fin": 21.5,
+   "texto": "¡Ya, ya! ¡Suscríbete, por supuesto!"
+  },
+  {
+   "ini": 21.5,
+   "fin": 24.1,
+   "texto": "Alguien te sacó todo de tu dinero."
+  },
+  {
+   "ini": 24.1,
+   "fin": 25.6,
+   "texto": "¿Qué vamos a hacer?"
+  },
+  {
+   "ini": 25.6,
+   "fin": 27.8,
+   "texto": "¡No te preocupes! ¡Me puedo Scam! ¡Me lo digo!"
+  },
+  {
+   "ini": 27.8,
+   "fin": 29.3,
+   "texto": "¡Me puedo salvar!"
+  },
+  {
+   "ini": 29.3,
+   "fin": 30.5,
+   "texto": "¡Oh, gracias Samantha!"
+  },
+  {
+   "ini": 30.5,
+   "fin": 34.5,
+   "texto": "Yo solo necesito tu información de cuenta y voy a tener todo el dinero en tu cuenta."
+  },
+  {
+   "ini": 34.5,
+   "fin": 36.3,
+   "texto": "Ok, ok, aquí es mi número de cuenta."
+  },
+  {
+   "ini": 36.3,
+   "fin": 37.1,
+   "texto": "¿Por qué?"
+  },
+  {
+   "ini": 37.1,
+   "fin": 37.9,
+   "texto": "Zero."
+  },
+  {
+   "ini": 37.9,
+   "fin": 38.4,
+   "texto": "¿Yá?"
+  },
+  {
+   "ini": 38.4,
+   "fin": 39.1,
+   "texto": "¿U?"
+  },
+  {
+   "ini": 39.1,
+   "fin": 39.8,
+   "texto": "¿Un score?"
+  },
+  {
+   "ini": 39.8,
+   "fin": 40.8,
+   "texto": "¿Un score?"
+  },
+  {
+   "ini": 40.8,
+   "fin": 43.0,
+   "texto": "No hay un score en Banger Town, el número."
+  },
+  {
+   "ini": 43.0,
+   "fin": 44.1,
+   "texto": "Esta es ok, es nuevo."
+  },
+  {
+   "ini": 44.1,
+   "fin": 44.9,
+   "texto": "¡Tenemos que escribir!"
+  },
+  {
+   "ini": 44.9,
+   "fin": 46.1,
+   "texto": "¿Ideas?"
+  },
+  {
+   "ini": 46.1,
+   "fin": 46.6,
+   "texto": "Uh-huh."
+  },
+  {
+   "ini": 46.6,
+   "fin": 47.3,
+   "texto": "¿Tienes?"
+  },
+  {
+   "ini": 47.3,
+   "fin": 47.8,
+   "texto": "¿Tienes?"
+  },
+  {
+   "ini": 47.8,
+   "fin": 49.8,
+   "texto": "Esto parece un poco extraño, pero ok."
+  },
+  {
+   "ini": 49.8,
+   "fin": 50.7,
+   "texto": "Ok, está terminado."
+  },
+  {
+   "ini": 50.7,
+   "fin": 51.8,
+   "texto": "Ahora reúdame."
+  },
+  {
+   "ini": 51.8,
+   "fin": 53.8,
+   "texto": "¿Tienes, idiota?"
+  },
+  {
+   "ini": 53.8,
+   "fin": 54.3,
+   "texto": "¡Oh!"
+  },
+  {
+   "ini": 54.3,
+   "fin": 56.3,
+   "texto": "¡No me llamas de nuevo o voy a instalar a tu mamá!"
+  },
+  {
+   "ini": 56.9,
+   "fin": 57.8,
+   "texto": "¡No de nuevo!"
+  }
+ ]
+}

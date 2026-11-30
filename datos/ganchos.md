@@ -139,3 +139,14 @@ Todo gancho se revisa con 3 preguntas antes de publicar; si falla una, se reescr
 - **Producto imposible con tono elegante + dato inventado con porcentaje** (@liquiddeath urna con altavoz, 3,3 M, 4,2x):
   «¿Qué es lo peor de estar muerto? Que no puedes escuchar música» · «reduce los fantasmas un 47 %».
 - Frases puente nuevas: «Pero entonces…» · «Y entonces…» · «Así que ahora…» · «Cuando por fin…» · «Tiene que haber una forma mejor» · «La hay».
+
+### 30-nov (@nutshellanimations y @ricoanimations0, memes animados)
+- **«WAIT FOR IT… 💀» fijo arriba + situación universal que alguien va a darle la vuelta** (@nutshellanimations llamada de estafa,
+  2,8 M, 6,9x): rótulo rojo con calavera todo el vídeo (promesa de remate) y la frase en mayúsculas pequeñas debajo; en 5 s el
+  niño dice «hoy no, listillo» y ya sabemos que va a trolear. El remate llega por un dictado letra a letra («léemelo» → YOU_IDIOT).
+  Adaptado: «ESPERA AL FINAL… 💀» → la jefa dicta S-O-Y-T-O-N-T-O al comercial pesado (clon del 01-dic M). Nuestro nicho puro: llamadas.
+- **«POV: creías que el micro estaba silenciado 💀»** (@nutshellanimations, 2,4 M, 5,9x, 15 s): el rótulo cuenta el remate y la
+  gracia es esperar el corte a la videollamada. Idea: «POV: creías que el manos libres estaba apagado».
+- **«POV: haciendo los deberes en el último minuto»** (@ricoanimations0, 5,1 M, 12,2x, 9 s, sin voz, bucle sin cortes): ojeras +
+  amenaza que asoma. Idea: «POV: contestas los WhatsApps a las 23:58».
+- Frases puente nuevas: «Pone: …» · «Ni lo cojas» · «Hoy no, campeón» · «Ojo, que eso es una técnica» · «Usted siga» · «Léamelo entero».

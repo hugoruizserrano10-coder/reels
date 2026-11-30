@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-01-M-absurda-clon-nutshellanimations",
+ "tipo": "video_listo",
+ "video_listo": "videos/2026-12-01-M.mp4",
+ "formato": "absurda-dibujo a línea negra, clon de meme animado «WAIT FOR IT… 💀» (troleo a una llamada comercial)",
+ "proyecto": "clones/nutshell-comercial/",
+ "clon_de": "https://www.tiktok.com/@nutshellanimations/video/7508023986710711608",
+ "clon_info": "@nutshellanimations «Scam call 😳» (anim. RedFlowerCrown): 2,8 M vistas, 6,9x su mediana. Se copia la estructura (suena → «pone: scam likely» → «ignóralo» → «hoy no» → guion del estafador señalado como «técnica» → «yo le estafo, digo, le salvo» → dictado letra a letra → «léemelo» → libreta → enfado) y el estilo (línea negra sobre blanco, rótulo rojo con calavera arriba y la frase debajo, un plano por frase), no los dibujos, las voces ni el texto.",
+ "tipo_negocio": "fontanero (Paco, ep. 4 de la serie; la jefa es su recepcionista de bolsillo del ep. 3)",
+ "tipo_gancho": "promesa de remate «ESPERA AL FINAL… 💀» fija arriba + móvil vibrando con aviso «Llamada entrante: COMERCIAL PESADO» desde el fotograma 0; «Hoy no, campeón» a los 6,5 s; tensión del dictado 30-39 s; remate SOYTONTO a los 41 s; giro a norte.local a los 45 s",
+ "musica": "mixkit-738 a 0,07 (casi solo voces, como el original) + 23 efectos",
+ "duracion_s": 63.6,
+ "cta": "Comenta RECEPCIÓN",
+ "caption": "Le llamó el comercial pesado… y lo cogió su recepcionista 😏📞 Paco estaba debajo del fregadero, así que contestó la jefa: le dictó el «número de contrato» letra a letra y el comercial acabó leyendo SOY TONTO. Y a la siguiente llamada, un cliente con una fuga: cita el martes a las 10. Eso es lo que hace una recepcionista con IA: coge tus llamadas, contesta WhatsApp y agenda citas las 24 horas. (Lo del dictado es broma; lo de coger todas las llamadas es de verdad.) Comenta RECEPCIÓN y te la montamos 👇 #fontanero #autonomos #humor #inteligenciaartificial",
+ "tiktok": "Le llamó el comercial pesado… y lo cogió su recepcionista 😏📞 Espera al final. Comenta RECEPCIÓN 👇 #fontanero #humor #autonomos #inteligenciaartificial",
+ "variante": "primer clon de meme animado con diálogo entre personajes (3 voces) en blanco y negro: comparar con Paco ep. 2 (diálogo, 16 s de media) y con el gato (29-N, 11,9 s)",
+ "control": {
+  "fecha": "2026-11-30",
+  "1_investigacion": "ok: viral desmontado en datos/desmontajes/nutshellanimations-7508023986710711608 con ficha",
+  "2_gancho": "ok: móvil vibrando + aviso de llamada desde el fotograma 0 y rótulo «ESPERA AL FINAL…»; primera frase a 0,1 s",
+  "3_se_entiende": "ok: frase en mayúsculas 54 px bajo el rótulo, banda blanca para que no la tapen los primeros planos; 2 rondas de fotogramas (móvil del suelo cortado, llave inglesa sobre la cara de Paco, puño sobre los cascos y frases huérfanas: corregido); whisper sobre el render entiende todo el guion",
+  "4_sin_errores": "ok: empresa del comercial inventada (Energías Superahorro); lo que hace la recepcionista es real (llamadas, WhatsApp, citas, 24 h); la descripción aclara que el dictado es broma",
+  "5_audio": "ok: 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de teléfono, Paco davefx grave), 2,7 palabras/s; -13,9 LUFS",
+  "6_derechos": "ok: todo dibujado, voces Piper, música Mixkit, SFX libres, fuentes Google (OFL); nada del vídeo original",
+  "7_variedad": "aviso: fontanero (Paco) como el 29-M, por ser serie; el 30-M es electricista",
+  "8_cta_descripcion": "ok: sin municipios (grep en index.html: 0)",
+  "9_duracion_formato": "ok: 1080x1920, 63,6 s (el original 57,8 s), última imagen con la marca y el CTA",
+  "10_aprendizaje": "ok: 'variante' indicada",
+  "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 6,5 s y remate a 41 s, un plano cada ~1,9 s; aviso: 63 s es largo, si retiene poco probar a recortar el bloque del comercial"
+ }
+}

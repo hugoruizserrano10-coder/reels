@@ -179,3 +179,31 @@
   hoy recupera a Toni en vez de inventar un personaje nuevo.
 - 2026-11-29 M (13:40): publicado clon absurdo @scrubdaddy «recepcionista de bolsillo» (Paco ep. 3, video_listo, 39,0 s) como reel 18121783613096002 + historia 17965231629253067. Control 15 puntos ok (7 aviso: fontanero repite por ser serie; -14,8 LUFS re-medido, sin municipios). Métricas IG: Paco ep. 2 (28-N) 184 vistas, 13,9 s de media, skip 28 % (el mejor en retención); fútsal 142 (6,9 s, skip 42 %); Toni 126 (7,7 s, skip 50 %); mini split (28-M) 23 (5,4 s, skip 74 %). TikTok: soldados 663 (9,7 s), Paco ep. 2 208 (7,0 s), loros 216 (6,3 s). 0 comentarios en IG, 0 correos. Sin fallos (add_repo no está como herramienta, pero el push con el remoto ya configurado funciona).
 - 2026-11-29 N (20:40): no había historia N preparada → hecha en la propia ejecución (15 min): «el gato recepcionista del taller» (Michi, taller mecánico, dibujo HyperFrames, propios/taller-gato/, 39,2 s) → reel 18136841227600017 + historia 18106960796644265. Control 15 puntos (3 corregidos tras fotogramas: subtítulos tapaban la cara → top 880; placa cortada; marca sobre el rótulo). TikTok a mano (domingo). Métricas IG: Paco ep. 2 (28-N) a 24 h 236 vistas, 16,1 s de media, skip 25 % (récord de retención); Paco ep. 3 (29-M) 129 en 8 h (6,8 s, skip 40 %). TikTok: soldados 663 (9,7 s), Paco ep. 2 212 (6,9 s, 7 me gusta). 0 comentarios, 0 correos. Lección: el contenedor viene sin Piper, faster-whisper ni voz (instalar con pip + descargar es_ES-davefx-medium de HuggingFace: ~1 min) y el render tarda ~4,5 min; **la tarea de análisis debería dejar también preparada la historia N** para no ir justos.
+
+## Análisis 2026-11-30
+- Revisados 713: 485 de los perfiles habituales (TikTok + listados de YouTube), 98 de 8 cuentas de animación exploradas en TikTok
+  y 128 resultados de 12 búsquedas de shorts de historias absurdas en YouTube (filtro «menos de 4 min»; casi todo animación
+  infantil/memes de 100+ M y **no se pueden descargar sin sesión**). Las habituales siguen sin virales nuevos de TikTok (7.º día;
+  liquiddeath, scrubdaddy y duolingo repiten los de ayer). **Nuevas referentes: @nutshellanimations** (memes animados, mediana
+  405k, hasta 6,9x) y **@ricoanimations0** (gags mudos, mediana 419k, hasta 19x). Fallan @blobbyclips y @ricoanimations
+  (privadas), @sumahofriends (no se lista), @avenuanimations y @lifedoodles (casi vacías). Make sigue sin webhook. 27 virales nuevos.
+- Desmontados 3: @nutshellanimations llamada de estafa (6,9x, 2,8 M), micro abierto (5,9x, 2,4 M) y @ricoanimations0 deberes en
+  el último minuto (12,2x, 5,1 M). Ojo: whisper forzado a español destroza los vídeos en inglés (hay que pasar `language="en"` y
+  el audio como array: la versión de av instalada no acepta rutas en faster-whisper).
+- **Clon (absurda, paso 2a)**: llamada de estafa → `videos/2026-12-01-M.mp4` (63,6 s, Paco ep. 4) +
+  `historias/2026-12-01-M-absurda-clon-nutshellanimations.json`, sale el **martes 1-dic a las 13:40**. Paco está debajo del
+  fregadero; suena «COMERCIAL PESADO» → «Ni lo cojas» → la jefa: «Je, je… Hoy no, campeón» → el comercial de «Energías Superahorro»
+  hace su guion («Ojo, que eso es una técnica») → «¡Yo la timo! Digo… ¡yo la ayudo!» → la jefa le dicta S-O-Y… T-O-N-T-O →
+  «Léamelo entero» → «Soy… tonto» → «¡No pienso volver a llamar!» → «Esa era la idea» → coge la siguiente llamada (un cliente con
+  una fuga: cita el martes a las 10) → pegatinas + Comenta RECEPCIÓN. Estilo del original (línea negra sobre blanco, rótulo rojo
+  con calavera). Control 10/10 (aviso: fontanero repite por serie; 63 s es largo). -13,9 LUFS, sin municipios, 2 rondas de fotogramas.
+- No dio tiempo a preparar la historia N del 1-dic (queda para la tarea de las 20:40; plantilla rápida: `clones/nutshell-comercial/`).
+- Ideas: (1) «POV: creías que el manos libres estaba apagado» (el fontanero discute con la caldera y el cliente lo oye todo);
+  (2) «POV: contestas los WhatsApps a las 23:58» en bucle de 9 s sin voz; (3) la serie puede seguir con la jefa troleando a otros
+  pesados (encuestas, «¿es usted el titular de la línea?») siempre con giro a un cliente de verdad.
+- **Comparación con lo nuestro (Windsor, 7 días)**: Paco ep. 2 telediario 236 vistas, **16,1 s de media, skip 26 %** (sigue siendo
+  el mejor); el gato del taller (29-N) **167 vistas, 11,9 s, skip 31 %** (segundo mejor en retención, primer día); tanque 240
+  (11,2 s); loros 152 (10,0 s); Paco ep. 3 blíster (29-M) 135 (6,8 s, skip 41 %); fútsal 142; Toni 126; mini split 23; clones de
+  anuncio/texto 5–15. Lo que mejor retiene son los episodios con **diálogo entre personajes** (telediario, gato) frente a los de
+  locutor/anuncio (blíster, teletienda): por eso hoy se clona un meme de diálogo con 3 voces. Fuera pasa lo mismo: los virales de
+  animación del día son conversaciones cortas con remate.

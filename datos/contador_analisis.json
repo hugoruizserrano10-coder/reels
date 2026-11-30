@@ -1,9 +1,9 @@
 {
  "explicacion": "Contador de reels analizados. Lo actualiza la tarea diaria cada vez que analiza algo. 'revisados' = reels de otras cuentas cuyos datos se han mirado con el Descubridor; 'virales' = de esos, los que superan el umbral; 'desmontados' = analizados a fondo (transcripción, fotogramas, estructura); 'propios_medidos' = mediciones de nuestros reels.",
  "total": {
-  "revisados": 2708,
-  "virales": 126,
-  "desmontados": 31,
+  "revisados": 3421,
+  "virales": 153,
+  "desmontados": 34,
   "propios_medidos": 56
  },
  "historial": [
@@ -85,6 +85,14 @@
    "propios_medidos": 12,
    "clonados": 1,
    "detalle": "457 de los perfiles habituales (6.º día sin virales nuevos de TikTok) + 121 de 8 cuentas exploradas de marcas con humor. Nueva: @liquiddeath. Desmontados 3 de @liquiddeath: agua de montaña (6,25x), parenting (13,6x) y urna (4,2x). Clon absurdo de agua de montaña (Toni el electricista, teletienda + escalada de desgracias) para el 30-M 13:40. Medidos 12 reels propios (Windsor, 7 días)."
+  },
+  {
+   "fecha": "2026-11-30",
+   "revisados": 713,
+   "virales": 27,
+   "desmontados": 3,
+   "propios_medidos": 12,
+   "detalle": "485 de perfiles habituales (TikTok + listados YouTube), 98 de 8 cuentas de animación exploradas, 128 resultados de 12 búsquedas de shorts de historias. Nuevas: @nutshellanimations y @ricoanimations0. Desmontados: llamada de estafa (6,9x) y micro abierto (5,9x) de @nutshellanimations, deberes de @ricoanimations0 (12,2x). Clon: comercial pesado → 01-dic M."
   }
  ]
 }
