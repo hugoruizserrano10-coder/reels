@@ -918,7 +918,17 @@
     "10_aprendizaje": "ok: 'variante' indicada",
     "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 23 s, escalada por pasos numerados, subtítulos en el tercio central, 41 s"
    },
-   "metricas_24h": null,
+   "metricas_24h": {
+    "views": 132,
+    "reach": 121,
+    "avg_watch_ms": 9645,
+    "skip_rate": 0.381,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "pct_visto": 0.234
+   },
    "metricas_72h": null
   },
   {
@@ -939,7 +949,17 @@
    "musica": "mixkit-738",
    "tiktok": "Metricool 20:45 (id 448332387)",
    "nota": "Clon preparado para 01-dic M, adelantado a 30-N porque no había historia N lista",
-   "metricas_24h": null,
+   "metricas_24h": {
+    "views": 128,
+    "reach": 117,
+    "avg_watch_ms": 11948,
+    "skip_rate": 0.504,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "pct_visto": 0.188
+   },
    "metricas_72h": null,
    "control": {
     "fecha": "2026-11-30 20:30",
@@ -991,6 +1011,38 @@
     "10_aprendizaje": "ok: 'variante' indicada",
     "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 11 s, regla de tres y remate (bloqueo) antes del CTA; <60 s",
     "revision_tarea_13_25": "ok: repasado de nuevo: hoja de 12 fotogramas sin textos cortados (subtítulos progresivos), 1080x1920, 58,8 s, -14,0 LUFS, URL raw 200, caption sin municipios"
+   }
+  },
+  {
+   "fecha": "2026-12-01",
+   "franja": "N",
+   "historia": "historias/2026-12-01-N-absurda-cliente-furioso.json",
+   "video": "videos/2026-12-01-N.mp4",
+   "hora_publicacion": null,
+   "duracion_s": 28.2,
+   "formato": "absurda-dibujo a línea negra (plantilla clones/nutshell-tres), gag corto de 28 s",
+   "tipo_negocio": "fontanero (Paco, ep. 6 de la serie)",
+   "tipo_gancho": "fotograma 0 = cliente gritando con el teléfono sonando + «ESPERA AL FINAL… 💀»; regla de tres de gritos que escalan (3 días llamando → agua por la cocina → el pez en el salón, 2.º gancho a los 5 s); remate: cita en 3 s; Paco: «yo en tres segundos no encuentro ni el móvil»",
+   "clon_de": null,
+   "variante": "duración corta (28 s frente a 58-63 s de los ep. 4-5) para atacar el skip del 47-50 %: misma serie y estilo, solo cambia la duración",
+   "cta": "Comenta RECEPCIÓN",
+   "musica": "mixkit-729",
+   "control": {
+    "1_investigacion": "ok: idea (3) del Análisis 2026-12-01 (gag cliente furioso → cita en 3 s); no es clon",
+    "2_gancho": "ok: fotograma 0 cliente gritando + teléfono sonando + «ESPERA AL FINAL… 💀»; PCD: promesa (remate), curiosidad (¿qué pasa al final?), disrupción (gritos)",
+    "3_se_entiende": "ok: un plano por frase, una línea de texto arriba, «Ajá» alargado a ~0,8 s; hoja + 4 fotogramas revisados",
+    "4_sin_errores": "corregido: el WhatsApp decía «Jueves 9:00» y el calendario «MAÑANA 9:00» → cambiado a «Mañana 9:00» y re-renderizado",
+    "5_audio": "ok: música Mixkit 729 + 16 efectos, voces Piper, -14,0 LUFS",
+    "6_derechos": "ok: dibujo, guion y voces propios; música libre Mixkit",
+    "7_variedad": "aviso: fontanero otra vez (serie de Paco); formato igual al M (dibujo)",
+    "8_cta_descripcion": "ok: Comenta RECEPCIÓN; descripción sin lugares, 6 hashtags",
+    "9_duracion_formato": "ok: 1080x1920, 28,2 s, marca al final",
+    "10_aprendizaje": "ok: variante = solo cambia la duración (28 s vs 58-63 s)",
+    "11_fotograma0": "ok",
+    "12_segundo_gancho": "ok: regla de tres de gritos, «el pez en el salón» a los 5 s",
+    "13_subtitulos": "aviso: frase arriba (estilo del original), no en tercio central",
+    "14_final_bucle": "ok: CTA de una línea",
+    "15_duracion": "aviso: 28 s (<40 s objetivo, a propósito: es la prueba)"
    }
   }
  ],
