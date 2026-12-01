@@ -1018,7 +1018,7 @@
    "franja": "N",
    "historia": "historias/2026-12-01-N-absurda-cliente-furioso.json",
    "video": "videos/2026-12-01-N.mp4",
-   "hora_publicacion": null,
+   "hora_publicacion": "20:40",
    "duracion_s": 28.2,
    "formato": "absurda-dibujo a línea negra (plantilla clones/nutshell-tres), gag corto de 28 s",
    "tipo_negocio": "fontanero (Paco, ep. 6 de la serie)",
@@ -1043,6 +1043,13 @@
     "13_subtitulos": "aviso: frase arriba (estilo del original), no en tercio central",
     "14_final_bucle": "ok: CTA de una línea",
     "15_duracion": "aviso: 28 s (<40 s objetivo, a propósito: es la prueba)"
+   },
+   "media_id": "17914082031567411",
+   "story_id": "18017697182990990",
+   "tiktok": {
+    "via": "metricool",
+    "id": 449970943,
+    "hora": "20:45"
    }
   }
  ],
