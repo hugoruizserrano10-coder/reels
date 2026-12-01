@@ -1461,7 +1461,7 @@
    "titulo": "How to deal with bullies! 😀 #foryoupage #fyp #4k #viralvideos ",
    "vistas": 8000000,
    "veces_mediana": 19.1,
-   "desmontado": false,
+   "desmontado": true,
    "clonado": false
   },
   {
@@ -1472,7 +1472,7 @@
    "titulo": "Le phoque m'a poussé 😃",
    "vistas": 7500000,
    "veces_mediana": 17.91,
-   "desmontado": false,
+   "desmontado": true,
    "clonado": false
   },
   {
@@ -1648,7 +1648,7 @@
    "titulo": "When Moms Start Playing #BlockBlast 😁 #comedy #funnyvideos #memes #an...",
    "vistas": 1600000,
    "veces_mediana": 3.95,
-   "desmontado": false,
+   "desmontado": true,
    "clonado": false
   },
   {
@@ -1659,8 +1659,8 @@
    "titulo": "Hi Dad 😄 Anim: Thatry_guy #comedy #funnyvideos #memes #animation #ani...",
    "vistas": 1300000,
    "veces_mediana": 3.21,
-   "desmontado": false,
-   "clonado": false
+   "desmontado": true,
+   "clonado": true
   },
   {
    "id": "7662017213217393940",
@@ -1681,6 +1681,28 @@
    "titulo": "Day trip to Sattahip          ဘန်ကောက်နဲ့ ၂နာရီကျော်ပဲ သွားရတဲ့beachလ...",
    "vistas": 566,
    "veces_mediana": 3.01,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7705110401146506510",
+   "fecha_ronda": "2026-12-01",
+   "perfil": "https://www.tiktok.com/@duolingo",
+   "url": "https://www.tiktok.com/@duolingo/video/7705110401146506510",
+   "titulo": "if our lovity is falsity, why r u my verity 🎨: @leah ",
+   "vistas": 2600000,
+   "veces_mediana": 3.03,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7456676158118153504",
+   "fecha_ronda": "2026-12-01",
+   "perfil": "https://www.tiktok.com/@animationmemes",
+   "url": "https://www.tiktok.com/@animationmemes/video/7456676158118153504",
+   "titulo": "Mysteries of the Taj#babarazam #funnytiktok #newsong #rizwan #viral_v...",
+   "vistas": 284,
+   "veces_mediana": 4.06,
    "desmontado": false,
    "clonado": false
   }

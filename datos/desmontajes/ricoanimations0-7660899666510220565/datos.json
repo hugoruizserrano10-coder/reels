@@ -1,0 +1,43 @@
+{
+ "id": "ricoanimations0-7660899666510220565",
+ "duracion_s": 12.4,
+ "cortes_s": [
+  0.79,
+  1.92,
+  2.71,
+  3.25,
+  4.12,
+  5.21,
+  8.25,
+  9.0
+ ],
+ "cortes_por_10s": 6.4,
+ "palabras_por_s": 2.58,
+ "transcripcion": [
+  {
+   "ini": 0.4,
+   "fin": 2.4,
+   "texto": "Shut the f*** up, you f***ing..."
+  },
+  {
+   "ini": 2.4,
+   "fin": 4.4,
+   "texto": "We're gonna set the f*** back!"
+  },
+  {
+   "ini": 4.4,
+   "fin": 7.4,
+   "texto": "You don't want this smoke, I f***ing told you that."
+  },
+  {
+   "ini": 7.4,
+   "fin": 8.4,
+   "texto": "Say no more, brother."
+  },
+  {
+   "ini": 8.4,
+   "fin": 10.4,
+   "texto": "Yeah, yeah, yeah, say no more."
+  }
+ ]
+}

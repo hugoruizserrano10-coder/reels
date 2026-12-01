@@ -49,3 +49,5 @@ fontanero Paco (142 vis.) son los reels que más retienen. Clones "de anuncio" c
 - [ ] «¿Qué es lo peor de estar debajo de un coche? Que no puedes coger el teléfono» + dato inventado «reduce los clientes enfadados un 47 %» (producto absurdo con tono de anuncio elegante; de @liquiddeath urna, 4,2x)
 
 - (30-nov, clon @nutshellanimations) **La jefa y el comercial pesado**: Paco bajo el fregadero, la jefa coge la llamada del comercial de luz y le dicta S-O-Y-T-O-N-T-O; luego da cita a un cliente de verdad. → 01-dic M. Secuelas: encuestador, «¿es usted el titular?», el del seguro del móvil.
+
+- (01-dic, clon @nutshellanimations «Hi Dad») **Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado**: riña de mentira a la señora Pili que acaba en cita y descuento, cita y WhatsApp al cliente que casi se va a otro, ¡clic! ×2 y bloqueo al comercial. → 01-dic M. Secuelas: «cómo contesta Paco a las 9, a las 14 y a las 23 h»; «la jefa con el cliente que paga, el que regatea y el que nunca paga».

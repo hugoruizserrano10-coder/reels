@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-01-M-absurda-clon-nutshellanimations-tres",
+ "tipo": "video_listo",
+ "video_listo": "videos/2026-12-01-M.mp4",
+ "formato": "absurda-dibujo a línea negra, clon de meme animado «WAIT FOR IT… 💀» en tres bloques que escalan (Paco ep. 5)",
+ "proyecto": "clones/nutshell-tres/",
+ "clon_de": "https://www.tiktok.com/@nutshellanimations/video/7534769337006034181",
+ "clon_info": "@nutshellanimations «Hi Dad 😄» (anim. Thatry_guy): 1,3 M vistas, 3,2x su mediana. Se copia la estructura («cómo castiga papá al pequeño, al mediano y al mayor… muy diferente» → riña de mentira que se le va de las manos + «¿qué pasa aquí?» → bloque normal → bloque sin piedad con los otros asomados a la puerta y rótulos de sonido en gris) y el estilo (línea negra sobre blanco, rótulo rojo con calavera y la frase debajo, un plano por frase), no los dibujos, las voces ni el texto.",
+ "tipo_negocio": "fontanero (Paco, ep. 5 de la serie; protagonista la jefa, su recepcionista de bolsillo)",
+ "tipo_gancho": "comparación en tres + promesa de remate: «ESPERA AL FINAL… 💀» fijo y «Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado. Muy diferente» con los tres apareciendo desde abajo (0–4 s); segundo gancho «Haga como que la estoy riñendo» a los 11 s; regla de tres en el bloque del comercial (¡CLIC! ×2 → «¡Bloqueado hasta que se jubile!» a 47 s)",
+ "musica": "mixkit-738 a 0,07 + 27 efectos",
+ "duracion_s": 58.7,
+ "cta": "Comenta RECEPCIÓN",
+ "caption": "Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado 😏📞 Muy diferente. A la señora Pili la «riñe»… y le da cita y descuento. Al cliente que casi se va a otro fontanero, cita el jueves a las 9 y aviso por WhatsApp. Al comercial… ¡clic! Eso hace una recepcionista con IA: coge tus llamadas, contesta WhatsApp y agenda citas las 24 horas (y a los pesados, ni caso). Comenta RECEPCIÓN y te la montamos 👇 #fontanero #autonomos #humor #inteligenciaartificial",
+ "tiktok": "Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado 😏 Espera al final. Comenta RECEPCIÓN 👇 #fontanero #humor #autonomos #inteligenciaartificial",
+ "variante": "mismo estilo y personajes que Paco ep. 4 (comercial, 11,9 s de media), pero estructura en tres bloques que se acortan y 58,7 s en vez de 63,6 s: ¿la regla de tres retiene más que una sola escena larga?",
+ "control": {
+  "fecha": "2026-12-01",
+  "1_investigacion": "ok: viral desmontado en datos/desmontajes/nutshellanimations-7534769337006034181 con ficha; Análisis 2026-12-01 en diario",
+  "2_gancho": "ok: fotograma 0 con la jefa en movimiento (balanceo + zoom) y rótulo; frase de arranque a 0,05 s; los tres personajes entran a 1,5–3,3 s",
+  "3_se_entiende": "ok: frase en mayúsculas bajo el rótulo, un plano por frase; 2 rondas de fotogramas (auricular de Pili tapaba las gafas: corregido)",
+  "4_sin_errores": "ok: Energías Superahorro es inventada; horas coherentes (mañana 10:00 en el calendario de Pili, jueves 9:00 en calendario y WhatsApp); lo que hace la recepcionista es real (llamadas, WhatsApp, citas, recordatorio, 24 h)",
+  "5_audio": "ok: 5 voces Piper (jefa sharvard F, Pili sharvard F aguda con temblor, cliente davefx, comercial sharvard M con filtro de teléfono, Paco davefx grave, narrador davefx); música Mixkit 738; ver LUFS en el diario",
+  "6_derechos": "ok: todo dibujado, voces Piper, música Mixkit, SFX libres, fuentes Google (OFL); nada del vídeo original",
+  "7_variedad": "aviso: fontanero (Paco) como el 30-N, por ser serie; el 30-M es electricista",
+  "8_cta_descripcion": "ok: sin municipios",
+  "9_duracion_formato": "ok: 1080x1920, 58,7 s (el original 60 s), última imagen con la marca y el CTA",
+  "10_aprendizaje": "ok: 'variante' indicada",
+  "11_15_guia": "ok: fotograma 0 en movimiento, segundo gancho a 11 s, regla de tres y remate (bloqueo) antes del CTA; <60 s"
+ }
+}

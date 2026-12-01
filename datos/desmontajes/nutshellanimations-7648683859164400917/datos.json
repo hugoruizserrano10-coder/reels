@@ -1,0 +1,78 @@
+{
+ "id": "nutshellanimations-7648683859164400917",
+ "duracion_s": 38.4,
+ "cortes_s": [
+  0.5,
+  1.54,
+  2.5,
+  3.83,
+  4.38,
+  5.54,
+  7.46,
+  8.46,
+  9.75,
+  10.25,
+  11.17,
+  12.04,
+  12.21,
+  12.29,
+  13.46,
+  15.17,
+  18.29,
+  18.58,
+  19.58,
+  25.88,
+  27.67,
+  28.83,
+  30.12,
+  34.29,
+  34.71,
+  34.88,
+  35.17,
+  35.79
+ ],
+ "cortes_por_10s": 7.3,
+ "palabras_por_s": 1.2,
+ "transcripcion": [
+  {
+   "ini": 0.2,
+   "fin": 2.2,
+   "texto": "Son, getting clean your room? It's a jungle in here!"
+  },
+  {
+   "ini": 2.2,
+   "fin": 4.2,
+   "texto": "Yeah, yeah! I'll do it soon!"
+  },
+  {
+   "ini": 4.2,
+   "fin": 11.4,
+   "texto": "Son! Yeah, yeah!"
+  },
+  {
+   "ini": 11.4,
+   "fin": 18.4,
+   "texto": "Asht!"
+  },
+  {
+   "ini": 18.4,
+   "fin": 24.2,
+   "texto": "Block-blessed gods have given me the ability to blast some blocks!"
+  },
+  {
+   "ini": 24.2,
+   "fin": 25.2,
+   "texto": "Unbelievable!"
+  },
+  {
+   "ini": 25.2,
+   "fin": 27.2,
+   "texto": "Oh, you did wash, blast some of my stuff!"
+  },
+  {
+   "ini": 27.2,
+   "fin": 29.2,
+   "texto": "And I'm just getting started!"
+  }
+ ]
+}

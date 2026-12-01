@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-01",
+ "umbral": 3.0,
+ "cuentas": [
+  {
+   "perfil": "https://www.tiktok.com/@sr.pelo",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] sr.pelo: Unable to extract secondary user ID. If you are able to get the channel_id from a video posted by this user, try using \"tiktokuser:channel_id\" as the input URL (replacing `channel_id` with its actual value)"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@theodd1sout",
+   "revisados": 5,
+   "mediana_vistas": 2020,
+   "virales": [],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@jaidenanimations",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] jaidenanimations: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@alanbecker",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] alanbecker: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@cartoonbox",
+   "revisados": 2,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": ""
+  }
+ ],
+ "total_revisados": 7,
+ "total_virales": 0
+}

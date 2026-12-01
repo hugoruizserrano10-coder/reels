@@ -1,0 +1,79 @@
+{
+ "fecha": "2026-12-01",
+ "umbral": 3.0,
+ "cuentas": [
+  {
+   "perfil": "https://www.tiktok.com/@redflowercrown",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] redflowercrown: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@haminations",
+   "revisados": 4,
+   "mediana_vistas": 1231.0,
+   "virales": [],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@gingerpale",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] gingerpale: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@emirichu",
+   "revisados": 3,
+   "mediana_vistas": 96,
+   "virales": [],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@calposa",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] calposa: Unable to extract secondary user ID. If you are able to get the channel_id from a video posted by this user, try using \"tiktokuser:channel_id\" as the input URL (replacing `channel_id` with its actual value)"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@lolanimationsss",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] lolanimationsss: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@animationmemes",
+   "revisados": 18,
+   "mediana_vistas": 70.0,
+   "virales": [
+    {
+     "id": "7456676158118153504",
+     "url": "https://www.tiktok.com/@animationmemes/video/7456676158118153504",
+     "webpage_url": "https://www.tiktok.com/@animationmemes/video/7456676158118153504",
+     "title": "Mysteries of the Taj#babarazam #funnytiktok #newsong #rizwan #viral_v...",
+     "view_count": 284,
+     "like_count": 2,
+     "comment_count": 0,
+     "duration": 40,
+     "timestamp": 1736142741,
+     "upload_date": "20250106",
+     "veces_mediana": 4.06,
+     "viral": true
+    }
+   ],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@daveanimations",
+   "revisados": 12,
+   "mediana_vistas": 492.5,
+   "virales": [],
+   "error": ""
+  }
+ ],
+ "total_revisados": 37,
+ "total_virales": 1
+}

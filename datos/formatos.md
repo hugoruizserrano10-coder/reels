@@ -119,3 +119,10 @@ frase (primeros planos alternos de cada personaje, zoom lento y algún golpe), b
 whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de teléfono, Paco davefx grave). Remate en un objeto
 (libreta manuscrita Gochi Hand con subrayado rojo). Plantilla: `clones/nutshell-comercial/` (voz.py + gen.py). ~64 s, render ~3 min
 (el más rápido hasta ahora: sin filtros SVG). Revisar con `snapshot --at` antes de renderizar.
+
+## R. "Tres bloques que escalan" a línea negra (clon del 01-dic, @nutshellanimations «Hi Dad» 3,2x / 1,3 M)
+- Presentación (protagonista + tres personajes que entran desde abajo) → bloque 1 largo con giro (riña de mentira que acaba en
+  cita y descuento; «¿qué pasa aquí?») → bloque 2 corto (cliente normal → cita + WhatsApp) → bloque 3 cortísimo con rótulos de
+  sonido en gris (*CLIC* ×2, los tres asomados a la puerta) y remate («¡Bloqueado hasta que se jubile!») → CTA.
+- Los bloques se acortan (≈20 s → 11 s → 12 s con efectos): la escalada se acelera. 58,7 s. Proyecto: `clones/nutshell-tres/`.
+- Personajes nuevos reutilizables: la abuela Pili (rebeca lila, teléfono fijo) y el cliente normal (camisa verde).

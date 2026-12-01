@@ -1,0 +1,226 @@
+{
+ "id": "nutshellanimations-7534769337006034181",
+ "duracion_s": 60.0,
+ "cortes_s": [
+  3.62,
+  4.58,
+  8.12,
+  11.25,
+  12.33,
+  14.04,
+  16.33,
+  18.0,
+  27.08,
+  28.42,
+  29.0,
+  29.38,
+  29.83,
+  31.08,
+  32.88,
+  33.67,
+  34.96,
+  36.25,
+  38.58,
+  40.29,
+  42.54,
+  44.96,
+  47.71,
+  49.08,
+  51.0,
+  51.92,
+  55.62,
+  57.12,
+  57.96,
+  58.5,
+  59.29
+ ],
+ "cortes_por_10s": 5.2,
+ "palabras_por_s": 3.61,
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 4.0,
+   "texto": "How Dad punishes the youngest, middle, and oldest child very differently."
+  },
+  {
+   "ini": 4.0,
+   "fin": 4.5,
+   "texto": "Hi dad!"
+  },
+  {
+   "ini": 4.5,
+   "fin": 6.0,
+   "texto": "Were you speaking back to your mother?"
+  },
+  {
+   "ini": 6.0,
+   "fin": 8.0,
+   "texto": "It was a mistake dad, I didn't mean to!"
+  },
+  {
+   "ini": 8.0,
+   "fin": 10.0,
+   "texto": "Don't worry son, just pretend I'm yelling at you."
+  },
+  {
+   "ini": 10.0,
+   "fin": 11.0,
+   "texto": "Oh okay, okay, I got you."
+  },
+  {
+   "ini": 11.0,
+   "fin": 14.0,
+   "texto": "I don't want to hear you speak back to your mother ever again!"
+  },
+  {
+   "ini": 14.0,
+   "fin": 16.0,
+   "texto": "I'm so sorry father, I have transgressed!"
+  },
+  {
+   "ini": 16.0,
+   "fin": 18.0,
+   "texto": "Young man, you must be punished!"
+  },
+  {
+   "ini": 18.0,
+   "fin": 18.5,
+   "texto": "What?"
+  },
+  {
+   "ini": 18.5,
+   "fin": 19.5,
+   "texto": "It's okay, just play along."
+  },
+  {
+   "ini": 19.5,
+   "fin": 20.5,
+   "texto": "Right, right, okay."
+  },
+  {
+   "ini": 20.5,
+   "fin": 23.0,
+   "texto": "Trust me son, this'll hurt me more than hurts you!"
+  },
+  {
+   "ini": 23.0,
+   "fin": 25.0,
+   "texto": "Ow! Oh god, it is me!"
+  },
+  {
+   "ini": 25.0,
+   "fin": 27.0,
+   "texto": "Ah! What's going on here?"
+  },
+  {
+   "ini": 27.0,
+   "fin": 29.0,
+   "texto": "I'm disciplining our child, look!"
+  },
+  {
+   "ini": 29.0,
+   "fin": 31.0,
+   "texto": "Who told you to belt him? I said yell at him!"
+  },
+  {
+   "ini": 31.0,
+   "fin": 33.0,
+   "texto": "Yeah, but sometimes it gets carried away, you know?"
+  },
+  {
+   "ini": 33.0,
+   "fin": 34.0,
+   "texto": "Okay, enough now!"
+  },
+  {
+   "ini": 34.0,
+   "fin": 36.0,
+   "texto": "Yeah, I think my job here is done, now behave son!"
+  },
+  {
+   "ini": 36.0,
+   "fin": 37.0,
+   "texto": "The middle child."
+  },
+  {
+   "ini": 37.0,
+   "fin": 38.0,
+   "texto": "Hi dad, what's up?"
+  },
+  {
+   "ini": 38.0,
+   "fin": 40.0,
+   "texto": "Your mother tells me you were speaking back to her."
+  },
+  {
+   "ini": 40.0,
+   "fin": 42.0,
+   "texto": "I'm really sorry dad, I got carried away, I know-"
+  },
+  {
+   "ini": 42.0,
+   "fin": 43.0,
+   "texto": "Ow!"
+  },
+  {
+   "ini": 43.0,
+   "fin": 45.0,
+   "texto": "What happened to all of your manners, huh?"
+  },
+  {
+   "ini": 45.0,
+   "fin": 46.0,
+   "texto": "Dad, I said I'm sorry!"
+  },
+  {
+   "ini": 46.0,
+   "fin": 47.0,
+   "texto": "Don't make me take out my belt."
+  },
+  {
+   "ini": 47.0,
+   "fin": 49.0,
+   "texto": "I'm fine, I'm sorry!"
+  },
+  {
+   "ini": 49.0,
+   "fin": 50.0,
+   "texto": "Then go to your mom and say sorry."
+  },
+  {
+   "ini": 50.0,
+   "fin": 52.0,
+   "texto": "The oldest child."
+  },
+  {
+   "ini": 52.0,
+   "fin": 53.0,
+   "texto": "Hey father!"
+  },
+  {
+   "ini": 53.0,
+   "fin": 55.7,
+   "texto": "Ah!"
+  },
+  {
+   "ini": 55.7,
+   "fin": 56.7,
+   "texto": "I can't breathe!"
+  },
+  {
+   "ini": 56.7,
+   "fin": 58.7,
+   "texto": "No more TV till you're married!"
+  },
+  {
+   "ini": 58.7,
+   "fin": 59.7,
+   "texto": "My father!"
+  },
+  {
+   "ini": 59.7,
+   "fin": 60.7,
+   "texto": "Ah!"
+  }
+ ]
+}

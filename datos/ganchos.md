@@ -150,3 +150,11 @@ Todo gancho se revisa con 3 preguntas antes de publicar; si falla una, se reescr
 - **«POV: haciendo los deberes en el último minuto»** (@ricoanimations0, 5,1 M, 12,2x, 9 s, sin voz, bucle sin cortes): ojeras +
   amenaza que asoma. Idea: «POV: contestas los WhatsApps a las 23:58».
 - Frases puente nuevas: «Pone: …» · «Ni lo cojas» · «Hoy no, campeón» · «Ojo, que eso es una técnica» · «Usted siga» · «Léamelo entero».
+
+## Ganchos de los virales del 01-dic (análisis diario, TikTok @nutshellanimations y @ricoanimations0)
+- **Comparación en tres «muy diferente»** (confirmado): «How Dad punishes the youngest, middle and oldest child very differently»
+  (@nutshellanimations, 3,2x / 1,3 M). Anuncia tres bloques y que el último será el bestia: engancha en 1,5 s y obliga a esperar.
+  Nuestro: «Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado. Muy diferente» (01-dic M).
+- **Rótulo-narrador entre bloques** («The middle child.», «The oldest child.»): frase puente de 1 s que resetea la atención.
+- **Rótulo fijo de identificación** «MOMS BE LIKE:» (@nutshellanimations BlockBlast, 3,95x): equivalente nuestro «LOS AUTÓNOMOS SON ASÍ:».
+- **Grito en el fotograma 0** (@ricoanimations0 phoque, 18x / 7,6 M): un personaje con la boca abierta al máximo antes de cualquier contexto.

@@ -1,10 +1,10 @@
 {
  "explicacion": "Contador de reels analizados. Lo actualiza la tarea diaria cada vez que analiza algo. 'revisados' = reels de otras cuentas cuyos datos se han mirado con el Descubridor; 'virales' = de esos, los que superan el umbral; 'desmontados' = analizados a fondo (transcripción, fotogramas, estructura); 'propios_medidos' = mediciones de nuestros reels.",
  "total": {
-  "revisados": 3421,
-  "virales": 153,
-  "desmontados": 34,
-  "propios_medidos": 56
+  "revisados": 4060,
+  "virales": 155,
+  "desmontados": 38,
+  "propios_medidos": 68
  },
  "historial": [
   {
@@ -93,6 +93,14 @@
    "desmontados": 3,
    "propios_medidos": 12,
    "detalle": "485 de perfiles habituales (TikTok + listados YouTube), 98 de 8 cuentas de animación exploradas, 128 resultados de 12 búsquedas de shorts de historias. Nuevas: @nutshellanimations y @ricoanimations0. Desmontados: llamada de estafa (6,9x) y micro abierto (5,9x) de @nutshellanimations, deberes de @ricoanimations0 (12,2x). Clon: comercial pesado → 01-dic M."
+  },
+  {
+   "fecha": "2026-12-01",
+   "revisados": 639,
+   "virales": 2,
+   "desmontados": 4,
+   "propios_medidos": 12,
+   "detalle": "547 de perfiles habituales, 44 de 13 cuentas de animación exploradas, 48 shorts de 10 búsquedas en YouTube (casi todo memes musicales, no descargables). Desmontados: nutshell «Hi Dad» (clonado, Paco ep. 5), nutshell BlockBlast, ricoanimations0 phoque y bullies. Medidos 12 reels propios (Windsor 7 días)."
   }
  ]
 }

@@ -215,3 +215,29 @@
   **PENDIENTE: el 01-dic M ya no tiene clon** → la tarea de análisis del 01-dic tiene que preparar el clon para ese mismo día
   (o la de 13:25 crea uno). **Cambio para que no se repita**: la tarea de análisis debe dejar también la historia N del día
   (o la ejecución de 13:25 prepararla al terminar), para que a las 20:25 solo haya que pasar el control y publicar.
+
+## Análisis 2026-12-01
+- Revisados 639: 547 de los perfiles habituales (TikTok + listados de YouTube), 44 de 13 cuentas de animación exploradas en TikTok
+  (todas fallan o están casi vacías: @sr.pelo y @calposa no se listan; @jaidenanimations, @alanbecker, @redflowercrown sin vídeos)
+  y 48 shorts de 10 búsquedas en YouTube (casi todo memes musicales de fandom; YouTube sigue sin descargar: 403). Solo 2 virales
+  nuevos (@duolingo y @animationmemes): las habituales repiten (8.º día). Make sigue sin webhook. Ninguna referente nueva.
+- Desmontados 4: @nutshellanimations «Hi Dad» (3,2x, 1,3 M, tres bloques que escalan), «Moms + BlockBlast» (3,95x, 1,6 M,
+  rótulo «MOMS BE LIKE:»), @ricoanimations0 «Le phoque m'a poussé» (18x, 7,6 M, juego de palabras no trasladable) y «bullies»
+  (19x, 8 M, gag de 12 s con lenguaje malsonante).
+- **Clon (absurda, paso 2a)**: «Hi Dad» → `videos/2026-12-01-M.mp4` (58,7 s, Paco ep. 5) +
+  `historias/2026-12-01-M-absurda-clon-nutshellanimations-tres.json`, sale **hoy martes 1-dic a las 13:40** (el clon que estaba
+  previsto se adelantó ayer a la N). «Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado. Muy diferente» →
+  la abuela Pili («haga como que la estoy riñendo» → «¡que no vuelva a pasar… sin pedirme cita! ¡Mañana a las diez!» → Paco: «¡si
+  le has dado cita y un descuento!») → el cliente normal («¿casi llama a otro fontanero?» → jueves 9:00 + WhatsApp) → el
+  comercial (¡CLIC! ×2 con los tres asomados a la puerta → «¡Bloqueado hasta que se jubile!» → «¡Mi comisión!») → pegatinas +
+  Comenta RECEPCIÓN. Control 10/10 (aviso: fontanero repite por serie). -14,0 LUFS, sin municipios, 2 rondas de fotogramas.
+- No da tiempo a preparar también la historia N de hoy: queda para la tarea de las 20:40 (plantilla rápida: `clones/nutshell-tres/`,
+  con personajes ya hechos; idea: «LOS AUTÓNOMOS SON ASÍ:» + la agenda automática como superpoder, del desmontaje BlockBlast).
+- Ideas: (1) «Cómo contesta Paco el teléfono a las 9, a las 14 y a las 23 h. Muy diferente» (misma plantilla, escalada de
+  cansancio, la jefa remata); (2) «LOS AUTÓNOMOS SON ASÍ:» rótulo fijo + la agenda llenándose sola como un tablero; (3) gag de 12 s:
+  cliente furioso grita → la jefa le da cita en 3 s → «vale, vale, no digas más».
+- **Comparación con lo nuestro (Windsor, 7 días)**: Paco ep. 2 telediario sigue el mejor (236 vistas, 16,0 s, skip 26 %); gato
+  del taller 205 (12,6 s, 31 %); **Paco ep. 4 comercial (30-N, 63 s) 126 vistas en 14 h, 11,9 s de media, skip 50 %** (retiene
+  bien pero la mitad se va al principio); Toni teletienda (30-M) 132 (9,6 s, 38 %); loros 152 (10,0 s). Se confirma que los
+  diálogos entre personajes retienen más que el locutor. El skip del 50 % del ep. 4 apunta al arranque (fotograma 0 con el móvil
+  en el suelo, sin cara): por eso hoy el fotograma 0 es la cara de la jefa en movimiento y la promesa de tres bloques.

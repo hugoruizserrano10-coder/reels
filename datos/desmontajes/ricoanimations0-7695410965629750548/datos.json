@@ -1,0 +1,94 @@
+{
+ "id": "ricoanimations0-7695410965629750548",
+ "duracion_s": 24.8,
+ "cortes_s": [
+  1.12,
+  2.92,
+  3.75,
+  5.54,
+  6.21,
+  6.46,
+  6.88,
+  7.58,
+  9.08,
+  9.96,
+  12.96,
+  14.83,
+  14.92,
+  16.58
+ ],
+ "cortes_por_10s": 5.6,
+ "palabras_por_s": 2.9,
+ "transcripcion": [
+  {
+   "ini": 0.8,
+   "fin": 2.3,
+   "texto": "What's wrong with you?"
+  },
+  {
+   "ini": 2.3,
+   "fin": 3.5,
+   "texto": "You're going to see me?"
+  },
+  {
+   "ini": 3.5,
+   "fin": 5.2,
+   "texto": "My eyes are booked"
+  },
+  {
+   "ini": 5.2,
+   "fin": 7.2,
+   "texto": "I'll take care of you"
+  },
+  {
+   "ini": 7.2,
+   "fin": 8.9,
+   "texto": "I'll see you in a minute"
+  },
+  {
+   "ini": 8.9,
+   "fin": 13.8,
+   "texto": "So be sure to come back"
+  },
+  {
+   "ini": 13.8,
+   "fin": 16.5,
+   "texto": "And don't wanna talk to you"
+  },
+  {
+   "ini": 16.5,
+   "fin": 19.9,
+   "texto": "Don't take me for granted"
+  },
+  {
+   "ini": 19.9,
+   "fin": 21.8,
+   "texto": "I'll have to keep on talking"
+  },
+  {
+   "ini": 21.8,
+   "fin": 23.6,
+   "texto": "I'll show you what's real"
+  },
+  {
+   "ini": 23.6,
+   "fin": 25.2,
+   "texto": "I'll show you what's real"
+  },
+  {
+   "ini": 25.2,
+   "fin": 26.3,
+   "texto": "I'll show you what's real"
+  },
+  {
+   "ini": 26.3,
+   "fin": 27.8,
+   "texto": "I'll show you what's real"
+  },
+  {
+   "ini": 27.8,
+   "fin": 29.7,
+   "texto": "I'll show you what's real"
+  }
+ ]
+}
