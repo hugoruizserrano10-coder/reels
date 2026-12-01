@@ -241,3 +241,4 @@
   bien pero la mitad se va al principio); Toni teletienda (30-M) 132 (9,6 s, 38 %); loros 152 (10,0 s). Se confirma que los
   diálogos entre personajes retienen más que el locutor. El skip del 50 % del ep. 4 apunta al arranque (fotograma 0 con el móvil
   en el suelo, sin cara): por eso hoy el fotograma 0 es la cara de la jefa en movimiento y la promesa de tres bloques.
+- 2026-12-01 M (13:41): publicado el clon «Hi Dad» (Paco ep. 5, video_listo, 58,7 s) en IG (media 18141237253646009) + historia (18106004210648709). Control repasado 10/10 (aviso variedad: fontanero por serie). Sin comentarios nuevos ni formularios. Medido: 30-N Paco ep. 4 126 vistas/11,9 s/skip 50 %; 30-M Toni 132/9,6 s/38 %. Sin fallos. El repo estaba en HEAD separado: hice `git checkout -B main origin/main` antes de nada.
