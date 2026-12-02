@@ -270,3 +270,9 @@
   (40 % del vídeo), skip 39 %** frente al 47-50 % de los eps. 4-5 de ~60 s: acortar baja el skip. Ep. 5 «Hi Dad» 141 vistas,
   15,8 s, skip 47 %. Telediario sigue el mejor (236, 15,9 s, 26 %), gato 205 (12,6 s, 31 %). Por eso hoy van un gag de 18,6 s
   (M) y uno de 32 s (N): si el corto aguanta las vistas, la serie pasa a 20-35 s.
+- 2026-12-02 16:25 (franja M de prueba, 16:40): el clon «breathing» (Paco ep. 7) **falló el punto 16** del control (remate con Piper
+  sharvard; el ep. 7 se hizo antes de pasar a Kokoro y el control de la tarea de análisis solo llegaba al punto 15). Se publicó a las
+  16:40 el ep. 8 (Pili a las 3 de la mañana, Kokoro) como M → `videos/2026-12-02-M2.mp4` (nombre nuevo para no chocar con la caché de
+  raw), media 18165852097504823 + historia. El ep. 7 se rehízo con Kokoro ef_dora (gen.py ya usa generador/tts.py; render HyperFrames
+  ~1 min; fuentes Google convertidas a woff2 con fontTools+brotli) y queda como **N de las 20:40** (`historias/2026-12-02-N-…`,
+  `videos/2026-12-02-N.mp4`, -15,0 LUFS). Próxima vez: la tarea de análisis debe pasar también el punto 16 (voz Kokoro).
