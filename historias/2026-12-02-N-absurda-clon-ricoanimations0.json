@@ -1,7 +1,7 @@
 {
- "id": "2026-12-02-M-absurda-clon-ricoanimations0",
+ "id": "2026-12-02-N-absurda-clon-ricoanimations0",
  "tipo": "video_listo",
- "video_listo": "videos/2026-12-02-M.mp4",
+ "video_listo": "videos/2026-12-02-N.mp4",
  "clon_de": "https://www.tiktok.com/@ricoanimations0/video/7693563157494762772",
  "formato": "absurda-dibujo, gag casi mudo de 18,6 s con rótulo manuscrito fijo (clon @ricoanimations0, fondo crema)",
  "proyecto": "clones/rico-notificaciones/",
@@ -15,5 +15,7 @@
  "caption": "Cuando no has podido mirar el móvil en toda la mañana 😮‍💨📱 y el cliente te pregunta si has visto su WhatsApp… Nuestra recepcionista con IA coge las llamadas, contesta los WhatsApps y agenda las citas mientras tú trabajas. Comenta RECEPCIÓN 👇 #fontanero #autonomos #humor #whatsapp #inteligenciaartificial",
  "tiktok_texto": "Cuando no has podido mirar el móvil en toda la mañana 😮‍💨📱 Comenta RECEPCIÓN 👇 #fontanero #autonomos #humor #inteligenciaartificial",
  "tiktok_titulo": "Cuando no has podido mirar el móvil en toda la mañana",
- "control_analisis": "Control pasado en la tarea de análisis (02-dic 10:40): 1 ok (desmontaje con ficha), 2 ok (rótulo + escena en marcha en 1 s), 3 ok (una idea por plano, revisados 14 fotogramas), 4 ok (sin cortes ni faltas), 5 ok (música Mixkit + efectos, -14,1 LUFS; la voz solo en el remate y el texto lo cuenta todo), 6 ok, 7 aviso (fontanero por serie), 8 ok (sin municipios), 9 ok (1080x1920, 18,6 s: clon de un original de 12,7 s), 10 ok (variante: duración corta casi muda), 11 ok, 12 ok (avisos que escalan → hinchazón → explosión a los 8,9 s), 13 aviso (rótulo fijo arriba como el original, no subtítulos al centro), 14 ok (cierre con marca), 15 aviso (18,6 s < 25 s a propósito, como el viral)."
+ "control_analisis": "Control pasado en la tarea de análisis (02-dic 10:40): 1 ok (desmontaje con ficha), 2 ok (rótulo + escena en marcha en 1 s), 3 ok (una idea por plano, revisados 14 fotogramas), 4 ok (sin cortes ni faltas), 5 ok (música Mixkit + efectos, -14,1 LUFS; la voz solo en el remate y el texto lo cuenta todo), 6 ok, 7 aviso (fontanero por serie), 8 ok (sin municipios), 9 ok (1080x1920, 18,6 s: clon de un original de 12,7 s), 10 ok (variante: duración corta casi muda), 11 ok, 12 ok (avisos que escalan → hinchazón → explosión a los 8,9 s), 13 aviso (rótulo fijo arriba como el original, no subtítulos al centro), 14 ok (cierre con marca), 15 aviso (18,6 s < 25 s a propósito, como el viral).",
+ "nota_cambio": "02-dic 16:30: pasado de M a N (20:40). La voz del remate era Piper sharvard (falla punto 16): hay que rehacerla con Kokoro ef_dora antes de publicar (gen.py usa generador/tts.py).",
+ "pendiente_voz_kokoro": true
 }

@@ -1,7 +1,7 @@
 {
- "id": "2026-12-02-N-absurda-pili-noche",
+ "id": "2026-12-02-M-absurda-pili-noche",
  "tipo": "video_listo",
- "video_listo": "videos/2026-12-02-N.mp4",
+ "video_listo": "videos/2026-12-02-M2.mp4",
  "formato": "absurda-dibujo a línea negra (plantilla clones/nutshell-tres, estilo de los virales de @nutshellanimations), 32 s",
  "proyecto": "clones/nutshell-pili-noche/",
  "idea_de": "Análisis 2026-12-02 (secuela de la abuela Pili del ep. 5) + dato de Windsor: el ep. 6 de 28 s bajó el skip al 39 %",
@@ -15,5 +15,6 @@
  "tiktok_texto": "Llamó a las 3 de la mañana… y le dieron cita igual 😅📞 Comenta RECEPCIÓN 👇 #fontanero #humor #autonomos #inteligenciaartificial",
  "tiktok_titulo": "Llamó a las 3 de la mañana y le dieron cita",
  "control_analisis": "Control pasado en la tarea de análisis (02-dic ~11:00): 1 ok (Análisis 2026-12-02), 2 ok, 3 ok (hoja de 16 fotogramas), 4 ok (9:00 coherente en voz, calendario y WhatsApp), 5 ok (-13,9 LUFS, música + efectos), 6 ok, 7 aviso (fontanero por serie, mismo día que el M), 8 ok, 9 ok (32,1 s), 10 ok, 11 ok, 12 ok, 13 ok, 14 ok, 15 ok.",
- "voz": "Kokoro (generador/tts.py): ef_dora recepcionista y Pili, em_santa Paco. Rehecho el 2-dic 15:30 al elegir Hugo la voz em_santa."
+ "voz": "Kokoro (generador/tts.py): ef_dora recepcionista y Pili, em_santa Paco. Rehecho el 2-dic 15:30 al elegir Hugo la voz em_santa.",
+ "nota_cambio": "02-dic 16:30: pasado de N a M (16:40) porque el ep. 7 llevaba voz Piper y no pasaba el punto 16 del control."
 }
