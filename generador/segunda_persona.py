@@ -12,7 +12,8 @@ import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "generador"))
-from tts import hablar, guardar, SR  # noqa: E402
+from tts import hablar, guardar, pronunciar, revisar_acentos, SR  # noqa: E402
+import re as _re
 
 H = json.load(open(sys.argv[1]))
 OUT = os.path.abspath(sys.argv[2])
@@ -28,14 +29,37 @@ esc = _h.escape
 
 # ---------------------------------------------------------------- 1. voz por plano + tiempos por palabra
 os.makedirs(WORK, exist_ok=True)
-V = H.get("voz", {}); VID = V.get("id", "em_santa"); VEL = V.get("velocidad", 1.1)
-PAD, MIN = 0.14, 0.85
+V = H.get("voz", {}); VID = V.get("id", "em_santa"); VEL = V.get("velocidad", 1.0)
+PAUSA = V.get("pausa", 0.34)        # silencio tras cada frase (Hugo 2-dic: «que pare más entre frases»)
+PAUSA_FRASE = V.get("pausa_interna", 0.3)   # entre oraciones dentro de un mismo plano («Sábado. Las diez…»)
+PRE_GOLPE = 0.22                    # silencio extra antes de los golpes (impacto / giro / remate)
+MIN = 0.85
+avisos = []
+def tono(a, f):
+    """Sube/baja el tono un poco (y la velocidad lo mismo) para que no suene monótono."""
+    if abs(f - 1) < 1e-3: return a
+    return np.interp(np.arange(0, len(a), f), np.arange(len(a)), a).astype(np.float32)
+def frase_audio(i, pl):
+    txt = pronunciar(limpio(pl["voz"]), H.get("pronunciacion"))
+    avisos.extend(f"plano {i+1}: {x}" for x in revisar_acentos(txt))
+    base = pl.get("vel", VEL * (0.93 if pl.get("impacto") else 1.0))
+    trozos_ = [x for x in _re.split(r"(?<=[.!?…])\s+", txt) if x.strip()]
+    partes = []
+    for k, o in enumerate(trozos_):
+        exc = "!" in o or "¡" in o; preg = "?" in o
+        v = base * (0.94 if (exc or preg) else 1.0)
+        f = 1.04 if preg else 1.035 if exc else (0.975 if pl.get("impacto") else (1.012 if (i + k) % 2 else 0.988))
+        partes.append(tono(hablar(o, VID, v), f))
+        if k < len(trozos_) - 1: partes.append(np.zeros(int(PAUSA_FRASE * SR), np.float32))
+    return np.concatenate(partes)
 planos = H["planos"]; t = 0.0; trozos = []
 for i, pl in enumerate(planos):
-    a = hablar(limpio(pl["voz"]), VID, VEL)
+    a = frase_audio(i, pl)
     d = len(a) / SR
-    dur = max(MIN, d + PAD + 0.05) + (1.4 if pl["escena"] == "cta" else 0)
-    v0 = t + 0.05
+    pre = PRE_GOLPE if (pl.get("impacto") or pl.get("camara") == "golpe") and i else 0.05
+    post = PAUSA + (0.15 if pl["voz"].rstrip().endswith("…") else 0)
+    dur = max(MIN, pre + d + post) + (1.0 if pl["escena"] == "cta" else 0)
+    v0 = t + pre
     trozos.append({"i": i, "t0": round(t, 3), "t1": round(t + dur, 3), "v0": round(v0, 3), "v1": round(v0 + d, 3), "crudo": a})
     t += dur
 T = round(t, 3)
@@ -249,8 +273,9 @@ for tr, pl in zip(trozos, planos):
         J(f'tl.fromTo("{cam}", {{ scale: 1 }}, {{ scale: 1.09, transformOrigin: "{origen}", duration: {d:.2f}, ease: "none" }}, {a:.3f});')
         if d > 1.55:                  # plano largo: corte de encuadre a mitad (jump cut) para no pasar de ~1,5 s por encuadre
             mid = a + d / 2
-            J(f'tl.set("{cam}", {{ scale: 1.24, x: {(-1) ** i * 40}, transformOrigin: "{origen}" }}, {mid:.3f});')
-            J(f'tl.to("{cam}", {{ scale: 1.3, duration: {b - mid:.2f}, ease: "none" }}, {mid + 0.01:.3f});')
+            z = 1.12 if e == "movil" else 1.24
+            J(f'tl.set("{cam}", {{ scale: {z}, x: {(-1) ** i * 40}, transformOrigin: "{origen}" }}, {mid:.3f});')
+            J(f'tl.to("{cam}", {{ scale: {z + 0.05}, duration: {b - mid:.2f}, ease: "none" }}, {mid + 0.01:.3f});')
             fx("whoosh-short.mp3", mid - 0.05, 0.22, 0.4)
     if pl.get("impacto"):
         J(f'tl.fromTo("#pl{i}", {{ y: 0 }}, {{ y: 14, duration: 0.04, yoyo: true, repeat: 7, ease: "none" }}, {tk:.3f});')
@@ -305,9 +330,12 @@ for k, w in enumerate(WORDS):
 for k, gr in enumerate(grupos):
     t0 = gr[0]["t0"] - 0.04
     fin = grupos[k + 1][0]["t0"] - 0.04 if k + 1 < len(grupos) and grupos[k + 1][0]["p"] == gr[0]["p"] else min(trozos[gr[0]["p"]]["t1"], gr[-1]["t1"] + 0.3)
-    txt = " ".join(f'<span class="{"k" if w["clave"] else ""}">{esc(w["w"].rstrip(",.:;"))}</span>' for w in gr)
+    txt = " ".join(f'<span id="c{k}_{j}" class="{"k" if w["clave"] else ""}">{esc(w["w"].rstrip(",.:;…!").lstrip("¡¿…"))}</span>' for j, w in enumerate(gr))
     caps.append(f'<div id="cap{k}" class="cap clip" data-start="{t0:.3f}" data-duration="{max(0.12, fin - t0):.3f}" data-track-index="9"><div>{txt}</div></div>')
-    cj.append(f'tl.fromTo("#cap{k} div", {{ scale: 0.6, y: 18 }}, {{ scale: 1, y: 0, duration: 0.14, ease: "back.out(3)" }}, {t0:.3f});')
+    cj.append(f'tl.fromTo("#cap{k} div", {{ scale: 0.7, y: 24, rotation: -3 }}, {{ scale: 1, y: 0, rotation: 0, duration: 0.18, ease: "back.out(2.6)" }}, {t0:.3f});')
+    for j, w in enumerate(gr):   # palabra que suena: caja naranja que salta; la anterior vuelve a su color
+        cj.append(f'tl.to("#c{k}_{j}", {{ backgroundColor: "{NAR}", color: "#ffffff", scale: 1.12, rotation: {(-2, 2)[j % 2]}, duration: 0.08, ease: "back.out(3)" }}, {w["t0"] - 0.02:.3f});')
+        if j: cj.append(f'tl.to("#c{k}_{j-1}", {{ backgroundColor: "rgba(0,0,0,0)", color: "{"#ffd23f" if gr[j-1]["clave"] else "#ffffff"}", scale: 1, rotation: 0, duration: 0.08 }}, {w["t0"] - 0.02:.3f});')
 
 HTML = f'''<!doctype html>
 <html lang="es" data-resolution="portrait"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
@@ -320,13 +348,15 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: #141f
 .plano {{ position: absolute; inset: 0; overflow: hidden; }}
 svg.lienzo {{ position: absolute; inset: 0; width: 1080px; height: 1920px; }}
 .cap {{ position: absolute; left: 0; right: 0; top: 1140px; display: flex; justify-content: center; z-index: 10; }}
-.cap div {{ font-family: "Fredoka"; font-weight: 700; font-size: 96px; line-height: 1; color: #fff; -webkit-text-stroke: 16px {INK}; paint-order: stroke fill; text-align: center; max-width: 880px; text-shadow: 0 8px 0 {INK}; }}
-.cap .k {{ color: {NAR2}; }}
-.movil {{ position: absolute; left: 210px; top: 250px; width: 660px; height: 840px; background: #0d0d0f; border-radius: 70px; padding: 22px; box-shadow: 0 30px 50px rgba(0,0,0,.35); }}
+@font-face {{ font-family: "Montserrat"; src: url("assets/montserrat.ttf") format("truetype"); font-weight: 100 900; }}
+.cap div {{ font-family: "Montserrat"; font-weight: 900; font-size: 84px; line-height: 1.12; letter-spacing: -1px; text-transform: uppercase; color: #fff; text-align: center; max-width: 900px; }}
+.cap span {{ display: inline-block; padding: 2px 16px 8px; border-radius: 20px; -webkit-text-stroke: 13px {INK}; paint-order: stroke fill; text-shadow: 0 8px 0 {INK}, 0 0 30px rgba(0,0,0,.35); }}
+.cap .k {{ color: #ffd23f; }}
+.movil {{ position: absolute; left: 210px; top: 290px; width: 660px; height: 800px; background: #0d0d0f; border-radius: 70px; padding: 22px; box-shadow: 0 30px 50px rgba(0,0,0,.35); }}
 .mhead {{ display: flex; align-items: center; gap: 18px; background: #075e54; color: #fff; border-radius: 50px 50px 0 0; padding: 26px 30px; }}
 .mav {{ width: 70px; height: 70px; border-radius: 35px; background: #cfe8e3; color: #075e54; font-weight: 700; font-size: 40px; display: flex; align-items: center; justify-content: center; }}
 .mtit {{ font-weight: 600; font-size: 40px; display: flex; flex-direction: column; }} .mtit small {{ font-size: 26px; opacity: .8; font-weight: 400; }}
-.mchat {{ background: #ece5dd; height: 690px; border-radius: 0 0 50px 50px; padding: 30px 26px; display: flex; flex-direction: column; gap: 22px; justify-content: flex-end; }}
+.mchat {{ background: #ece5dd; height: 650px; border-radius: 0 0 50px 50px; padding: 30px 26px; display: flex; flex-direction: column; gap: 22px; justify-content: flex-end; }}
 .msg {{ max-width: 82%; font-size: 40px; font-weight: 500; line-height: 1.18; padding: 20px 26px; border-radius: 30px; color: {INK}; box-shadow: 0 4px 0 rgba(0,0,0,.12); }}
 .msg.izq {{ background: #fff; align-self: flex-start; border-top-left-radius: 6px; }}
 .msg.der {{ background: #ffe0c7; align-self: flex-end; border-top-right-radius: 6px; border: 4px solid {NAR}; }}
@@ -336,7 +366,7 @@ svg.lienzo {{ position: absolute; inset: 0; width: 1080px; height: 1920px; }}
 .etiq {{ position: absolute; top: 820px; right: 90px; width: 560px; text-align: center; color: #fff; font-weight: 700; font-size: 60px; -webkit-text-stroke: 10px {INK}; paint-order: stroke fill; }}
 .aviso {{ position: absolute; top: 300px; left: 110px; right: 110px; background: #fff; border-radius: 40px; padding: 30px 36px; font-weight: 600; font-size: 46px; color: {INK}; box-shadow: 0 20px 40px rgba(0,0,0,.35); border-left: 18px solid {NAR}; }}
 .aviso b {{ display: block; font-size: 30px; color: {NAR}; margin-bottom: 8px; }}
-.sello {{ position: absolute; top: 200px; left: 0; right: 0; margin: auto; width: 640px; text-align: center; color: #2ea85a; font-weight: 700; font-size: 76px; border: 12px solid #2ea85a; border-radius: 24px; background: rgba(255,255,255,.85); }}
+.sello {{ position: absolute; top: 930px; left: 0; right: 0; margin: auto; width: 640px; text-align: center; color: #2ea85a; font-weight: 700; font-size: 76px; border: 12px solid #2ea85a; border-radius: 24px; background: rgba(255,255,255,.85); }}
 .marca {{ position: absolute; top: 300px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 20px; font-weight: 700; font-size: 90px; color: {INK}; }}
 .marca img {{ width: 110px; height: 110px; }}
 .ctab {{ position: absolute; top: 470px; left: 0; right: 0; margin: auto; width: 760px; text-align: center; background: {NAR}; color: #fff; font-weight: 700; font-size: 74px; padding: 18px 0 26px; border: 10px solid {INK}; border-radius: 40px; box-shadow: 0 14px 0 {INK}; }}
@@ -362,7 +392,7 @@ subprocess.run(["node", CLI, "init", P, "--non-interactive", "--skip-skills", "-
 A = f"{P}/assets"; os.makedirs(A, exist_ok=True)
 SFXD = os.path.join(REPO, ".claude/skills/media-use/audio/assets/sfx")
 for f in ("notification.mp3", "error.mp3", "sparkle.mp3", "pop.mp3", "impact-bass-1.mp3", "whoosh-short.mp3"): shutil.copy(f"{SFXD}/{f}", A)
-for f in ("caja.wav", "fredoka.ttf"): shutil.copy(os.path.join(REPO, "generador/assets_2p", f), A)
+for f in ("caja.wav", "fredoka.ttf", "montserrat.ttf"): shutil.copy(os.path.join(REPO, "generador/assets_2p", f), A)
 for f in ("ring.wav", "logo.svg"): shutil.copy(os.path.join(REPO, "propios/fontanero-empanao/assets", f), A)
 mus = os.path.expanduser(H.get("musica", "~/musica/623.mp3"))
 if not os.path.exists(mus):
@@ -389,4 +419,5 @@ lay = "|".join(f"{(k % cols) * 270}_{(k // cols) * 480}" for k in range(n))
 subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", f"xstack=inputs={n}:layout={lay}:fill=black", "-frames:v", "1", hoja], check=True)
 json.dump({"T": T, "planos": [{k: v for k, v in tr.items() if k != "crudo"} for tr in trozos], "words": WORDS},
           open(OUT.rsplit(".", 1)[0] + "_tiempos.json", "w"), ensure_ascii=False, indent=0)
+for x in avisos: print("AVISO PRONUNCIACIÓN", x)
 print("ok", OUT, "T", T, "planos", n, "dur media plano", round(T / n, 2), "subtítulos", len(grupos))

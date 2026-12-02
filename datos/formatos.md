@@ -149,7 +149,14 @@ whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de tel�
 - Ritmo: barrido con desenfoque en cada corte + whoosh; zoom lento siempre; `"camara": "golpe"` = zoom de golpe a la cara en la
   palabra clave; `"impacto": true` = temblor + golpe de bajo; planos de más de 1,55 s llevan un corte de encuadre a mitad, así
   ningún encuadre pasa de ~1,75 s (prueba: 31 encuadres, media 1,14 s).
-- Subtítulos de 1–3 palabras, Fredoka 700 blanca con contorno negro grueso (generador/assets_2p/fredoka.ttf, OFL), y=1140.
-- Audio: voz Kokoro em_santa a 1,1 (`"voz": {"id", "velocidad"}`), whoosh en cada corte, ding de WhatsApp, caja registradora
+- Subtítulos (v2, 2-dic tarde): Montserrat 900 en mayúsculas (assets_2p/montserrat.ttf, OFL), blanca con contorno negro grueso y
+  sombra, 1–3 palabras; la palabra que suena salta dentro de una caja naranja; las palabras clave quedan en amarillo. y=1140.
+- Voz (v2, Hugo: «va muy rápido y monótono»): velocidad 1,05, 0,35 s de silencio tras cada frase (0,5 tras «…»), 0,26 s entre
+  oraciones de un mismo plano, 0,22 s extra antes de cada golpe; tono algo más alto en preguntas/exclamaciones y más grave en los
+  remates, alternando ±1 % en el resto. Usar ¡…! y «…» en el guion para dar energía y suspense.
+- Pronunciación: `tts.pronunciar` (IA→«i a», WhatsApp→«guasap», E1, norte.local, €) + `"pronunciacion"` de la historia para
+  nombres (Rober→Róber). `tts.revisar_acentos` compara el acento de la voz con la regla ortográfica y el generador imprime
+  «AVISO PRONUNCIACIÓN»: si sale alguno, corregirlo en `"pronunciacion"` antes de publicar.
+- Audio (v1): voz Kokoro em_santa a 1,1 (`"voz": {"id", "velocidad"}`), whoosh en cada corte, ding de WhatsApp, caja registradora
   (generador/assets_2p/caja.wav, sintetizada), error, brillo, pop; música Mixkit al 0,08; −14 LUFS.
 - Render ~4 min (incluye la voz). Primera prueba: historias/2026-12-03-prueba-2p-caldera.json → videos/pruebas/.
