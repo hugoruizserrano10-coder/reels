@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-03-N-2p-caldera",
+ "tipo": "video_listo",
+ "video_listo": "videos/2026-12-03-N.mp4",
+ "franja": "N",
+ "formato": "T: mini historia animada en 2ª persona (generador/segunda_persona.py)",
+ "variante": "historia animada 2ª persona",
+ "historia_fuente": "historias/2026-12-03-prueba-2p-caldera.json",
+ "tipo_negocio": "calefacción / calderas",
+ "tipo_gancho": "«Eres Paco…» + problema en los primeros 2 s",
+ "voz": "ElevenLabs George (créditos de Hugo); respaldo Kokoro em_santa",
+ "duracion_s": 40.6,
+ "cta": "Envíaselo a quien nunca coge el teléfono / Comenta RECEPCIÓN",
+ "caption": "Eres Paco, técnico de calderas. Sábado por la noche: una clienta te escribe porque su caldera no funciona… y tú estás dormido 😴 Pero tienes una recepcionista con IA: le contesta al momento, le ofrece una hora de tu agenda, apunta la visita, te avisa y le recuerda la cita. Envíaselo a quien nunca coge el teléfono 👇 #calefaccion #calderas #autonomos #humor #inteligenciaartificial",
+ "tiktok": "Eres Paco. Sábado por la noche, una clienta sin calefacción… y tú dormido 😴 Envíaselo a quien nunca coge el teléfono 👇 #calderas #autonomos #humor #inteligenciaartificial",
+ "aprobado_por_hugo": "2026-12-02 17:06 («esta bien»)",
+ "control": {
+  "fecha": "2026-12-02",
+  "1_investigacion": "ok: estructura de virales «You are…» en 2ª persona",
+  "2_gancho": "ok: «Eres Paco…» + problema en 2 s",
+  "3_se_entiende": "ok: guion con reglas de claridad; transcripción de whisper casi idéntica al guion",
+  "4_sin_errores": "ok: hoja de revisión",
+  "5_audio": "ok: voz + efectos en cada corte + música 0,08; −14 LUFS",
+  "6_derechos": "ok: dibujos propios, voz ElevenLabs de pago de Hugo, Mixkit, SFX libres y sintetizados",
+  "8_cta_descripcion": "ok: sin municipios",
+  "9_duracion_formato": "ok: 1080x1920, 40,6 s",
+  "16_voz": "ElevenLabs George",
+  "17_pronunciacion": "ok: sin avisos; IA → «inteligencia artificial»"
+ }
+}
