@@ -8,6 +8,7 @@ export WORK="$(mktemp -d)"
 VOCES="$HOME/voces"; mkdir -p "$VOCES"
 export VOZ_MODELO="$VOCES/es_ES-davefx-medium.onnx"
 python3 -c "import piper" 2>/dev/null || pip install -q --break-system-packages piper-tts
+python3 -c "import sys; sys.path.insert(0, \"generador\"); import tts; tts.asegurar()" || true
 # Formatos nuevos: F (palabras gigantes) y G (cuento / analogía absurda)
 TIPO="$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('tipo','flujo'))" "$HISTORIA")"
 if [ "$TIPO" = "pro" ]; then

@@ -23,11 +23,10 @@ TROZOS = [
  (7, "Paco sigue en la antena. Envíaselo a quien nunca coge el teléfono.", 0.45, None),
 ]
 SR = 22050
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../generador"))
+from tts import hablar  # Kokoro em_santa (voz elegida por Hugo el 2-dic)
 def tts(txt, path):
-    subprocess.run([sys.executable, "-m", "piper", "-m", MODEL, "--length-scale", str(LS), "-f", path], input=txt.encode(), check=True, capture_output=True)
-    with wave.open(path) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)
-    nz = np.where(np.abs(a) > 300)[0]
-    return a[max(0, nz[0] - 200): nz[-1] + 600]
+    return hablar(txt, "em_santa", 0.95)
 audio = []; t = 0.0; trozos = []; crudos = []
 for i, (esc, txt, pausa, fx) in enumerate(TROZOS):
     a = tts(txt, f"{OUT}/t{i}.wav"); orig = a.copy()

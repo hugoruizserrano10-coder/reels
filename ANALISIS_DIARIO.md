@@ -1,3 +1,4 @@
+> **Voz: Kokoro em_santa con `generador/tts.py`.**
 > **Antes de crear cualquier reel, leer `GUIA_REEL.md`** (estructura por segundos, edición, ganchos; investigación del 27-nov).
 
 # Análisis diario de reels (tarea de cada mañana, 10:17)

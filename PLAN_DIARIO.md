@@ -1,3 +1,4 @@
+> **Voz: Kokoro em_santa con `generador/tts.py` (ver GUIA_REEL.md → Voz), nunca Piper salvo respaldo.**
 > **Antes de crear cualquier reel, leer `GUIA_REEL.md`** (estructura por segundos, edición, ganchos; investigación del 27-nov).
 
 # Plan diario de reels — norte.local

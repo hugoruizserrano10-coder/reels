@@ -12,16 +12,17 @@ GAP = 0.18   # silencio entre frases
 LEAD = 0.35  # silencio inicial
 SR = 22050
 
-MOTOR = H_.get("voz_motor", "piper")  # "piper" (davefx) o "kokoro" (em_alex, em_santa, ef_dora)
+MOTOR = H_.get("voz_motor", "kokoro")  # "piper" (davefx) o "kokoro" (em_alex, em_santa, ef_dora)
 _KOK = None
 def synth_kokoro(text):
     global _KOK
     import numpy as _np
     from kokoro_onnx import Kokoro
     if _KOK is None:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import tts as _t; _t.asegurar()
         base = os.path.expanduser("~/voces/kokoro/")
         _KOK = Kokoro(base + "kokoro-v1.0.onnx", base + "voices-v1.0.bin")
-    a, sr = _KOK.create(text, voice=H_.get("voz_id", "em_alex"), speed=H_.get("voz_velocidad_kokoro", 1.05), lang="es")
+    a, sr = _KOK.create(text, voice=H_.get("voz_id", "em_santa"), speed=H_.get("voz_velocidad_kokoro", 0.95), lang="es")
     # a 22050 Hz mono int16-like float
     import math
     n = int(len(a) * SR / sr)

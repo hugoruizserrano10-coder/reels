@@ -38,3 +38,9 @@ Palabras clave del oficio y del problema (mejor que solo hashtags), 2–3 hashta
 ## Medir
 Diario: tipo de gancho, historia, hora, duración; a las 48 h reenvíos/alcance, likes/alcance y tiempo medio visto.
 Cada variable (gancho, voz, duración, hora) como prueba A/B en el informe semanal.
+
+## Voz (desde el 2-dic-2026, elegida por Hugo)
+**Kokoro `em_santa`** con `generador/tts.py` (`from tts import hablar`), velocidad 0,95, para narrador y Paco.
+Personajes: mujeres `ef_dora`, otros hombres `em_alex`; el carácter se da con filtros de ffmpeg (tono, vibrato, teléfono).
+Piper davefx solo como respaldo automático si Kokoro falla. ElevenLabs no (el plan gratis no permite uso comercial).
+`tts.asegurar()` instala kokoro-onnx y baja los modelos (~350 MB de GitHub) si faltan.

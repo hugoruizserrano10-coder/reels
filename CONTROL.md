@@ -29,3 +29,4 @@ Los puntos con (*) son obligatorios: si fallan, no se publica.
     variado; efecto en cada transición; música ≈ −18 dB; máster −14 LUFS.
 14. **Final en bucle**: el último fotograma enlaza con el primero; CTA de una sola línea después del remate.
 15. Duración objetivo 40–50 s para historias (25 s mínimo); nunca más de 60 s.
+16. (*) **Voz Kokoro** (em_santa narrador/Paco, ef_dora mujeres) vía generador/tts.py; si salió Piper por fallo, anotarlo.

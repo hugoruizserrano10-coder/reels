@@ -8,9 +8,9 @@ OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 V = os.path.expanduser("~/voces/")
 VOCES = {"jefa": ("es_ES-sharvard-medium", 1, 0.9), "com": ("es_ES-sharvard-medium", 0, 0.9), "paco": ("es_ES-davefx-medium", None, 1.04),
          "pili": ("es_ES-sharvard-medium", 1, 1.0), "cli": ("es_ES-davefx-medium", None, 0.95), "nar": ("es_ES-davefx-medium", None, 0.92)}
-FILTRO = {"paco": "asetrate={SR}*0.86,aresample={SR},atempo=1.22,volume=1.15",
+FILTRO = {"paco": "asetrate={SR}*0.92,aresample={SR},atempo=1.08,volume=1.1",
           "com": "asetrate={SR}*1.06,aresample={SR},atempo=1.0,highpass=f=300,lowpass=f=3400,volume=1.3",
-          "pili": "asetrate={SR}*1.13,aresample={SR},atempo=0.9,vibrato=f=5.5:d=0.18,volume=1.1",
+          "pili": "asetrate={SR}*1.08,aresample={SR},atempo=0.94,vibrato=f=5.5:d=0.15,volume=1.1",
           "cli": "asetrate={SR}*1.07,aresample={SR},atempo=1.02,volume=1.2"}
 # (plano, texto, pausa_antes, quién)  — quién "fx": sin voz, el texto sale como rótulo y la pausa es su duración
 TROZOS = [
@@ -28,15 +28,13 @@ TROZOS = [
  ("cta",         "Cojo tus llamadas, contesto WhatsApp y agendo citas. Veinticuatro horas.", 0.3, "jefa"),
  ("cta",         "Comenta RECEPCIÓN y te monto una.", 0.3, "jefa"),
 ]
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../generador"))
+from tts import hablar
+# Kokoro (2-dic): narrador y Paco em_santa (voz elegida por Hugo), mujeres ef_dora; los filtros de FILTRO dan el carácter
+KOKORO = {"jefa": ("ef_dora", 0.95), "com": ("em_alex", 1.0), "paco": ("em_santa", 1.0), "pili": ("ef_dora", 0.92), "cli": ("em_alex", 0.95), "nar": ("em_santa", 0.95)}
 def tts(txt, path, quien):
-    voz, spk, ls = VOCES[quien]
-    cmd = [sys.executable, "-m", "piper", "-m", V + voz + ".onnx", "--length-scale", str(ls), "-f", path]
-    if spk is not None: cmd += ["-s", str(spk)]
-    subprocess.run(cmd, input=txt.replace("RECEPCIÓN", "recepción").encode(), check=True, capture_output=True)
-    with wave.open(path) as w: sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)
-    if sr != SR: a = np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a)
-    nz = np.where(np.abs(a) > 300)[0]
-    return a[max(0, nz[0] - 200): nz[-1] + 600]
+    voz, vel = KOKORO[quien]
+    return hablar(txt, voz, vel)
 SR = 22050
 audio = []; t = 0.0; trozos = []; crudos = []
 for i, (pl, txt, pausa, q) in enumerate(TROZOS):
