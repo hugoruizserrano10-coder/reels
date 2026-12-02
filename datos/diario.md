@@ -243,3 +243,30 @@
   en el suelo, sin cara): por eso hoy el fotograma 0 es la cara de la jefa en movimiento y la promesa de tres bloques.
 - 2026-12-01 M (13:41): publicado el clon «Hi Dad» (Paco ep. 5, video_listo, 58,7 s) en IG (media 18141237253646009) + historia (18106004210648709). Control repasado 10/10 (aviso variedad: fontanero por serie). Sin comentarios nuevos ni formularios. Medido: 30-N Paco ep. 4 126 vistas/11,9 s/skip 50 %; 30-M Toni 132/9,6 s/38 %. Sin fallos. El repo estaba en HEAD separado: hice `git checkout -B main origin/main` antes de nada.
 - 2026-12-01 N (20:40): otra vez sin historia N preparada. En ~10 min se hizo Paco ep. 6 «cliente furioso» (idea 3 del Análisis) con la plantilla de nutshell-tres → `clones/nutshell-furioso/` (voz.py y gen.py adaptados, render HyperFrames ~1,5 min, música Mixkit 729). Prueba: 28 s en vez de 58-63 s para bajar el skip del ~50 %. Control 15/15 (corregido: WhatsApp «Jueves» vs calendario «MAÑANA»; avisos: fontanero repetido por serie, 28 s < 40 s a propósito). IG reel 17914082031567411 + historia 18017697182990990; TikTok Metricool 20:45 (id 449970943, 1.º de diciembre). Sin comentarios ni formularios. **Truco rápido para la N sin preparar**: copiar una carpeta de clones/nutshell-*, cambiar TROZOS en voz.py y los planos/animaciones/efectos en gen.py (todo lo que usa gi_de/tw debe existir), voces Piper en ~/voces, fuentes de Google Fonts, render ~1,5 min. Sigue pendiente que la tarea de análisis deje la N hecha.
+
+## Análisis 2026-12-02
+- Revisados 844: 547 de los perfiles habituales (TikTok + listados de YouTube; repiten virales, 9.º día), 57 de 8 cuentas nuevas
+  de animación/humor en TikTok (@thatry_guy, @brerbo, @ozzyman sin vídeos; @dunkeyanimations no se lista; @cartoonbox y
+  @animationmemes no aportan; @lazielamb fanart) y 240 shorts de 6 búsquedas en YouTube (casi todo fandom/infantil; YouTube sigue
+  sin descargar: 403). 10 virales nuevos. **Nueva referente: @sketchshe** (humor de marca, Pepsi Max 27 M; en vivo, solo ganchos).
+  Make sigue sin webhook.
+- Desmontados 3: @ricoanimations0 «when it starts breathing with you» (9x, 3,8 M; gag mudo de 12,7 s), @sketchshe × Pepsi Max
+  (27 M, «expertas de pega») y @alejavirivera FreeLLMAPI (4,7x, cifra traducida a dinero).
+- **Clon M (absurda, paso 2a)**: «breathing» → `videos/2026-12-02-M.mp4` (18,6 s, Paco ep. 7) +
+  `historias/2026-12-02-M-absurda-clon-ricoanimations0.json`, sale **hoy miércoles 2-dic a las 13:40**. Rótulo a mano fijo «cuando
+  no has podido mirar el móvil en toda la mañana» sobre crema → Paco bajo el fregadero con el móvil vibrando → la pantalla se llena
+  de avisos → primer plano de 4,5 s hinchándose (ojos rojos, sudor, bocadillos que se escapan) → el cliente: «¿Has visto mi
+  WhatsApp?» → explota en una lluvia de mensajes encima → la jefa: «Tranquilo, Paco. Ya los contesto yo.» + CTA. Casi mudo.
+  Control ok (avisos: fontanero por serie; 18,6 s a propósito). -14,1 LUFS.
+- **N de hoy también preparada** (lo que pedía el diario): Paco ep. 8 «la señora Pili llama a las tres de la mañana» →
+  `videos/2026-12-02-N.mp4` (32,1 s) + `historias/2026-12-02-N-absurda-pili-noche.json` (plantilla nutshell-tres, `clones/nutshell-pili-noche/`).
+- **Fallo encontrado y corregido**: `hyperframes check` avisa de que los `<audio>` sin `id` salen MUDOS en el render. Los efectos de
+  los gen.py de la serie (nutshell-*) no llevaban id → probablemente los eps. 4-6 salieron sin efectos. Arreglado en los dos de hoy;
+  en próximas plantillas copiar de `clones/nutshell-pili-noche/gen.py`.
+- Ideas: (1) secuelas del gag «cuando…» con la plantilla rico-notificaciones («cuando el cliente dice "es una cosa rapidita"»,
+  «cuando el WhatsApp pone "escribiendo…" 4 minutos»); (2) «expertas de pega»: la jefa y Pili analizan el antes/después de la
+  agenda de Paco con jerga de clínica; (3) dato «9 llamadas perdidas a la semana = X € al mes» dentro de una historia.
+- **Comparación con lo nuestro (Windsor, 7 días)**: **Paco ep. 6 cliente furioso (28 s) 158 vistas en 15 h, 11,3 s de media
+  (40 % del vídeo), skip 39 %** frente al 47-50 % de los eps. 4-5 de ~60 s: acortar baja el skip. Ep. 5 «Hi Dad» 141 vistas,
+  15,8 s, skip 47 %. Telediario sigue el mejor (236, 15,9 s, 26 %), gato 205 (12,6 s, 31 %). Por eso hoy van un gag de 18,6 s
+  (M) y uno de 32 s (N): si el corto aguanta las vistas, la serie pasa a 20-35 s.

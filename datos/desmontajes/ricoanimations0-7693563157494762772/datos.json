@@ -1,0 +1,19 @@
+{
+ "id": "ricoanimations0-7693563157494762772",
+ "duracion_s": 12.7,
+ "cortes_s": [
+  1.62,
+  2.96,
+  7.54,
+  8.83
+ ],
+ "cortes_por_10s": 3.2,
+ "palabras_por_s": 0.24,
+ "transcripcion": [
+  {
+   "ini": 1.0,
+   "fin": 3.0,
+   "texto": "THANKS FOR WATCHING!"
+  }
+ ]
+}

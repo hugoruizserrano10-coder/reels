@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-02-N-absurda-pili-noche",
+ "tipo": "video_listo",
+ "video_listo": "videos/2026-12-02-N.mp4",
+ "formato": "absurda-dibujo a línea negra (plantilla clones/nutshell-tres, estilo de los virales de @nutshellanimations), 32 s",
+ "proyecto": "clones/nutshell-pili-noche/",
+ "idea_de": "Análisis 2026-12-02 (secuela de la abuela Pili del ep. 5) + dato de Windsor: el ep. 6 de 28 s bajó el skip al 39 %",
+ "tipo_negocio": "fontanero (Paco, ep. 8 de la serie)",
+ "tipo_gancho": "fotograma 0 = la abuela Pili con el teléfono sonando: «¿Paco? ¿Estás despierto? Son las tres.» + «ESPERA AL FINAL… 💀»; escalada: atasco → «no sale agua, pero no podía dormir» → cita en 2 s → «¿y tú cuándo duermes?» → «yo no duermo nunca»; remate: Paco a las 3 de la mañana arreglando su propio fregadero",
+ "variante": "misma serie y estilo; duración 32 s (entre los 28 s del ep. 6 y los 58 s del ep. 5) y el atractivo 24 h como remate",
+ "musica": "mixkit-729 a 0,07 + efectos",
+ "duracion_s": 32.1,
+ "cta": "Comenta RECEPCIÓN",
+ "caption": "La señora Pili llamó a las tres de la mañana por un atasco… que no salía agua 😅📞 Paco «dormía». La jefa no duerme nunca: cita a las 9 y aviso por WhatsApp. Nuestra recepcionista con IA coge las llamadas, contesta los WhatsApps y agenda las citas las 24 horas. Comenta RECEPCIÓN 👇 #fontanero #autonomos #humor #inteligenciaartificial",
+ "tiktok_texto": "Llamó a las 3 de la mañana… y le dieron cita igual 😅📞 Comenta RECEPCIÓN 👇 #fontanero #humor #autonomos #inteligenciaartificial",
+ "tiktok_titulo": "Llamó a las 3 de la mañana y le dieron cita",
+ "control_analisis": "Control pasado en la tarea de análisis (02-dic ~11:00): 1 ok (Análisis 2026-12-02), 2 ok, 3 ok (hoja de 16 fotogramas), 4 ok (9:00 coherente en voz, calendario y WhatsApp), 5 ok (-13,9 LUFS, música + efectos), 6 ok, 7 aviso (fontanero por serie, mismo día que el M), 8 ok, 9 ok (32,1 s), 10 ok, 11 ok, 12 ok, 13 ok, 14 ok, 15 ok."
+}

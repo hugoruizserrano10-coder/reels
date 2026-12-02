@@ -126,3 +126,10 @@ whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de tel�
   sonido en gris (*CLIC* ×2, los tres asomados a la puerta) y remate («¡Bloqueado hasta que se jubile!») → CTA.
 - Los bloques se acortan (≈20 s → 11 s → 12 s con efectos): la escalada se acelera. 58,7 s. Proyecto: `clones/nutshell-tres/`.
 - Personajes nuevos reutilizables: la abuela Pili (rebeca lila, teléfono fijo) y el cliente normal (camisa verde).
+
+## S. Gag casi mudo «cuando…» con explosión (clon del 02-dic, @ricoanimations0 «breathing», 9x / 3,8 M)
+- Fondo crema, rótulo manuscrito fijo arriba (Gochi Hand), 5 planos con tiempos 1,7 / 1,4 / 4,5 / 1,3 / 3,9 s: situación →
+  detalle que la empeora (la pantalla llenándose de avisos) → primer plano largo hinchándose (mofletes, ojos rojos, sudor,
+  bocadillos que se escapan) → el otro personaje lo provoca («¿Has visto mi WhatsApp?») → explosión encima de él → remate de la
+  jefa con voz (única frase) + pegatinas + CTA. 18,6 s. Proyecto: `clones/rico-notificaciones/` (render ~1 min).
+- Barato y rápido: sirve como plantilla para la N cuando no hay nada preparado (cambiar rótulo, avisos y lluvia de mensajes).

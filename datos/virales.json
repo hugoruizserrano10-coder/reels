@@ -207,7 +207,7 @@
    "titulo": "¿Más de 7.000 MILLONES de tokens GRATIS al mes? 🤯 FreeLLMAPI está reg...",
    "vistas": 40900,
    "veces_mediana": 4.67,
-   "desmontado": false,
+   "desmontado": true,
    "clonado": false
   },
   {
@@ -1494,8 +1494,8 @@
    "titulo": "When it starts breathing with you 😃",
    "vistas": 3800000,
    "veces_mediana": 9.07,
-   "desmontado": false,
-   "clonado": false
+   "desmontado": true,
+   "clonado": true
   },
   {
    "id": "7675358734373195028",
@@ -1703,6 +1703,116 @@
    "titulo": "Mysteries of the Taj#babarazam #funnytiktok #newsong #rizwan #viral_v...",
    "vistas": 284,
    "veces_mediana": 4.06,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "mDjq3EOoEMQ",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.youtube.com/@marketingconlaurita/shorts",
+   "url": "https://www.youtube.com/shorts/mDjq3EOoEMQ",
+   "titulo": "5 AI Agents for Local Businesses",
+   "vistas": 419,
+   "veces_mediana": 3.0,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "Mrl_jKJ3VtA",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.youtube.com/@NateHerk/shorts",
+   "url": "https://www.youtube.com/shorts/Mrl_jKJ3VtA",
+   "titulo": "I Tested 9 Ways to Use Claude Code for Free",
+   "vistas": 47000,
+   "veces_mediana": 3.13,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7499477828358933768",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@lazielamb",
+   "url": "https://www.tiktok.com/@lazielamb/video/7499477828358933768",
+   "titulo": "Happy 26th anniversary to SpongeBob. #spongebobsquarepants #spongebob.",
+   "vistas": 94600,
+   "veces_mediana": 4.8,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7670831532893932818",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7670831532893932818",
+   "titulo": "We are certified aesthetic professionals.  @Pepsi Max Australia #look.",
+   "vistas": 27000000,
+   "veces_mediana": 6525.68,
+   "desmontado": true,
+   "clonado": false
+  },
+  {
+   "id": "7550246511452441863",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7550246511452441863",
+   "titulo": "Who’s ready for festival season and some creative hydration ideas? ☀️.",
+   "vistas": 3200000,
+   "veces_mediana": 773.41,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7602108580057156884",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7602108580057156884",
+   "titulo": "Downloads hinge. Deletes hinge. Downloads hinge again. Buys Smith’s B.",
+   "vistas": 3000000,
+   "veces_mediana": 725.08,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7574672582587206920",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7574672582587206920",
+   "titulo": "Don’t be Mads. Don’t be a gloarder. Glasses hoarding affects 1 in 5 A.",
+   "vistas": 2800000,
+   "veces_mediana": 676.74,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7597896789710228757",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7597896789710228757",
+   "titulo": "It’s hot to use protection @Avène Australia    ALWAYS READ THE LABEL .",
+   "vistas": 1800000,
+   "veces_mediana": 435.05,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7685516075416456468",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7685516075416456468",
+   "titulo": "WHATS THE BIG IDEA #besties #comedy #relatable ",
+   "vistas": 534700,
+   "veces_mediana": 129.23,
+   "desmontado": false,
+   "clonado": false
+  },
+  {
+   "id": "7618547481801919765",
+   "fecha_ronda": "2026-12-02",
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "url": "https://www.tiktok.com/@sketchshe/video/7618547481801919765",
+   "titulo": "Times were simpler #90s #googoodolls #trend #funny ",
+   "vistas": 14600,
+   "veces_mediana": 3.53,
    "desmontado": false,
    "clonado": false
   }

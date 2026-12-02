@@ -1,0 +1,193 @@
+{
+ "fecha": "2026-12-02",
+ "umbral": 3.0,
+ "cuentas": [
+  {
+   "perfil": "https://www.tiktok.com/@thatry_guy",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] thatry_guy: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@lazielamb",
+   "revisados": 7,
+   "mediana_vistas": 19700,
+   "virales": [
+    {
+     "id": "7499477828358933768",
+     "url": "https://www.tiktok.com/@lazielamb/video/7499477828358933768",
+     "webpage_url": "https://www.tiktok.com/@lazielamb/video/7499477828358933768",
+     "title": "Happy 26th anniversary to SpongeBob. #spongebobsquarepants #spongebob...",
+     "view_count": 94600,
+     "like_count": 16200,
+     "comment_count": 181,
+     "duration": 20,
+     "timestamp": 1746108253,
+     "upload_date": "20250501",
+     "veces_mediana": 4.8,
+     "viral": true
+    }
+   ],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@animationmemes",
+   "revisados": 18,
+   "mediana_vistas": 70.0,
+   "virales": [
+    {
+     "id": "7456676158118153504",
+     "url": "https://www.tiktok.com/@animationmemes/video/7456676158118153504",
+     "webpage_url": "https://www.tiktok.com/@animationmemes/video/7456676158118153504",
+     "title": "Mysteries of the Taj#babarazam #funnytiktok #newsong #rizwan #viral_v...",
+     "view_count": 284,
+     "like_count": 2,
+     "comment_count": 0,
+     "duration": 40,
+     "timestamp": 1736142741,
+     "upload_date": "20250106",
+     "veces_mediana": 4.06,
+     "viral": true
+    }
+   ],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@cartoonbox",
+   "revisados": 2,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": ""
+  },
+  {
+   "perfil": "https://www.tiktok.com/@brerbo",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] brerbo: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@ozzyman",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] ozzyman: This account does not have any videos posted"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@dunkeyanimations",
+   "revisados": 0,
+   "mediana_vistas": null,
+   "virales": [],
+   "error": "ERROR: [tiktok:user] dunkeyanimations: Unable to extract secondary user ID. If you are able to get the channel_id from a video posted by this user, try using \"tiktokuser:channel_id\" as the input URL (replacing `channel_id` with its actual value)"
+  },
+  {
+   "perfil": "https://www.tiktok.com/@sketchshe",
+   "revisados": 30,
+   "mediana_vistas": 4137.5,
+   "virales": [
+    {
+     "id": "7670831532893932818",
+     "url": "https://www.tiktok.com/@sketchshe/video/7670831532893932818",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7670831532893932818",
+     "title": "We are certified aesthetic professionals.  @Pepsi Max Australia #look...",
+     "view_count": 27000000,
+     "like_count": 50400,
+     "comment_count": 0,
+     "duration": 32,
+     "timestamp": 1786004650,
+     "upload_date": "20260806",
+     "veces_mediana": 6525.68,
+     "viral": true
+    },
+    {
+     "id": "7550246511452441863",
+     "url": "https://www.tiktok.com/@sketchshe/video/7550246511452441863",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7550246511452441863",
+     "title": "Who’s ready for festival season and some creative hydration ideas? ☀️...",
+     "view_count": 3200000,
+     "like_count": 4903,
+     "comment_count": 6,
+     "duration": 45,
+     "timestamp": 1757928761,
+     "upload_date": "20250915",
+     "veces_mediana": 773.41,
+     "viral": true
+    },
+    {
+     "id": "7602108580057156884",
+     "url": "https://www.tiktok.com/@sketchshe/video/7602108580057156884",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7602108580057156884",
+     "title": "Downloads hinge. Deletes hinge. Downloads hinge again. Buys Smith’s B...",
+     "view_count": 3000000,
+     "like_count": 3609,
+     "comment_count": 19,
+     "duration": 60,
+     "timestamp": 1770003842,
+     "upload_date": "20260202",
+     "veces_mediana": 725.08,
+     "viral": true
+    },
+    {
+     "id": "7574672582587206920",
+     "url": "https://www.tiktok.com/@sketchshe/video/7574672582587206920",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7574672582587206920",
+     "title": "Don’t be Mads. Don’t be a gloarder. Glasses hoarding affects 1 in 5 A...",
+     "view_count": 2800000,
+     "like_count": 7514,
+     "comment_count": 35,
+     "duration": 46,
+     "timestamp": 1763615897,
+     "upload_date": "20251120",
+     "veces_mediana": 676.74,
+     "viral": true
+    },
+    {
+     "id": "7597896789710228757",
+     "url": "https://www.tiktok.com/@sketchshe/video/7597896789710228757",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7597896789710228757",
+     "title": "It’s hot to use protection @Avène Australia    ALWAYS READ THE LABEL ...",
+     "view_count": 1800000,
+     "like_count": 9523,
+     "comment_count": 50,
+     "duration": 31,
+     "timestamp": 1769023212,
+     "upload_date": "20260121",
+     "veces_mediana": 435.05,
+     "viral": true
+    },
+    {
+     "id": "7685516075416456468",
+     "url": "https://www.tiktok.com/@sketchshe/video/7685516075416456468",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7685516075416456468",
+     "title": "WHATS THE BIG IDEA #besties #comedy #relatable ",
+     "view_count": 534700,
+     "like_count": 10700,
+     "comment_count": 55,
+     "duration": 21,
+     "timestamp": 1789423665,
+     "upload_date": "20260914",
+     "veces_mediana": 129.23,
+     "viral": true
+    },
+    {
+     "id": "7618547481801919765",
+     "url": "https://www.tiktok.com/@sketchshe/video/7618547481801919765",
+     "webpage_url": "https://www.tiktok.com/@sketchshe/video/7618547481801919765",
+     "title": "Times were simpler #90s #googoodolls #trend #funny ",
+     "view_count": 14600,
+     "like_count": 69,
+     "comment_count": 6,
+     "duration": 14,
+     "timestamp": 1773831320,
+     "upload_date": "20260318",
+     "veces_mediana": 3.53,
+     "viral": true
+    }
+   ],
+   "error": ""
+  }
+ ],
+ "total_revisados": 57,
+ "total_virales": 9
+}

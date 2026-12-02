@@ -158,3 +158,9 @@ Todo gancho se revisa con 3 preguntas antes de publicar; si falla una, se reescr
 - **Rótulo-narrador entre bloques** («The middle child.», «The oldest child.»): frase puente de 1 s que resetea la atención.
 - **Rótulo fijo de identificación** «MOMS BE LIKE:» (@nutshellanimations BlockBlast, 3,95x): equivalente nuestro «LOS AUTÓNOMOS SON ASÍ:».
 - **Grito en el fotograma 0** (@ricoanimations0 phoque, 18x / 7,6 M): un personaje con la boca abierta al máximo antes de cualquier contexto.
+- **Rótulo manuscrito fijo «cuando…» + tensión física que se ve venir** (@ricoanimations0 «when it starts breathing with you»,
+  9x / 3,8 M): sin voz; el espectador se queda por una sola pregunta (¿cuándo explota?). Primer plano largo (4,5 s) del
+  personaje aguantando y pago en el s 9. Nuestro: «cuando no has podido mirar el móvil en toda la mañana» (02-dic M).
+- **Expertas de pega muy serias** (@sketchshe × Pepsi Max, 27 M): «I'm sorry. What? We are aesthetic professionals and we have
+  notes» → analizan algo absurdo (una botella) con jerga de clínica. Idea: la jefa «analiza el antes y el después» de una agenda.
+- **Cifra traducida a dinero** (@alejavirivera, 4,7x): la cifra gigante solo engancha cuando se traduce a «lo que te ahorras».

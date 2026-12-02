@@ -103,6 +103,12 @@
    "tiktok": "https://www.tiktok.com/@ricoanimations0",
    "motivo": "(30-nov) animación muda de gags cortos (8-15 s), mediana 419k, virales hasta 19x. Vigilar 2 semanas",
    "no_usar": "tiktok @ricoanimations es privada"
+  },
+  {
+   "usuario": "sketchshe",
+   "tiktok": "https://www.tiktok.com/@sketchshe",
+   "youtube": null,
+   "motivo": "02-dic: dúo de humor con anuncios de marca en parodia (Pepsi Max 27 M vistas). En vivo, no clonable, pero buena fuente de ganchos de «expertas de pega»."
   }
  ],
  "umbral_viral": 3.0,
@@ -123,6 +129,14 @@
   "2026-11-28: tiktok @srpelo y @jaidenanimations sin vídeos; @illymation «Unable to extract secondary user ID»; @theodd1sout (5 vídeos) y @domics (1) casi vacías",
   "2026-11-29: tiktok @zhcomicart, @lidlespana e @ikeaspain sin vídeos; @burgerkinges 1 vídeo; @nutterbutter sin virales (mediana 471k); @ryanair y @netflixes dan virales pero son stitch/memes de series, poco clonables",
   "(30-nov) TikTok: @blobbyclips y @ricoanimations privadas; @sumahofriends no se lista; @avenuanimations y @lifedoodles casi vacías/otra cuenta. YouTube Shorts de búsqueda: no se descargan sin sesión.",
-  "2026-12-01: tiktok @sr.pelo y @calposa (Unable to extract secondary user ID); @jaidenanimations, @alanbecker, @redflowercrown, @gingerpale, @lolanimationsss sin vídeos; @theodd1sout, @cartoonbox, @haminations, @emirichu, @daveanimations, @animationmemes casi vacías o sin virales. YouTube sigue sin descargar (403) aunque ytsearch lista."
+  "2026-12-01: tiktok @sr.pelo y @calposa (Unable to extract secondary user ID); @jaidenanimations, @alanbecker, @redflowercrown, @gingerpale, @lolanimationsss sin vídeos; @theodd1sout, @cartoonbox, @haminations, @emirichu, @daveanimations, @animationmemes casi vacías o sin virales. YouTube sigue sin descargar (403) aunque ytsearch lista.",
+  "tiktok @thatry_guy: sin vídeos (02-dic)",
+  "tiktok @brerbo: sin vídeos (02-dic)",
+  "tiktok @ozzyman: sin vídeos (02-dic)",
+  "tiktok @dunkeyanimations: no se lista (02-dic)",
+  "tiktok @cartoonbox: casi vacía (02-dic)",
+  "tiktok @animationmemes: mediana 70, no aporta (02-dic)",
+  "tiktok @lazielamb: solo 7 vídeos, fanart (02-dic)",
+  "youtube shorts (descarga): 403 sin sesión, sigue igual (02-dic)"
  ]
 }

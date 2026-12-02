@@ -1,10 +1,10 @@
 {
  "explicacion": "Contador de reels analizados. Lo actualiza la tarea diaria cada vez que analiza algo. 'revisados' = reels de otras cuentas cuyos datos se han mirado con el Descubridor; 'virales' = de esos, los que superan el umbral; 'desmontados' = analizados a fondo (transcripción, fotogramas, estructura); 'propios_medidos' = mediciones de nuestros reels.",
  "total": {
-  "revisados": 4060,
-  "virales": 155,
-  "desmontados": 38,
-  "propios_medidos": 68
+  "revisados": 4904,
+  "virales": 165,
+  "desmontados": 41,
+  "propios_medidos": 80
  },
  "historial": [
   {
@@ -101,6 +101,14 @@
    "desmontados": 4,
    "propios_medidos": 12,
    "detalle": "547 de perfiles habituales, 44 de 13 cuentas de animación exploradas, 48 shorts de 10 búsquedas en YouTube (casi todo memes musicales, no descargables). Desmontados: nutshell «Hi Dad» (clonado, Paco ep. 5), nutshell BlockBlast, ricoanimations0 phoque y bullies. Medidos 12 reels propios (Windsor 7 días)."
+  },
+  {
+   "fecha": "2026-12-02",
+   "revisados": 844,
+   "virales": 10,
+   "desmontados": 3,
+   "propios_medidos": 12,
+   "detalle": "547 de perfiles habituales, 57 de 8 cuentas nuevas de TikTok, 240 shorts de 6 búsquedas en YouTube. Desmontados: ricoanimations0 «breathing» (clonado, Paco ep. 7), sketchshe × Pepsi Max, alejavirivera FreeLLMAPI. N del día preparada (Paco ep. 8). Medidos 12 reels propios (Windsor 7 días)."
   }
  ]
 }

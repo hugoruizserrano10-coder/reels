@@ -1,0 +1,95 @@
+{
+ "id": "alejavirivera-7691367052703026464",
+ "duracion_s": 64.6,
+ "cortes_s": [
+  4.92,
+  8.3,
+  8.34,
+  8.42,
+  8.46,
+  10.82,
+  10.86,
+  10.94,
+  10.98,
+  22.1,
+  27.76,
+  48.16,
+  51.82,
+  51.86,
+  51.94,
+  51.98,
+  56.64,
+  56.68,
+  56.76,
+  56.8
+ ],
+ "cortes_por_10s": 3.1,
+ "palabras_por_s": 2.83,
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 5.0,
+   "texto": "Una nueva plataforma está literalmente regalando los modelos de inteligencia artificial."
+  },
+  {
+   "ini": 5.0,
+   "fin": 9.4,
+   "texto": "Un desarrollador de Microsoft, llamado Tasfen Ahmed, acaba de emprender un proyecto llamado"
+  },
+  {
+   "ini": 9.4,
+   "fin": 16.1,
+   "texto": "FreeLLMAP y este literalmente ha conseguido unificar de forma sencilla más de 700 modelos"
+  },
+  {
+   "ini": 16.1,
+   "fin": 22.4,
+   "texto": "y en definitiva no permite conseguir 7.400 millones de token gratuitos de forma mensual."
+  },
+  {
+   "ini": 22.4,
+   "fin": 26.1,
+   "texto": "Esto para que podamos tener una idea utilizando modelos de inteligencia artificial como los"
+  },
+  {
+   "ini": 26.1,
+   "fin": 32.9,
+   "texto": "de Cloud Sonet 5, haciendo un uso de 50% de input y 50% de output, se traducerían en torno a unos"
+  },
+  {
+   "ini": 32.9,
+   "fin": 40.6,
+   "texto": "4.400 dólares al mes o unas 220 licencias de Cloud Max. La plataforma sacó su última extracción hace"
+  },
+  {
+   "ini": 40.6,
+   "fin": 44.3,
+   "texto": "tan solo unos días y ahora nos permitirá lo fácilmente tanto nuestro ordenador,"
+  },
+  {
+   "ini": 44.3,
+   "fin": 48.5,
+   "texto": "nuestros dispositivos móviles e incluso cualquier servidor que tengamos porque"
+  },
+  {
+   "ini": 48.5,
+   "fin": 52.5,
+   "texto": "de código abierto y nos permite utilizarlo de forma gratuita y limitada. Si te gustaría"
+  },
+  {
+   "ini": 52.5,
+   "fin": 57.2,
+   "texto": "conocerlo en todo detalle cómo instalarla y casos de uso para sacar el máximo partido sobre tu"
+  },
+  {
+   "ini": 57.2,
+   "fin": 62.7,
+   "texto": "buscador de YouTube, escribe la palabra FreeLLM Alejavi te vas a encontrar con este vídeo aquí de"
+  },
+  {
+   "ini": 62.7,
+   "fin": 64.3,
+   "texto": "mi canal de YouTube, Alejavi Rivera."
+  }
+ ]
+}

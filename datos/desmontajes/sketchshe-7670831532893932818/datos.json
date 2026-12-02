@@ -1,0 +1,90 @@
+{
+ "id": "sketchshe-7670831532893932818",
+ "duracion_s": 32.4,
+ "cortes_s": [
+  0.68,
+  1.52,
+  4.0,
+  5.64,
+  8.52,
+  12.4,
+  15.52,
+  16.68,
+  18.24,
+  22.4,
+  25.52,
+  28.04,
+  28.88,
+  30.08,
+  30.8
+ ],
+ "cortes_por_10s": 4.6,
+ "palabras_por_s": 3.02,
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 0.9,
+   "texto": "I'm sorry."
+  },
+  {
+   "ini": 0.9,
+   "fin": 1.4,
+   "texto": "What?"
+  },
+  {
+   "ini": 1.4,
+   "fin": 4.0,
+   "texto": "We are aesthetic professionals and we have notes."
+  },
+  {
+   "ini": 4.0,
+   "fin": 5.7,
+   "texto": "When we look at this before and after,"
+  },
+  {
+   "ini": 5.7,
+   "fin": 10.0,
+   "texto": "we can see that there is quite extensive contouring here around the midsection."
+  },
+  {
+   "ini": 10.0,
+   "fin": 12.4,
+   "texto": "We're clearly the work by someone that knows restraint."
+  },
+  {
+   "ini": 12.4,
+   "fin": 13.8,
+   "texto": "She looks fabulous."
+  },
+  {
+   "ini": 13.8,
+   "fin": 15.4,
+   "texto": "A real pep in her step."
+  },
+  {
+   "ini": 15.4,
+   "fin": 19.2,
+   "texto": "There has been significant sculpting here through the midsection"
+  },
+  {
+   "ini": 19.2,
+   "fin": 22.3,
+   "texto": "to bring balance through the shoulders and the hips."
+  },
+  {
+   "ini": 22.3,
+   "fin": 25.4,
+   "texto": "The upper mid and lower thirds are now perfectly balanced"
+  },
+  {
+   "ini": 25.4,
+   "fin": 27.9,
+   "texto": "for that perfect hourglass revenge body."
+  },
+  {
+   "ini": 27.9,
+   "fin": 32.2,
+   "texto": "We are going to be seeing a lot more of this this spring summer."
+  }
+ ]
+}

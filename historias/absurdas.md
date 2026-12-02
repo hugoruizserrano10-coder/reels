@@ -51,3 +51,10 @@ fontanero Paco (142 vis.) son los reels que más retienen. Clones "de anuncio" c
 - (30-nov, clon @nutshellanimations) **La jefa y el comercial pesado**: Paco bajo el fregadero, la jefa coge la llamada del comercial de luz y le dicta S-O-Y-T-O-N-T-O; luego da cita a un cliente de verdad. → 01-dic M. Secuelas: encuestador, «¿es usted el titular?», el del seguro del móvil.
 
 - (01-dic, clon @nutshellanimations «Hi Dad») **Cómo atiende la jefa a la abuela, al cliente normal y al comercial pesado**: riña de mentira a la señora Pili que acaba en cita y descuento, cita y WhatsApp al cliente que casi se va a otro, ¡clic! ×2 y bloqueo al comercial. → 01-dic M. Secuelas: «cómo contesta Paco a las 9, a las 14 y a las 23 h»; «la jefa con el cliente que paga, el que regatea y el que nunca paga».
+
+- (02-dic, clon @ricoanimations0 «breathing») **Cuando no has podido mirar el móvil en toda la mañana**: Paco se hincha aguantando
+  los avisos y explota en una lluvia de WhatsApps encima del cliente que le pregunta «¿Has visto mi WhatsApp?»; la jefa: «Tranquilo,
+  Paco. Ya los contesto yo.» → 02-dic M. Secuelas con la misma plantilla: «cuando el cliente dice "es una cosa rapidita"», «cuando
+  te llaman justo al meter la mano en la tubería», «cuando el WhatsApp pone "escribiendo…" 4 minutos».
+- [ ] Expertas de pega (de @sketchshe 27 M): la jefa y Pili «analizan el antes y el después» de la agenda de Paco con jerga de
+  cirujana estética («hemos hecho un contouring de las 9 a las 14…»).
