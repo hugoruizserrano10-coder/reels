@@ -44,3 +44,12 @@ Cada variable (gancho, voz, duración, hora) como prueba A/B en el informe seman
 Personajes: mujeres `ef_dora`, otros hombres `em_alex`; el carácter se da con filtros de ffmpeg (tono, vibrato, teléfono).
 Piper davefx solo como respaldo automático si Kokoro falla. ElevenLabs no (el plan gratis no permite uso comercial).
 `tts.asegurar()` instala kokoro-onnx y baja los modelos (~350 MB de GitHub) si faltan.
+
+## Guiones fáciles de seguir (Hugo, 2-dic: «no se entiende lo que está diciendo»)
+1. **Una idea por frase y como mucho ~8 palabras.** Sujeto + verbo + lo que pasa: «Una clienta te escribe: su caldera no funciona».
+2. **Lo que se dice es lo que se ve.** Cada frase describe el plano que está en pantalla en ese momento.
+3. **Historia en orden, sin saltos:** quién eres → qué pasa → qué sale mal → qué pierdes → la solución → qué gana → CTA.
+4. **Conectores que guían:** «Pero…», «Así que…», «Y…», «Mientras tanto…». Nada de frases sueltas sin sujeto.
+5. **Palabras de todos los días.** Nada de códigos (E1), siglas raras ni tecnicismos; números redondos y pocos (400 euros, lunes a las 9).
+6. **Un solo protagonista y un solo cliente,** siempre con el mismo nombre. La competencia, sin nombre propio («otro técnico»).
+7. **Lee el guion en voz alta antes de generar:** si una frase necesita releerse, se parte o se simplifica.

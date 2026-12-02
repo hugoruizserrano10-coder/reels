@@ -160,3 +160,5 @@ whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de tel�
 - Audio (v1): voz Kokoro em_santa a 1,1 (`"voz": {"id", "velocidad"}`), whoosh en cada corte, ding de WhatsApp, caja registradora
   (generador/assets_2p/caja.wav, sintetizada), error, brillo, pop; música Mixkit al 0,08; −14 LUFS.
 - Render ~4 min (incluye la voz). Primera prueba: historias/2026-12-03-prueba-2p-caldera.json → videos/pruebas/.
+- Guion (v3): reglas de «Guiones fáciles de seguir» de GUIA_REEL.md; ejemplo: historias/2026-12-03-prueba-2p-caldera.json.
+- Voz: ElevenLabs si existe ELEVENLABS_API_KEY y quedan créditos (generador/tts.py); al agotarse, Kokoro em_santa. La salida dice «voz: …».

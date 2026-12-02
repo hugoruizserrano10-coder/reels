@@ -6,8 +6,8 @@
  "tipo_negocio": "calefacción / calderas",
  "voz": {
   "id": "em_santa",
-  "velocidad": 1.05,
-  "pausa": 0.3,
+  "velocidad": 1.0,
+  "pausa": 0.34,
   "pausa_interna": 0.26
  },
  "protagonista": {
@@ -24,41 +24,35 @@
  },
  "planos": [
   {
-   "voz": "Eres *Rober*.",
-   "escena": "personaje",
-   "fondo": "noche",
-   "gesto": "normal",
-   "camara": "golpe"
-  },
-  {
-   "voz": "Técnico de *calderas*.",
+   "voz": "Eres *Rober*, técnico de calderas.",
    "escena": "personaje",
    "fondo": "noche",
    "gesto": "orgullo",
-   "plano": "medio"
+   "camara": "golpe"
   },
   {
-   "voz": "Sábado, diez y *cuarenta* de la noche.",
+   "voz": "Es sábado por la *noche*.",
    "escena": "reloj",
    "fondo": "noche",
    "hora": "22:40",
    "dia": "SÁBADO"
   },
   {
-   "voz": "Te escribe una *clienta*…",
+   "voz": "Una clienta te escribe: su caldera *no funciona*.",
    "escena": "movil",
    "fondo": "lila",
    "sfx": "ding",
    "chat": [
     [
      "ella",
-     "Hola, la caldera no enciende 🥶 y tengo dos niños"
+     "Hola, mi caldera no funciona 🥶 ¿Podéis venir?"
     ]
    ],
-   "titulo": "Laura M."
+   "titulo": "Laura",
+   "hora": "22:40"
   },
   {
-   "voz": "¡Trabajo de *cuatrocientos* euros!",
+   "voz": "Es un trabajo de *400 euros*.",
    "escena": "personaje",
    "fondo": "lila",
    "gesto": "estrellas",
@@ -67,21 +61,38 @@
    "camara": "golpe"
   },
   {
-   "voz": "Pero tú… estás *dormido*.",
+   "voz": "Pero tú estás *dormido*.",
    "escena": "cama",
    "fondo": "noche",
    "gesto": "dormido",
    "impacto": true
   },
   {
-   "voz": "No espera. Llama a la *competencia*.",
+   "voz": "Nadie le *contesta*.",
+   "escena": "movil",
+   "fondo": "lila",
+   "chat": [
+    [
+     "ella",
+     "Hola, mi caldera no funciona 🥶 ¿Podéis venir?"
+    ],
+    [
+     "ella",
+     "¿Hola? 😟"
+    ]
+   ],
+   "titulo": "Laura",
+   "hora": "22:55"
+  },
+  {
+   "voz": "Así que llama a *otro técnico*.",
    "escena": "competencia",
    "fondo": "noche",
    "gesto": "normal",
    "sfx": "ring"
   },
   {
-   "voz": "Y la competencia *contesta*.",
+   "voz": "Y él sí le *contesta*.",
    "escena": "competencia",
    "fondo": "noche",
    "gesto": "estrellas",
@@ -89,17 +100,22 @@
    "camara": "golpe"
   },
   {
-   "voz": "*Nueve* clientes perdidos.",
+   "voz": "Has perdido otro *cliente*.",
    "escena": "contador",
    "fondo": "noche",
-   "de": 1,
+   "de": 8,
    "a": 9,
+   "pasos": [
+    8,
+    8,
+    9
+   ],
    "texto": "CLIENTES PERDIDOS",
    "gesto": "sudor",
    "sfx": "error"
   },
   {
-   "voz": "¡Pero *espera*!",
+   "voz": "¡Pero hay otra *forma*!",
    "escena": "personaje",
    "fondo": "marca",
    "gesto": "sorpresa",
@@ -107,92 +123,84 @@
    "camara": "golpe"
   },
   {
-   "voz": "Tú tienes una *recepcionista con IA*.",
+   "voz": "Una *recepcionista con IA*.",
    "escena": "recepcionista",
    "fondo": "marca",
    "sfx": "sparkle"
   },
   {
-   "voz": "Contesta al momento… y *entiende* qué pasa.",
+   "voz": "Contesta a la clienta *al momento*.",
    "escena": "movil",
    "fondo": "marca",
    "sfx": "ding",
    "chat": [
     [
      "ella",
-     "Hola, la caldera no enciende 🥶 y tengo dos niños"
+     "Hola, mi caldera no funciona 🥶 ¿Podéis venir?"
     ],
     [
      "rec",
-     "¡Hola, Laura! ¿Sale algún código en la pantalla?"
-    ],
-    [
-     "ella",
-     "Pone E1 y parpadea"
+     "¡Hola, Laura! Soy la recepcionista de Rober. Te ayudo ahora mismo."
     ]
    ],
-   "titulo": "Laura M.",
+   "titulo": "Laura",
    "hora": "22:40"
   },
   {
-   "voz": "Le ofrece horas de *tu agenda*.",
+   "voz": "Le ofrece una hora de *tu agenda*.",
    "escena": "movil",
    "fondo": "marca",
    "chat": [
     [
-     "ella",
-     "Pone E1 y parpadea"
-    ],
-    [
      "rec",
-     "Puede ir Rober. ¿Qué hora te va mejor?"
+     "Rober puede ir el lunes. ¿Qué hora te va mejor?"
     ]
    ],
    "botones": [
-    "Lun 9:00",
-    "Lun 11:30"
+    "Lunes 9:00",
+    "Lunes 11:30"
    ],
-   "titulo": "Laura M.",
+   "titulo": "Laura",
    "hora": "22:41"
   },
   {
-   "voz": "Crea la *visita*.",
+   "voz": "Y apunta la *visita*: lunes a las nueve.",
    "escena": "calendario",
    "fondo": "marca",
    "dia": "LUNES",
    "hora": "9:00",
-   "visita": "Caldera E1 · Laura M.",
+   "visita": "Caldera · Laura",
    "sfx": "pop",
    "impacto": true
   },
   {
-   "voz": "Te *avisa*.",
+   "voz": "A ti te llega un *aviso*.",
    "escena": "aviso",
    "fondo": "noche",
    "gesto": "dormido",
-   "aviso": "Nueva visita: lunes 9:00 · Laura M.",
+   "aviso": "Nueva visita: lunes 9:00 · Laura",
    "sfx": "ding"
   },
   {
-   "voz": "Y el domingo le *recuerda* la cita.",
+   "voz": "Y a ella, un *recordatorio*.",
    "escena": "movil",
    "fondo": "marca",
    "sfx": "ding",
    "chat": [
     [
      "rec",
-     "Recuerda: mañana a las 9:00 viene Rober ✅"
+     "Te recuerdo: mañana a las 9:00 va Rober ✅"
     ],
     [
      "ella",
-     "¡Perfecto, gracias! 👍"
+     "¡Genial, gracias! 👍"
     ]
    ],
-   "titulo": "Laura M.",
+   "titulo": "Laura",
    "hora": "DOM 19:00"
   },
   {
-   "voz": "Tú sigues dormido… ¡y aun así *cobras*!",
+   "voz": "Tú duermes… ¡y aun así *cobras*!",
    "escena": "personaje",
    "fondo": "marca",
    "gesto": "brazos_arriba",
@@ -202,7 +210,7 @@
    "camara": "golpe"
   },
   {
-   "voz": "Comenta *recepción*… y te la monto.",
+   "voz": "Comenta *recepción* y te la monto.",
    "escena": "cta",
    "fondo": "marca",
    "sfx": "pop"

@@ -34,7 +34,7 @@ PAUSA = V.get("pausa", 0.34)        # silencio tras cada frase (Hugo 2-dic: «qu
 PAUSA_FRASE = V.get("pausa_interna", 0.3)   # entre oraciones dentro de un mismo plano («Sábado. Las diez…»)
 PRE_GOLPE = 0.22                    # silencio extra antes de los golpes (impacto / giro / remate)
 MIN = 0.85
-avisos = []
+avisos = []; MOTORES = set()
 def tono(a, f):
     """Sube/baja el tono un poco (y la velocidad lo mismo) para que no suene monótono."""
     if abs(f - 1) < 1e-3: return a
@@ -49,7 +49,10 @@ def frase_audio(i, pl):
         exc = "!" in o or "¡" in o; preg = "?" in o
         v = base * (0.94 if (exc or preg) else 1.0)
         f = 1.04 if preg else 1.035 if exc else (0.975 if pl.get("impacto") else (1.012 if (i + k) % 2 else 0.988))
-        partes.append(tono(hablar(o, VID, v), f))
+        crudo = hablar(o, VID, v)
+        import tts as _tts
+        partes.append(crudo if _tts.ULTIMO_MOTOR == "elevenlabs" else tono(crudo, f))   # ElevenLabs ya entona solo
+        MOTORES.add(_tts.ULTIMO_MOTOR)
         if k < len(trozos_) - 1: partes.append(np.zeros(int(PAUSA_FRASE * SR), np.float32))
     return np.concatenate(partes)
 planos = H["planos"]; t = 0.0; trozos = []
@@ -302,9 +305,9 @@ for tr, pl in zip(trozos, planos):
     if e == "competencia" and pl.get("bocadillo"):
         J(f'tl.fromTo("#boc{i}", {{ scale: 0, opacity: 0 }}, {{ scale: 1, opacity: 1, transformOrigin: "20% 100%", duration: 0.25, ease: "back.out(2.6)" }}, {tk:.3f});')
     if e == "contador":
-        valores = [1, 5, pl["a"]]
+        valores = pl.get("pasos", [1, 5, pl["a"]])
         for k, w in enumerate([w for w in WORDS if w["p"] == i][:3]):
-            J(f'tl.call(() => {{ document.querySelector("#num{i}").textContent = "{valores[min(k, 2)]}"; }}, null, {w["t0"]:.3f});')
+            J(f'tl.call(() => {{ document.querySelector("#num{i}").textContent = "{valores[min(k, len(valores) - 1)]}"; }}, null, {w["t0"]:.3f});')
             J(f'tl.fromTo("#cnt{i}", {{ scale: 1.25 }}, {{ scale: 1, transformOrigin: "650px 560px", duration: 0.2, ease: "back.out(3)" }}, {w["t0"]:.3f});')
             fx("pop.mp3", w["t0"], 0.4, 0.4)
     if e == "recepcionista":
@@ -420,4 +423,5 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", f"xstack
 json.dump({"T": T, "planos": [{k: v for k, v in tr.items() if k != "crudo"} for tr in trozos], "words": WORDS},
           open(OUT.rsplit(".", 1)[0] + "_tiempos.json", "w"), ensure_ascii=False, indent=0)
 for x in avisos: print("AVISO PRONUNCIACIÓN", x)
+print("voz:", ", ".join(sorted(m for m in MOTORES if m)))
 print("ok", OUT, "T", T, "planos", n, "dur media plano", round(T / n, 2), "subtítulos", len(grupos))

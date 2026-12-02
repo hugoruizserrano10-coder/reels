@@ -76,9 +76,66 @@ def revisar_acentos(texto):
         if real != esperado: avisos.append(f"{w}: la voz acentúa la sílaba {real} desde el final y debería ser la {esperado} ({ph})")
     return avisos
 
+# ---------------------------------------------------------------- ElevenLabs (2-dic): mientras queden créditos
+# La clave NUNCA va en el repo ni en el chat: variable de entorno ELEVENLABS_API_KEY del entorno en la nube.
+# Opcional: ELEVENLABS_VOICE_ID (si no, se elige una voz en español de la cuenta). Al agotarse → Kokoro em_santa.
+EL_KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+if not EL_KEY and os.path.exists(os.path.expanduser("~/.config/elevenlabs_key")):  # copia local de la sesión (fuera del repo)
+    EL_KEY = open(os.path.expanduser("~/.config/elevenlabs_key")).read().strip()
+EL_MODELO = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
+_EL = {"agotado": not EL_KEY, "restantes": None, "voz": os.environ.get("ELEVENLABS_VOICE_ID")}
+ULTIMO_MOTOR = None
+
+def _el_get(path):
+    import json as _j, urllib.request as _u
+    r = _u.Request("https://api.elevenlabs.io" + path, headers={"xi-api-key": EL_KEY})
+    return _j.load(_u.urlopen(r, timeout=30))
+
+def _el_restantes():
+    if _EL["restantes"] is None:
+        try:
+            s_ = _el_get("/v1/user/subscription"); _EL["restantes"] = s_["character_limit"] - s_["character_count"]
+        except Exception as e:   # la clave puede no tener permiso de lectura de usuario: se prueba igualmente
+            print("ElevenLabs: no puedo leer los créditos:", e, file=sys.stderr); _EL["restantes"] = 10 ** 9
+    return _EL["restantes"]
+
+def _el_voz():
+    if not _EL["voz"]:
+        vs = _el_get("/v1/voices")["voices"]
+        def es(v):
+            lab = " ".join(str(x) for x in (v.get("labels") or {}).values()).lower()
+            return any(k in lab for k in ("spanish", "español", "castilian", "spain", " es"))
+        elegida = next((v for v in vs if es(v) and v.get("category") != "premade"), None) or next((v for v in vs if es(v)), None) or vs[0]
+        _EL["voz"] = elegida["voice_id"]; print("ElevenLabs: voz", elegida["name"], file=sys.stderr)
+    return _EL["voz"]
+
+def _elevenlabs(texto, velocidad):
+    import json as _j, urllib.request as _u, urllib.error as _ue
+    if _EL["agotado"] or _el_restantes() < len(texto) + 5:
+        _EL["agotado"] = True; return None
+    body = _j.dumps({"text": texto, "model_id": EL_MODELO, "language_code": "es",
+                     "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True,
+                                        "speed": max(0.7, min(1.2, velocidad))}}).encode()
+    r = _u.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{_el_voz()}?output_format=pcm_22050", data=body,
+                   headers={"xi-api-key": EL_KEY, "Content-Type": "application/json"})
+    try:
+        pcm = _u.urlopen(r, timeout=120).read()
+    except _ue.HTTPError as e:
+        msg = e.read().decode(errors="ignore")[:300]
+        print("ElevenLabs no disponible, paso a Kokoro:", e.code, msg, file=sys.stderr)
+        if e.code in (401, 402, 403, 429) or "quota" in msg: _EL["agotado"] = True
+        return None
+    _EL["restantes"] -= len(texto)
+    return np.frombuffer(pcm, np.int16).astype(np.float32)
+
 def hablar(texto, voz=VOZ_DEFECTO, velocidad=0.95, extra=None):
-    global _K
+    global _K, ULTIMO_MOTOR
     texto = pronunciar(texto, extra)
+    if not _EL["agotado"]:
+        a = _elevenlabs(texto.replace("i a", "IA").replace("guasap", "WhatsApp").replace("Róber", "Rober"), velocidad)
+        if a is not None and len(a):
+            ULTIMO_MOTOR = "elevenlabs"; return _recortar(a)
+    ULTIMO_MOTOR = "kokoro"
     try:
         if _K is None:
             asegurar()
