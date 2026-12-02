@@ -11,6 +11,11 @@ python3 -c "import piper" 2>/dev/null || pip install -q --break-system-packages 
 python3 -c "import sys; sys.path.insert(0, \"generador\"); import tts; tts.asegurar()" || true
 # Formatos nuevos: F (palabras gigantes) y G (cuento / analogía absurda)
 TIPO="$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('tipo','flujo'))" "$HISTORIA")"
+if [ "$TIPO" = "segunda_persona" ]; then   # formato T: mini historia animada en 2ª persona (genera también *_revision.jpg)
+  python3 -c "import faster_whisper" 2>/dev/null || pip install -q --break-system-packages faster-whisper
+  python3 "$GEN/segunda_persona.py" "$HISTORIA" "$OUTF"
+  exit 0
+fi
 if [ "$TIPO" = "pro" ]; then
   [ -d "$GEN/../remotion/node_modules" ] || (cd "$GEN/../remotion" && npm ci --no-audit --no-fund >/dev/null 2>&1 || npm install --no-audit --no-fund >/dev/null 2>&1)
   python3 -c "import faster_whisper" 2>/dev/null || pip install -q --break-system-packages faster-whisper

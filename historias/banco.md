@@ -24,7 +24,7 @@ Todos en el norte de Madrid, con nombres y negocios inventados.
 - [ ] Clienta que quiere cita para una boda el sábado: el asistente encuentra el último hueco
 - [ ] Cancelación de última hora: el asistente ofrece el hueco a la lista de espera
 ## Fontanería y climatización
-- [ ] Caldera que no enciende un sábado de diciembre (Tres Cantos)
+- [x] Caldera que no enciende un sábado de diciembre — 2-dic prueba formato T (2ª persona), pendiente de aprobar
 - [ ] Aire acondicionado en julio: 15 mensajes en un día
 - [ ] Fontanero autónomo que pierde llamadas conduciendo (Algete)
 ## Gimnasios y centros deportivos

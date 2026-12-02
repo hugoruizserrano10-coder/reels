@@ -133,3 +133,23 @@ whisper, 3 voces Piper (jefa sharvard F, comercial sharvard M con filtro de tel�
   bocadillos que se escapan) → el otro personaje lo provoca («¿Has visto mi WhatsApp?») → explosión encima de él → remate de la
   jefa con voz (única frase) + pegatinas + CTA. 18,6 s. Proyecto: `clones/rico-notificaciones/` (render ~1 min).
 - Barato y rápido: sirve como plantilla para la N cuando no hay nada preparado (cambiar rótulo, avisos y lluvia de mensajes).
+
+## T. "Mini historia animada en 2ª persona" (2-dic, pedida por Hugo; estructura de los virales «You are Jensen Huang…»)
+- Plantilla: `generador/segunda_persona.py` (tipo `"segunda_persona"` en la historia; `hacer_reel.sh` la despacha). La antigua sigue igual.
+- Guion: frases muy cortas en 2ª persona («Eres Rober. Técnico de calderas. Sábado, 22:40…»). Arco: gancho (problema en 2 s) →
+  escalada (clienta que no espera, la competencia contesta, contador de clientes perdidos) → giro («Pero espera. Tú tienes una
+  recepcionista con IA») → resultado (contesta, entiende, ofrece horas, crea la visita, avisa, recuerda) → remate gracioso → CTA.
+  25–40 s, nombres inventados, sin municipios. Cada plano de la historia = una frase; `*palabra*` = palabra clave (naranja en el
+  subtítulo y momento del golpe de cámara, del efecto y del sello).
+- Escenas: personaje (gestos normal, orgullo, estrellas, sudor, sorpresa, brazos_arriba; `cartel` "400 €"), reloj, movil
+  (chat WhatsApp con `chat`, `botones`), cama (dormido / feliz_dormido), aviso (notificación al dueño), competencia
+  (`bocadillo`), contador (`de`→`a`), recepcionista (personaje fijo naranja con auriculares), calendario (sello VISITA CREADA), cta.
+- Dibujo: cabeza redonda blanca con volumen (degradado + sombra), ojos grandes, cuerpo pequeño con el oficio escrito, extremidades
+  de palo, casco del color del oficio; fondos planos azul/lila de noche y blanco-naranja con rayos cuando entra la recepcionista.
+- Ritmo: barrido con desenfoque en cada corte + whoosh; zoom lento siempre; `"camara": "golpe"` = zoom de golpe a la cara en la
+  palabra clave; `"impacto": true` = temblor + golpe de bajo; planos de más de 1,55 s llevan un corte de encuadre a mitad, así
+  ningún encuadre pasa de ~1,75 s (prueba: 31 encuadres, media 1,14 s).
+- Subtítulos de 1–3 palabras, Fredoka 700 blanca con contorno negro grueso (generador/assets_2p/fredoka.ttf, OFL), y=1140.
+- Audio: voz Kokoro em_santa a 1,1 (`"voz": {"id", "velocidad"}`), whoosh en cada corte, ding de WhatsApp, caja registradora
+  (generador/assets_2p/caja.wav, sintetizada), error, brillo, pop; música Mixkit al 0,08; −14 LUFS.
+- Render ~4 min (incluye la voz). Primera prueba: historias/2026-12-03-prueba-2p-caldera.json → videos/pruebas/.
