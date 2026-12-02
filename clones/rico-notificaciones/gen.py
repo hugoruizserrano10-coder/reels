@@ -18,16 +18,14 @@ BASE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/rico"
 CREMA = "#f8f4e3"; ROJO = "#e0262b"; WA = "#dcf8c6"
 L = f'fill="none" stroke="{K}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"'
 
-# ---------- voz del remate (jefa, Piper sharvard F) ----------
-V = os.path.expanduser("~/voces/es_ES-sharvard-medium.onnx"); SR = 22050
+# ---------- voz del remate (jefa, Kokoro ef_dora desde el 2-dic; antes Piper sharvard) ----------
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "generador"))
+from tts import hablar, SR
 LINEAS = [("Tranquilo, Paco. Ya los contesto yo.", 0.0), ("Comenta recepción.", 0.35)]
 T_CTA = 12.8
 aud = []; tiempos = []; t = T_CTA + 0.35
 for txt, pausa in LINEAS:
-    p = f"{BASE}/l.wav"
-    subprocess.run([sys.executable, "-m", "piper", "-m", V, "-s", "1", "--length-scale", "0.9", "-f", p], input=txt.encode(), check=True, capture_output=True)
-    with wave.open(p) as w: a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)
-    nz = np.where(np.abs(a) > 300)[0]; a = a[max(0, nz[0] - 200): nz[-1] + 600]
+    a = hablar(txt, "ef_dora", 1.0)
     t += pausa; tiempos.append((t, t + len(a) / SR)); aud.append((t, a)); t += len(a) / SR
 T = round(max(t + 1.6, 17.0), 2)
 full = np.zeros(int(T * SR) + 10, np.float32)

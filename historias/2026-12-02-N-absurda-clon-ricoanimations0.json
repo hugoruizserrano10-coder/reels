@@ -16,6 +16,6 @@
  "tiktok_texto": "Cuando no has podido mirar el móvil en toda la mañana 😮‍💨📱 Comenta RECEPCIÓN 👇 #fontanero #autonomos #humor #inteligenciaartificial",
  "tiktok_titulo": "Cuando no has podido mirar el móvil en toda la mañana",
  "control_analisis": "Control pasado en la tarea de análisis (02-dic 10:40): 1 ok (desmontaje con ficha), 2 ok (rótulo + escena en marcha en 1 s), 3 ok (una idea por plano, revisados 14 fotogramas), 4 ok (sin cortes ni faltas), 5 ok (música Mixkit + efectos, -14,1 LUFS; la voz solo en el remate y el texto lo cuenta todo), 6 ok, 7 aviso (fontanero por serie), 8 ok (sin municipios), 9 ok (1080x1920, 18,6 s: clon de un original de 12,7 s), 10 ok (variante: duración corta casi muda), 11 ok, 12 ok (avisos que escalan → hinchazón → explosión a los 8,9 s), 13 aviso (rótulo fijo arriba como el original, no subtítulos al centro), 14 ok (cierre con marca), 15 aviso (18,6 s < 25 s a propósito, como el viral).",
- "nota_cambio": "02-dic 16:30: pasado de M a N (20:40). La voz del remate era Piper sharvard (falla punto 16): hay que rehacerla con Kokoro ef_dora antes de publicar (gen.py usa generador/tts.py).",
- "pendiente_voz_kokoro": true
+ "nota_cambio": "02-dic 16:30: pasado de M a N (20:40) porque la versión de la mañana tenía el remate con Piper (falla punto 16). Rehecho con Kokoro, mismos planos y 18,6 s; hoja de 21 fotogramas revisada.",
+ "voz": "Kokoro ef_dora (jefa), rehecho el 2-dic 16:30 con clones/rico-notificaciones/gen.py ya pasado a generador/tts.py; -15,0 LUFS"
 }

@@ -837,7 +837,18 @@
     "medido": "2026-11-30 13:27",
     "pct_visto": 0.175
    },
-   "metricas_72h": null,
+   "metricas_72h": {
+    "media_views": 135,
+    "media_reach": 124,
+    "media_reel_avg_watch_time": 6730,
+    "media_reel_skip_rate": 0.407,
+    "media_like_count": 1,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "pct_visto": 0.173,
+    "medido": "2026-12-02 16:27"
+   },
    "tiktok": "no (franja M)"
   },
   {
@@ -995,7 +1006,18 @@
    "cta": "Comenta RECEPCIÓN",
    "musica": "mixkit-738",
    "tiktok": "no (solo la N)",
-   "metricas_24h": null,
+   "metricas_24h": {
+    "media_views": 143,
+    "media_reach": 130,
+    "media_reel_avg_watch_time": 16016,
+    "media_reel_skip_rate": 0.462,
+    "media_like_count": 2,
+    "media_comments_count": 0,
+    "media_saved": 0,
+    "media_shares": 0,
+    "pct_visto": 0.273,
+    "medido": "2026-12-02 16:27"
+   },
    "metricas_72h": null,
    "control": {
     "fecha": "2026-12-01 13:30",
@@ -1050,6 +1072,41 @@
     "via": "metricool",
     "id": 449970943,
     "hora": "20:45"
+   }
+  },
+  {
+   "fecha": "2026-12-02",
+   "franja": "M",
+   "historia": "historias/2026-12-02-M-absurda-pili-noche.json",
+   "video": "videos/2026-12-02-M2.mp4",
+   "hora_publicacion": "16:40",
+   "duracion_s": 34.3,
+   "formato": "absurda-dibujo a línea negra (plantilla clones/nutshell-tres, estilo de los virales de @nutshellanimations), 32 s",
+   "tipo_negocio": "fontanero (Paco, ep. 8 de la serie)",
+   "tipo_gancho": "fotograma 0 = la abuela Pili con el teléfono sonando: «¿Paco? ¿Estás despierto? Son las tres.» + «ESPERA AL FINAL… 💀»; escalada: atasco → «no sale agua, pero no podía dormir» → cita en 2 s → «¿y tú cuándo duermes?» → «yo no duermo nunca»; remate: Paco a las 3 de la mañana arreglando su propio fregadero",
+   "clon_de": null,
+   "variante": "misma serie y estilo; duración 32 s (entre los 28 s del ep. 6 y los 58 s del ep. 5) y el atractivo 24 h como remate · publicado en la franja M de prueba (16:40) en lugar del clon ep. 7, que falló el punto 16 (voz Piper)",
+   "cta": "Comenta RECEPCIÓN",
+   "musica": "mixkit-729",
+   "voz": "Kokoro ef_dora + em_santa",
+   "control": {
+    "1_investigacion": "ok: secuela de Pili propuesta en el Análisis 2026-12-02 + dato del ep. 6 (28 s bajó el skip)",
+    "2_gancho": "ok: fotograma 0 = Pili con el teléfono sonando «¿Paco? ¿Estás despierto?» + «ESPERA AL FINAL… 💀»; PCD ok",
+    "3_se_entiende": "ok: hoja de 17 fotogramas revisada, una frase por plano",
+    "4_sin_errores": "ok: «mañana a las nueve» = 9:00 en calendario; textos sin cortar; solo promete coger llamadas, WhatsApp y agendar",
+    "5_audio": "ok: música Mixkit 729 + efectos, voz Kokoro; -16,2 LUFS medido (algo bajo frente a -14, no obligatorio)",
+    "6_derechos": "ok: dibujo, voz y música propios/libres",
+    "7_variedad": "aviso: fontanero (serie Paco) igual que el reel anterior",
+    "8_cta_descripcion": "ok: Comenta RECEPCIÓN, sin municipios, 4 hashtags",
+    "9_duracion": "ok: 1080x1920, 34,3 s, marca al final",
+    "10_aprendizaje": "ok: variante = duración 32-34 s",
+    "11_fotograma0": "ok",
+    "12_segundo_gancho": "ok: «no sale agua, pero no podía dormir» ~10 s; remate la recepcionista",
+    "13_subtitulos": "aviso: texto arriba (estilo de la serie), no al centro; -16,2 LUFS",
+    "14_bucle": "ok: CTA de una línea con marca",
+    "15_duracion_obj": "aviso: 34 s (<40) a propósito",
+    "16_voz_kokoro": "ok: Kokoro ef_dora/em_santa",
+    "nota": "El clon ep. 7 previsto para la M falló el 16 (remate con Piper sharvard): se cambia por el ep. 8 y el ep. 7 pasa a la N pendiente de rehacer la voz."
    }
   }
  ],
