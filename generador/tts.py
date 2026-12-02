@@ -99,9 +99,16 @@ def _el_restantes():
             print("ElevenLabs: no puedo leer los créditos:", e, file=sys.stderr); _EL["restantes"] = 10 ** 9
     return _EL["restantes"]
 
+EL_VOZ_DEFECTO = "JBFqnCBsd6RMkjVDRZzb"  # George (voz estándar); la clave de Hugo no tiene permiso para listar voces
+if not _EL["voz"] and os.path.exists(os.path.expanduser("~/.config/elevenlabs_voice")):
+    _EL["voz"] = open(os.path.expanduser("~/.config/elevenlabs_voice")).read().strip()
+
 def _el_voz():
     if not _EL["voz"]:
-        vs = _el_get("/v1/voices")["voices"]
+        try:
+            vs = _el_get("/v1/voices")["voices"]
+        except Exception:
+            _EL["voz"] = EL_VOZ_DEFECTO; return _EL["voz"]
         def es(v):
             lab = " ".join(str(x) for x in (v.get("labels") or {}).values()).lower()
             return any(k in lab for k in ("spanish", "español", "castilian", "spain", " es"))
