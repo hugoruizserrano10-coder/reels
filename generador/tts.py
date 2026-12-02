@@ -138,10 +138,18 @@ def _elevenlabs(texto, velocidad):
 def hablar(texto, voz=VOZ_DEFECTO, velocidad=0.95, extra=None):
     global _K, ULTIMO_MOTOR
     texto = pronunciar(texto, extra)
-    if not _EL["agotado"]:
-        a = _elevenlabs(texto.replace("i a", "IA").replace("guasap", "WhatsApp").replace("Róber", "Rober"), velocidad)
+    if not _EL["agotado"] or EL_KEY:
+        # ElevenLabs (George): «IA» lo lee «ía» y «Rober» como «Robert» → se le da el texto ya corregido
+        t_el = re.sub(r"\bi a\b", "inteligencia artificial", texto).replace("guasap", "WhatsApp")
+        import hashlib
+        clave = hashlib.sha1(f"{_EL['voz'] or EL_VOZ_DEFECTO}|{EL_MODELO}|{velocidad:.3f}|{t_el}".encode()).hexdigest()
+        cache = os.path.expanduser(f"~/.cache/tts_el/{clave}.npy")   # no repetir gasto de créditos con frases ya generadas
+        if os.path.exists(cache):
+            ULTIMO_MOTOR = "elevenlabs"; return np.load(cache)
+        a = None if _EL["agotado"] else _elevenlabs(t_el, velocidad)
         if a is not None and len(a):
-            ULTIMO_MOTOR = "elevenlabs"; return _recortar(a)
+            a = _recortar(a); os.makedirs(os.path.dirname(cache), exist_ok=True); np.save(cache, a)
+            ULTIMO_MOTOR = "elevenlabs"; return a
     ULTIMO_MOTOR = "kokoro"
     try:
         if _K is None:

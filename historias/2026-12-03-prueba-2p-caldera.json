@@ -8,10 +8,11 @@
   "id": "em_santa",
   "velocidad": 1.0,
   "pausa": 0.34,
-  "pausa_interna": 0.26
+  "pausa_interna": 0.26,
+  "motor": "elevenlabs George (JBFqnCBsd6RMkjVDRZzb) mientras haya créditos; luego Kokoro em_santa"
  },
  "protagonista": {
-  "nombre": "Rober",
+  "nombre": "Paco",
   "oficio": "CALEFACCIÓN",
   "color": "#3a6fb0",
   "casco": "#f2c230"
@@ -24,7 +25,7 @@
  },
  "planos": [
   {
-   "voz": "Eres *Rober*, técnico de calderas.",
+   "voz": "Eres *Paco*, técnico de calderas.",
    "escena": "personaje",
    "fondo": "noche",
    "gesto": "orgullo",
@@ -140,7 +141,7 @@
     ],
     [
      "rec",
-     "¡Hola, Laura! Soy la recepcionista de Rober. Te ayudo ahora mismo."
+     "¡Hola, Laura! Soy la recepcionista de Paco. Te ayudo ahora mismo."
     ]
    ],
    "titulo": "Laura",
@@ -153,7 +154,7 @@
    "chat": [
     [
      "rec",
-     "Rober puede ir el lunes. ¿Qué hora te va mejor?"
+     "Paco puede ir el lunes. ¿Qué hora te va mejor?"
     ]
    ],
    "botones": [
@@ -189,7 +190,7 @@
    "chat": [
     [
      "rec",
-     "Te recuerdo: mañana a las 9:00 va Rober ✅"
+     "Te recuerdo: mañana a las 9:00 va Paco ✅"
     ],
     [
      "ella",
@@ -216,9 +217,6 @@
    "sfx": "pop"
   }
  ],
- "caption": "Eres Rober. Sábado, 22:40, la caldera de una clienta no enciende… y tú estás dormido 😴 Pero tienes una recepcionista con IA: contesta, entiende qué pasa, ofrece horas de tu agenda, crea la visita, te avisa y le recuerda la cita. Comenta RECEPCIÓN y te la monto 👇 #calefaccion #calderas #autonomos #humor #inteligenciaartificial",
- "cta": "Comenta RECEPCIÓN",
- "pronunciacion": {
-  "Rober": "Róber"
- }
+ "caption": "Eres Paco. Sábado, 22:40, la caldera de una clienta no enciende… y tú estás dormido 😴 Pero tienes una recepcionista con IA: contesta, entiende qué pasa, ofrece horas de tu agenda, crea la visita, te avisa y le recuerda la cita. Comenta RECEPCIÓN y te la monto 👇 #calefaccion #calderas #autonomos #humor #inteligenciaartificial",
+ "cta": "Comenta RECEPCIÓN"
 }
